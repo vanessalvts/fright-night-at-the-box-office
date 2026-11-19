@@ -1,8 +1,8 @@
 const CATEGORY_COLORS = {
-  equivalent: "#55705b",
-  shared_core: "#b89250",
-  genre_framing: "#b94037",
-  distinct_recreation: "#71576e"
+  equivalence: "#55705b",
+  calque: "#b89250",
+  domestication: "#b94037",
+  adaptation: "#71576e"
 };
 
 const CUE_LABELS = {
@@ -15,10 +15,10 @@ const CUE_LABELS = {
 const COPY = {
   en: {
     categoryNames: {
-      equivalent: "Shared title",
-      shared_core: "Shared core",
-      genre_framing: "Horror-framing split",
-      distinct_recreation: "Independent recreation"
+      equivalence: "Equivalence",
+      calque: "Calque",
+      domestication: "Domestication",
+      adaptation: "Adaptation"
     },
     cueNames: CUE_LABELS,
     all: "All",
@@ -48,10 +48,10 @@ const COPY = {
   },
   zh: {
     categoryNames: {
-      equivalent: "共同片名",
-      shared_core: "共用核心",
-      genre_framing: "恐怖框架分歧",
-      distinct_recreation: "獨立重寫"
+      equivalence: "對等",
+      calque: "仿譯",
+      domestication: "歸化",
+      adaptation: "改譯"
     },
     cueNames: {
       both: "兩地皆有",
@@ -395,7 +395,7 @@ function renderTreemap() {
     box.innerHTML = `<p class="empty">${esc(t("noResults"))}</p>`;
     return;
   }
-  const categories = ["equivalent", "shared_core", "genre_framing", "distinct_recreation"]
+  const categories = ["equivalence", "calque", "domestication", "adaptation"]
     .map(category => ({ category, count: state.rows.filter(row => row.category === category).length }))
     .filter(item => item.count);
   const modes = ["both", "hk_only", "tw_only", "neither"];
@@ -463,7 +463,7 @@ function renderTimeline() {
   svg += `<text class="axis-label" x="4" y="${py(maxGap) + 3}">HK longer +${maxGap}</text>`;
   svg += `<text class="axis-label" x="4" y="${py(minGap) + 3}">TW longer ${minGap}</text>`;
   for (const row of state.rows) {
-    const radius = row.category === "genre_framing" ? 4.2 : 3.2;
+    const radius = row.category === "domestication" ? 4.2 : 3.2;
     svg += `<circle class="point" data-title="${esc(row.source_text)}" cx="${px(row.year)}" cy="${py(row.length_gap)}" r="${radius}" fill="${CATEGORY_COLORS[row.category]}">
       <title>${esc(row.year)} · ${esc(row.source_text)} · HK ${esc(row.hk_title)} · TW ${esc(row.tw_title)}</title>
     </circle>`;

@@ -12,6 +12,7 @@ A bilingual corpus explorer comparing the Hong Kong and Taiwan Chinese release t
 ## Corpus
 
 - 500 films sampled without replacement from a documented candidate pool of 630
+- Four mutually exclusive translation categories: equivalence, calque, domestication, and adaptation
 - Sampling seed: `20261119`
 - Sources: IMDb public datasets snapshot dated 2026-11-18, with a Wikidata-only supplement where regional aliases were missing from IMDb
 - Every record includes an IMDb ID, English title, Hong Kong title, Taiwan title, year, category, source text, and verification status

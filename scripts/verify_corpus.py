@@ -15,10 +15,10 @@ ROWS = json.loads((ROOT / "data" / "corpus.json").read_text(encoding="utf-8"))
 METADATA = json.loads((ROOT / "data" / "metadata.json").read_text(encoding="utf-8"))
 
 EXPECTED = {
-    "equivalent": 162,
-    "shared_core": 63,
-    "genre_framing": 118,
-    "distinct_recreation": 157,
+    "equivalence": 162,
+    "calque": 63,
+    "domestication": 118,
+    "adaptation": 157,
 }
 REQUIRED = {
     "id",

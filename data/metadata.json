@@ -19,6 +19,12 @@
     "one highest-priority alias per film and region"
   ],
   "alias_rule": "Prefer imdbDisplay; then lowest ordering; then title alphabetically.",
+  "category_scheme": {
+    "equivalence": "Vinay & Darbelnet / Toury",
+    "calque": "Vinay & Darbelnet",
+    "domestication": "Venuti / Nord",
+    "adaptation": "Vinay & Darbelnet / Chesterman"
+  },
   "rejected": {
     "horror_films_without_complete_triplet": 104461,
     "wikidata_supplement_films": 246

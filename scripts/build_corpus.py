@@ -121,14 +121,14 @@ def longest_common_cjk_run(left: str, right: str) -> int:
 
 def classify(hk: str, tw: str) -> str:
     if normalized_title(hk) == normalized_title(tw):
-        return "equivalent"
+        return "equivalence"
     hk_horror = any(cue in hk for cue in HORROR_CUES)
     tw_horror = any(cue in tw for cue in HORROR_CUES)
     if hk_horror != tw_horror:
-        return "genre_framing"
+        return "domestication"
     if longest_common_cjk_run(hk, tw) >= 2:
-        return "shared_core"
-    return "distinct_recreation"
+        return "calque"
+    return "adaptation"
 
 
 def cue_hits(value: str) -> list[str]:
@@ -333,6 +333,12 @@ def build(force_download: bool = False) -> None:
             "one highest-priority alias per film and region",
         ],
         "alias_rule": "Prefer imdbDisplay; then lowest ordering; then title alphabetically.",
+        "category_scheme": {
+            "equivalence": "Vinay & Darbelnet / Toury",
+            "calque": "Vinay & Darbelnet",
+            "domestication": "Venuti / Nord",
+            "adaptation": "Vinay & Darbelnet / Chesterman",
+        },
         "rejected": {
             "horror_films_without_complete_triplet": len(films) - len(eligible),
             "wikidata_supplement_films": len(wikidata_origins),

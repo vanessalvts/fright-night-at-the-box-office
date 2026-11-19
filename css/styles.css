@@ -157,10 +157,10 @@ tbody tr:hover { background: #fbf6ec; }
 .title-button:hover { color: var(--red); }
 .zh-cell { font-family: var(--zh); font-size: 13px; }
 .pill { display: inline-flex; border-radius: 99px; padding: 3px 8px; background: #ece6da; color: var(--ink-soft); font-size: 9px; white-space: nowrap; }
-.pill.equivalent { background: #dce7da; color: #36543e; }
-.pill.shared_core { background: #e9dfca; color: #6c5122; }
-.pill.genre_framing { background: #efd7d3; color: #87312b; }
-.pill.distinct_recreation { background: #dddbea; color: #4d466d; }
+.pill.equivalence { background: #dce7da; color: #36543e; }
+.pill.calque { background: #e9dfca; color: #6c5122; }
+.pill.domestication { background: #efd7d3; color: #87312b; }
+.pill.adaptation { background: #dddbea; color: #4d466d; }
 .pill.no { opacity: .65; }
 .pagination { display: flex; justify-content: space-between; align-items: center; padding: 14px 24px 20px; color: var(--muted); font-size: 11px; }
 .pagination button { width: 32px; height: 30px; border: 1px solid var(--line); background: transparent; }
