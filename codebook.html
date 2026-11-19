@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Codebook | Fright Across the Strait</title>
+  <meta name="description" content="Codebook for comparing Hong Kong and Taiwan horror-film titles.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="prose-page" data-page="codebook">
+  <a class="skip" href="#main" data-en="Skip to content" data-zh="跳至內容">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">F/</span><span>Fright Across the Strait <small data-en="HK × Taiwan title atlas" data-zh="香港 × 台灣片名圖譜">HK × Taiwan title atlas</small></span></a>
+    <nav aria-label="Main navigation"><a href="index.html" data-en="Explore" data-zh="探索">Explore</a><a href="report.html" data-en="Learning report" data-zh="學習報告">Learning report</a><a href="codebook.html" data-en="Codebook" data-zh="編碼簿">Codebook</a><div class="lang-switch" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="zh">繁</button></div></nav>
+  </header>
+
+  <main id="main" class="prose">
+    <div class="eyebrow"><span class="signal"></span><span data-en="Published coding scheme" data-zh="公開編碼方案">Published coding scheme</span></div>
+    <h1 data-en="How each title pair was coded." data-zh="每個片名組如何編碼。">How each title pair was coded.</h1>
+    <p class="lead" data-en="The unit is one English-language horror film with its Hong Kong and Taiwan Chinese release titles. Categories are mutually exclusive and can be recomputed from the data." data-zh="分析單位是一部英語恐怖電影及其香港與台灣中文發行片名。類別互斥，並可由資料重新計算。">The unit is one English-language horror film with its Hong Kong and Taiwan Chinese release titles. Categories are mutually exclusive and can be recomputed from the data.</p>
+    <div class="metric-strip">
+      <div><strong>162</strong><span data-en="equivalent" data-zh="共同片名">equivalent</span></div>
+      <div><strong>63</strong><span data-en="shared core" data-zh="共用核心">shared core</span></div>
+      <div><strong>118</strong><span data-en="genre framing" data-zh="恐怖框架">genre framing</span></div>
+      <div><strong>157</strong><span data-en="independent" data-zh="獨立重寫">independent</span></div>
+    </div>
+
+    <h2 data-en="Operational definitions" data-zh="操作定義">Operational definitions</h2>
+    <p data-en="Before classification, each title is normalized by Unicode NFKC, casefolding, and removal of spaces and punctuation. Chinese text itself is not converted between Simplified and Traditional forms. The “shared CJK run” means the longest identical contiguous sequence of Han characters in the two regional titles. A horror cue is any item on the fixed lexicon published below." data-zh="分類前，每個片名會經 Unicode NFKC、大小寫摺疊及移除空格與標點處理；中文文字本身不會在簡體與繁體之間轉換。「共同中文字串」指兩地片名中最長且連續完全相同的漢字序列。恐怖提示是下方公開固定詞表中的任何項目。">Before classification, each title is normalized by Unicode NFKC, casefolding, and removal of spaces and punctuation. Chinese text itself is not converted between Simplified and Traditional forms. The “shared CJK run” means the longest identical contiguous sequence of Han characters in the two regional titles. A horror cue is any item on the fixed lexicon published below.</p>
+
+    <section class="codebook-card">
+      <span class="card-label">01 · shared title · 162 entries</span>
+      <h3 data-en="Equivalent title" data-zh="共同片名">Equivalent title</h3>
+      <p><strong data-en="Definition:" data-zh="定義：">Definition:</strong> <span data-en="After punctuation and spacing are removed, the Hong Kong and Taiwan titles are exactly the same." data-zh="移除標點及空格後，香港與台灣片名完全相同。">After punctuation and spacing are removed, the Hong Kong and Taiwan titles are exactly the same.</span></p>
+      <p><strong data-en="Theory source:" data-zh="理論來源：">Theory source:</strong> <span data-en="Toury (1995) on norms: repeated choices reveal a shared expectation about acceptable title behaviour." data-zh="Toury（1995）的規範理論：重複選擇反映共同接受的片名行為期待。">Toury (1995) on norms: repeated choices reveal a shared expectation about acceptable title behaviour.</span></p>
+      <p class="rule" data-en="Decision rule: normalized HK title = normalized TW title." data-zh="判斷規則：標準化後的香港片名 = 標準化後的台灣片名。">Decision rule: normalized HK title = normalized TW title.</p>
+      <p><strong data-en="Positive example:" data-zh="正例：">Positive example:</strong> <span data-en="Alien → 異形 / 異形." data-zh="Alien →《異形》／《異形》。">Alien → 異形 / 異形.</span></p>
+      <p><strong data-en="Negative example:" data-zh="反例：">Negative example:</strong> <span data-en="Frenzy → 奪命狂兇 / 狂兇記. The titles share 狂兇 but differ as full strings." data-zh="Frenzy →《奪命狂兇》／《狂兇記》。片名共用「狂兇」，但完整字串不同。">Frenzy → 奪命狂兇 / 狂兇記. The titles share 狂兇 but differ as full strings.</span></p>
+      <p><strong data-en="Boundary case:" data-zh="邊界案例：">Boundary case:</strong> <span data-en="The Lodger: A Story of the London Fog is not equivalent to Taiwan’s expanded 怪房客：倫敦霧夜奇案 even though Hong Kong’s 房客 is a substring; the full strings must match." data-zh="香港《房客》雖是台灣《怪房客：倫敦霧夜奇案》的子字串，也不能視為共同片名；必須完整字串相同。">The Lodger: A Story of the London Fog is not equivalent to Taiwan’s expanded 怪房客：倫敦霧夜奇案 even though Hong Kong’s 房客 is a substring; the full strings must match.</span></p>
+    </section>
+
+    <section class="codebook-card">
+      <span class="card-label">02 · genre framing split · 118 entries</span>
+      <h3 data-en="Horror-framing split" data-zh="恐怖框架分歧">Horror-framing split</h3>
+      <p><strong data-en="Definition:" data-zh="定義：">Definition:</strong> <span data-en="The titles differ because one regional title contains at least one explicit horror cue while the other contains none." data-zh="片名差異源於其中一地至少使用一個明確恐怖提示，而另一地完全沒有。">The titles differ because one regional title contains at least one explicit horror cue while the other contains none.</span></p>
+      <p><strong data-en="Theory source:" data-zh="理論來源：">Theory source:</strong> <span data-en="Nord (1997) on skopos and Venuti (1995) on domestication: a market-facing title may foreground genre recognition over source wording." data-zh="Nord（1997）的目的論與 Venuti（1995）的歸化：面向市場的片名可能把類型辨識置於原文措辭之上。">Nord (1997) on skopos and Venuti (1995) on domestication: a market-facing title may foreground genre recognition over source wording.</span></p>
+      <p class="rule" data-en="Decision rule: after exact-title checking, exactly one side has a cue from the published lexicon." data-zh="判斷規則：排除完全相同片名後，只有其中一邊包含公開詞表中的恐怖提示。">Decision rule: after exact-title checking, exactly one side has a cue from the published lexicon.</p>
+      <p><strong data-en="Positive example:" data-zh="正例：">Positive example:</strong> <span data-en="Peeping Tom → 魔光血影 / 偷窺狂." data-zh="Peeping Tom →《魔光血影》／《偷窺狂》。">Peeping Tom → 魔光血影 / 偷窺狂.</span></p>
+      <p><strong data-en="Negative example:" data-zh="反例：">Negative example:</strong> <span data-en="Psycho → 觸目驚心 / 驚魂記 has cues on both sides, so it does not fit the asymmetry rule." data-zh="Psycho →《觸目驚心》／《驚魂記》兩邊都有提示，因此不符合不對稱規則。">Psycho → 觸目驚心 / 驚魂記 has cues on both sides, so it does not fit the asymmetry rule.</span></p>
+      <p><strong data-en="Boundary case:" data-zh="邊界案例：">Boundary case:</strong> <span data-en="The Innocents → 古堡魅影 / 惡魔附身的小孩 has horror atmosphere on both sides after the lexicon is applied; it is therefore coded by the next available rule (shared core or independent re-creation), not by framing asymmetry." data-zh="The Innocents →《古堡魅影》／《惡魔附身的小孩》套用詞表後兩邊都有恐怖氣氛，因此按下一條可用規則（共用核心或獨立重寫）分類，而非框架不對稱。">The Innocents → 古堡魅影 / 惡魔附身的小孩 has horror atmosphere on both sides after the lexicon is applied; it is therefore coded by the next available rule (shared core or independent re-creation), not by framing asymmetry.</span></p>
+    </section>
+
+    <section class="codebook-card">
+      <span class="card-label">03 · shared core · 63 entries</span>
+      <h3 data-en="Shared-core localisation" data-zh="共用核心地區改寫">Shared-core localisation</h3>
+      <p><strong data-en="Definition:" data-zh="定義：">Definition:</strong> <span data-en="The titles differ and do not have a one-sided horror cue, but they retain a contiguous Chinese core of at least two characters." data-zh="片名不同，亦沒有單邊恐怖提示，但保留至少兩個連續相同的漢字核心。">The titles differ and do not have a one-sided horror cue, but they retain a contiguous Chinese core of at least two characters.</span></p>
+      <p><strong data-en="Theory source:" data-zh="理論來源：">Theory source:</strong> <span data-en="Vinay and Darbelnet’s modulation and adaptation, combined with Toury’s norm-oriented comparison of textual variants." data-zh="Vinay 與 Darbelnet 的調節與改譯，配合 Toury 以規範為導向的文本變體比較。">Vinay and Darbelnet’s modulation and adaptation, combined with Toury’s norm-oriented comparison of textual variants.</span></p>
+      <p class="rule" data-en="Decision rule: titles differ; horror cues are both present or both absent; longest shared CJK run ≥ 2." data-zh="判斷規則：片名不同；兩地同樣有或同樣沒有恐怖提示；最長共同中文字串 ≥ 2。">Decision rule: titles differ; horror cues are both present or both absent; longest shared CJK run ≥ 2.</p>
+      <p><strong data-en="Positive example:" data-zh="正例：">Positive example:</strong> <span data-en="Rodan → 空中大怪獸拉頓 / 飛天大怪獸. The title keeps the shared core 大怪獸 while varying the modifier." data-zh="Rodan →《空中大怪獸拉頓》／《飛天大怪獸》。保留共同核心「大怪獸」，但修飾語不同。">Rodan → 空中大怪獸拉頓 / 飛天大怪獸. The title keeps the shared core 大怪獸 while varying the modifier.</span></p>
+      <p><strong data-en="Negative example:" data-zh="反例：">Negative example:</strong> <span data-en="King Kong → 齊天大聖 / 金剛 has no two-character shared core." data-zh="King Kong →《齊天大聖》／《金剛》沒有兩字共同核心。">King Kong → 齊天大聖 / 金剛 has no two-character shared core.</span></p>
+      <p><strong data-en="Boundary case:" data-zh="邊界案例：">Boundary case:</strong> <span data-en="Psycho → 觸目驚心 / 驚魂記 shares only 驚, a one-character run, so it falls into independent re-creation." data-zh="Psycho →《觸目驚心》／《驚魂記》只共用「驚」一個字，因此歸入獨立重寫。">Psycho → 觸目驚心 / 驚魂記 shares only 驚, a one-character run, so it falls into independent re-creation.</span></p>
+    </section>
+
+    <section class="codebook-card">
+      <span class="card-label">04 · independent recreation · 157 entries</span>
+      <h3 data-en="Independent re-creation" data-zh="獨立重寫">Independent re-creation</h3>
+      <p><strong data-en="Definition:" data-zh="定義：">Definition:</strong> <span data-en="The two regional titles remain different, do not have one-sided horror framing, and share no contiguous Han-character sequence of two or more characters." data-zh="兩地片名不同、沒有單邊恐怖框架，且沒有共用的兩字或以上連續漢字序列。">The two regional titles remain different, do not have one-sided horror framing, and share no contiguous Han-character sequence of two or more characters.</span></p>
+      <p><strong data-en="Theory source:" data-zh="理論來源：">Theory source:</strong> <span data-en="Chesterman (1997) on adaptation and Venuti (1995) on domesticating re-creation; the category describes a new title concept, not a poor translation." data-zh="Chesterman（1997）的改譯與 Venuti（1995）的歸化重寫；此類描述新的片名概念，而非劣譯。">Chesterman (1997) on adaptation and Venuti (1995) on domesticating re-creation; the category describes a new title concept, not a poor translation.</span></p>
+      <p class="rule" data-en="Decision rule: none of the three earlier rules apply and the longest shared CJK run is 0 or 1." data-zh="判斷規則：前三條規則均不適用，且最長共同中文字串為 0 或 1。">Decision rule: none of the three earlier rules apply and the longest shared CJK run is 0 or 1.</p>
+      <p><strong data-en="Positive example:" data-zh="正例：">Positive example:</strong> <span data-en="King Kong → 齊天大聖 / 金剛." data-zh="King Kong →《齊天大聖》／《金剛》。">King Kong → 齊天大聖 / 金剛.</span></p>
+      <p><strong data-en="Negative example:" data-zh="反例：">Negative example:</strong> <span data-en="Wait Until Dark → 奇謀妙計女福星 / 盲女驚魂記 has one-sided horror framing, so it remains genre framing even though the wording is independent." data-zh="Wait Until Dark →《奇謀妙計女福星》／《盲女驚魂記》有單邊恐怖框架；即使措辭獨立，仍歸恐怖框架分歧。">Wait Until Dark → 奇謀妙計女福星 / 盲女驚魂記 has one-sided horror framing, so it remains genre framing even though the wording is independent.</span></p>
+      <p><strong data-en="Boundary case:" data-zh="邊界案例：">Boundary case:</strong> <span data-en="A pair sharing one semantic character is still independent under the operational rule. This deliberately avoids treating a single character as evidence of the same title concept." data-zh="只共用一個語義字仍按操作規則歸入獨立重寫；這可避免把單字錯誤視為同一片名概念的證據。">A pair sharing one semantic character is still independent under the operational rule. This deliberately avoids treating a single character as evidence of the same title concept.</span></p>
+    </section>
+
+    <h2 data-en="Published horror-cue lexicon" data-zh="公開恐怖提示詞表">Published horror-cue lexicon</h2>
+    <p class="rule" data-en="恐怖、驚嚇、惊吓、驚悚、惊悚、驚、惊、恐、悚、鬼、靈、灵、魔、妖、咒、陰、阴、屍、尸、血、殺、杀、亡、骸、凶、厄、噬、怨、邪、魂、魅、怪、異、异" data-zh="恐怖、驚嚇、惊吓、驚悚、惊悚、驚、惊、恐、悚、鬼、靈、灵、魔、妖、咒、陰、阴、屍、尸、血、殺、杀、亡、骸、凶、厄、噬、怨、邪、魂、魅、怪、異、异">恐怖、驚嚇、惊吓、驚悚、惊悚、驚、惊、恐、悚、鬼、靈、灵、魔、妖、咒、陰、阴、屍、尸、血、殺、杀、亡、骸、凶、厄、噬、怨、邪、魂、魅、怪、異、异</p>
+    <p data-en="The lexicon is deliberately inclusive. It measures whether a title explicitly signals horror, not whether every cue is equally strong. A title can be frightening without using any cue; such titles remain in the “no cue” condition. Both cue presence and exact forms are stored in the data." data-zh="詞表刻意採取較寬的收錄範圍。它測量片名是否明確提示恐怖，而非假設每個提示一樣強。恐怖片名可以不使用任何提示；這類片名仍歸入「無提示」條件。資料同時保存有無提示及實際形式。">The lexicon is deliberately inclusive. It measures whether a title explicitly signals horror, not whether every cue is equally strong. A title can be frightening without using any cue; such titles remain in the “no cue” condition. Both cue presence and exact forms are stored in the data.</p>
+
+    <h2 data-en="Revision log" data-zh="修訂記錄">Revision log</h2>
+    <p data-en="v0.1 · initial pilot. I tested the four categories on 24 title pairs before the full sample. The first draft defined a “shared title” as two titles with the same main noun. This failed on titles such as The Lodger: A Story of the London Fog, where an expanded description shares a word but not the release name. I replaced the rule with normalized full-string equality." data-zh="v0.1 · 初步試編。正式抽樣前，我先在 24 組片名上測試四個類別。初稿把「共同片名」定義為共享主要名詞；但 The Lodger: A Story of the London Fog 等例子顯示擴充描述可以共享詞語而非發行片名，因此改為標準化完整字串相等。">v0.1 · initial pilot. I tested the four categories on 24 title pairs before the full sample. The first draft defined a “shared title” as two titles with the same main noun. This failed on titles such as The Lodger: A Story of the London Fog, where an expanded description shares a word but not the release name. I replaced the rule with normalized full-string equality.</p>
+    <p data-en="v0.2 · horror-cue pilot. The cue list initially contained only 恐怖, 鬼, 靈, 魔, and 血. This missed common genre signals such as 驚, 魂, and 怪. I added these forms after the 24-pair pilot because the original list systematically undercounted both regions. The inclusive list is now published so the classification can be audited." data-zh="v0.2 · 恐怖提示試編。初版詞表只包含「恐怖、鬼、靈、魔、血」，漏掉「驚、魂、怪」等常見類型提示。由於原詞表系統性低估兩地，我在 24 組試編後加入這些形式；現已公開完整詞表以便審核。">v0.2 · horror-cue pilot. The cue list initially contained only 恐怖, 鬼, 靈, 魔, and 血. This missed common genre signals such as 驚, 魂, and 怪. I added these forms after the 24-pair pilot because the original list systematically undercounted both regions. The inclusive list is now published so the classification can be audited.</p>
+    <p data-en="v1.0 · final sample. I fixed the category order as equivalent → horror-framing split → shared core → independent re-creation. This resolves boundary cases such as Wait Until Dark, where a title differs substantially but one side adds a horror cue; the marketing-frame difference is treated as the primary pattern." data-zh="v1.0 · 最終樣本。類別次序固定為共同片名 → 恐怖框架分歧 → 共用核心 → 獨立重寫。這可處理 Wait Until Dark 等邊界案例：片名雖然大幅不同，但一邊加入恐怖提示，因此把市場框架差異視為主要模式。">v1.0 · final sample. I fixed the category order as equivalent → horror-framing split → shared core → independent re-creation. This resolves boundary cases such as Wait Until Dark, where a title differs substantially but one side adds a horror cue; the marketing-frame difference is treated as the primary pattern.</p>
+
+    <h2 data-en="Data dictionary" data-zh="資料字典">Data dictionary</h2>
+    <div class="table-wrap"><table class="data-table"><thead><tr><th data-en="Field" data-zh="欄位">Field</th><th data-en="Meaning" data-zh="意思">Meaning</th></tr></thead><tbody>
+      <tr><td><code>source_text</code></td><td data-en="English release title selected by the documented alias rule." data-zh="按既定別名規則選出的英語發行片名。">English release title selected by the documented alias rule.</td></tr>
+      <tr><td><code>target_text</code></td><td data-en="Combined HK and TW titles for display; the regional fields are used for analysis." data-zh="供顯示的香港及台灣片名組合；分析使用分區欄位。">Combined HK and TW titles for display; the regional fields are used for analysis.</td></tr>
+      <tr><td><code>source</code></td><td data-en="Source datasets, IMDb ID, retrieval date, and random seed." data-zh="來源資料集、IMDb 編號、擷取日期及隨機種子。">Source datasets, IMDb ID, retrieval date, and random seed.</td></tr>
+      <tr><td><code>category</code></td><td data-en="One of the four mutually exclusive classes defined above." data-zh="上述四個互斥類別之一。">One of the four mutually exclusive classes defined above.</td></tr>
+      <tr><td><code>human_checked</code></td><td data-en="Yes only after personal comparison with the linked source. Currently no." data-zh="只有親自對照來源後才標為 yes；目前全部為 no。">Yes only after personal comparison with the linked source. Currently no.</td></tr>
+      <tr><td><code>unit</code></td><td data-en="Always “film title” in this corpus." data-zh="本語料庫固定為「電影片名」。">Always “film title” in this corpus.</td></tr>
+      <tr><td><code>hk_title</code> / <code>tw_title</code></td><td data-en="Regional release titles used for the comparison." data-zh="用作比較的香港與台灣發行片名。">Regional release titles used for the comparison.</td></tr>
+      <tr><td><code>shared_run</code></td><td data-en="Length of the longest contiguous shared Han-character sequence." data-zh="最長連續共同漢字序列的長度。">Length of the longest contiguous shared Han-character sequence.</td></tr>
+      <tr><td><code>hk_horror_cue</code> / <code>tw_horror_cue</code></td><td data-en="Whether the title contains at least one cue in the published lexicon." data-zh="片名是否包含公開詞表中的至少一個提示。">Whether the title contains at least one cue in the published lexicon.</td></tr>
+    </tbody></table></div>
+
+    <p><a class="button primary" href="index.html" data-en="Apply the codebook" data-zh="使用編碼簿">Apply the codebook</a> <a class="button ghost" href="journal.html" data-en="Open the review queue" data-zh="開啟核查清單">Open the review queue</a></p>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>

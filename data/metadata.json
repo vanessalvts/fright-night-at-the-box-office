@@ -1,0 +1,26 @@
+{
+  "source": "IMDb public non-commercial datasets; Wikidata supplement",
+  "source_url": "https://datasets.imdbws.com/",
+  "licence_url": "https://developer.imdb.com/non-commercial-datasets/",
+  "secondary_source_url": "https://www.wikidata.org/",
+  "secondary_licence_url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+  "snapshot_date": "2026-11-18",
+  "retrieved_date": "2026-11-19",
+  "seed": 20261119,
+  "candidate_pool": 630,
+  "sample_size": 500,
+  "inclusion_filters": [
+    "titleType=movie, tvMovie, or short",
+    "genres contains Horror",
+    "isAdult=0",
+    "English release alias from US, GB, CA, AU, or NZ",
+    "zh-HK alias containing Han characters",
+    "zh-TW alias containing Han characters",
+    "one highest-priority alias per film and region"
+  ],
+  "alias_rule": "Prefer imdbDisplay; then lowest ordering; then title alphabetically.",
+  "rejected": {
+    "horror_films_without_complete_triplet": 104461,
+    "wikidata_supplement_films": 246
+  }
+}

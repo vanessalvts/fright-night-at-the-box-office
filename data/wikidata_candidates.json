@@ -1,0 +1,2904 @@
+[
+  {
+    "film": "http://www.wikidata.org/entity/Q189505",
+    "year": "1976",
+    "en": "Jaws",
+    "hk": "大白鯊",
+    "tw": "大白鯊",
+    "imdb": "tt0073195"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q221102",
+    "year": "2007",
+    "en": "28 Weeks Later",
+    "hk": "28週後",
+    "tw": "28週毀滅倒數：全球封閉",
+    "imdb": "tt0463854"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q190575",
+    "year": "1929",
+    "en": "Un Chien Andalou",
+    "hk": "一條安德魯狗",
+    "tw": "安達魯之犬",
+    "imdb": "tt0020530"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q201819",
+    "year": "2009",
+    "en": "District 9",
+    "hk": "D-9異形禁區",
+    "tw": "第九禁區",
+    "imdb": "tt1136608"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q210364",
+    "year": "2010",
+    "en": "Shutter Island",
+    "hk": "不赦島",
+    "tw": "隔離島",
+    "imdb": "tt1130884"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q212041",
+    "year": "2007",
+    "en": "Sweeney Todd: The Demon Barber of Fleet Street",
+    "hk": "魔街理髮師",
+    "tw": "瘋狂理髮師：倫敦首席惡魔剃刀手",
+    "imdb": "tt0408236"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q212041",
+    "year": "2008",
+    "en": "Sweeney Todd: The Demon Barber of Fleet Street",
+    "hk": "魔街理髮師",
+    "tw": "瘋狂理髮師：倫敦首席惡魔剃刀手",
+    "imdb": "tt0408236"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q211009",
+    "year": "2004",
+    "en": "Van Helsing",
+    "hk": "狙魔人",
+    "tw": "凡赫辛",
+    "imdb": "tt0338526"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q212689",
+    "year": "2007",
+    "en": "I Am Legend",
+    "hk": "魔間傳奇",
+    "tw": "我是傳奇",
+    "imdb": "tt0480249"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q212689",
+    "year": "2008",
+    "en": "I Am Legend",
+    "hk": "魔間傳奇",
+    "tw": "我是傳奇",
+    "imdb": "tt0480249"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q212804",
+    "year": "2002",
+    "en": "The Ring",
+    "hk": "七夜冤靈",
+    "tw": "七夜怪談西洋篇",
+    "imdb": "tt0298130"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q212804",
+    "year": "2003",
+    "en": "The Ring",
+    "hk": "七夜冤靈",
+    "tw": "七夜怪談西洋篇",
+    "imdb": "tt0298130"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q150044",
+    "year": "2012",
+    "en": "Resident Evil: Damnation",
+    "hk": "生化危機：詛咒",
+    "tw": "惡靈古堡：詛咒",
+    "imdb": "tt1753496"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q189505",
+    "year": "1975",
+    "en": "Jaws",
+    "hk": "大白鯊",
+    "tw": "大白鯊",
+    "imdb": "tt0073195"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q153886",
+    "year": "1920",
+    "en": "The Cabinet of Dr. Caligari",
+    "hk": "卡里加里醫生的密室",
+    "tw": "卡里加利博士的小屋",
+    "imdb": "tt0010323"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q164813",
+    "year": "2006",
+    "en": "Perfume: The Story of a Murderer",
+    "hk": "香水",
+    "tw": "香水",
+    "imdb": "tt0396171"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q163038",
+    "year": "1960",
+    "en": "Psycho",
+    "hk": "觸目驚心",
+    "tw": "驚魂記",
+    "imdb": "tt0054215"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q151895",
+    "year": "1922",
+    "en": "Nosferatu",
+    "hk": "吸血殭屍",
+    "tw": "不死殭屍—恐慄交響曲",
+    "imdb": "tt0013442"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q107325",
+    "year": "1992",
+    "en": "Bram Stoker's Dracula",
+    "hk": "吸血殭屍：驚情四百年",
+    "tw": "吸血鬼：真愛不死",
+    "imdb": "tt0103874"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q107325",
+    "year": "1993",
+    "en": "Bram Stoker's Dracula",
+    "hk": "吸血殭屍：驚情四百年",
+    "tw": "吸血鬼：真愛不死",
+    "imdb": "tt0103874"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q133654",
+    "year": "1991",
+    "en": "The Silence of the Lambs",
+    "hk": "沉默的羔羊",
+    "tw": "沉默的羔羊",
+    "imdb": "tt0102926"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q156069",
+    "year": "2007",
+    "en": "Resident Evil: Extinction",
+    "hk": "生化危機3：絕種生還者",
+    "tw": "惡靈古堡3：大滅絕",
+    "imdb": "tt0432021"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q159870",
+    "year": "2008",
+    "en": "Rambo",
+    "hk": "熱血回歸",
+    "tw": "第一滴血4",
+    "imdb": "tt0462499"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q155163",
+    "year": "2004",
+    "en": "Alien vs. Predator",
+    "hk": "異獸戰",
+    "tw": "異形戰場",
+    "imdb": "tt0370263"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q155163",
+    "year": "2005",
+    "en": "Alien vs. Predator",
+    "hk": "異獸戰",
+    "tw": "異形戰場",
+    "imdb": "tt0370263"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q84051",
+    "year": "2009",
+    "en": "Rise of the Gargoyles",
+    "hk": "魔獸襲地球",
+    "tw": "惡龍崛起",
+    "imdb": "tt1275786"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q153484",
+    "year": "2002",
+    "en": "Resident Evil",
+    "hk": "生化危機之變種生還者",
+    "tw": "2002惡靈古堡",
+    "imdb": "tt0120804"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q130687",
+    "year": "1972",
+    "en": "La cabina",
+    "hk": "電話亭",
+    "tw": "電話亭",
+    "imdb": "tt0065513"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q128493",
+    "year": "2010",
+    "en": "Machete",
+    "hk": "彎刀",
+    "tw": "彎刀",
+    "imdb": "tt0985694"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q161400",
+    "year": "2004",
+    "en": "Resident Evil: Apocalypse",
+    "hk": "生化危機之殲滅生還者",
+    "tw": "惡靈古堡2：啟示錄",
+    "imdb": "tt0318627"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q181400",
+    "year": "1995",
+    "en": "Gakkō no Kaidan",
+    "hk": "學校怪談",
+    "tw": "學校有鬼",
+    "imdb": "tt0229403"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q128187",
+    "year": "2013",
+    "en": "Machete Kills",
+    "hk": "索女．重炮．神經刀",
+    "tw": "殺千刀重出江湖",
+    "imdb": "tt2002718"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q183063",
+    "year": "1999",
+    "en": "The Sixth Sense",
+    "hk": "鬼眼",
+    "tw": "靈異第六感",
+    "imdb": "tt0167404"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q183063",
+    "year": "2000",
+    "en": "The Sixth Sense",
+    "hk": "鬼眼",
+    "tw": "靈異第六感",
+    "imdb": "tt0167404"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q127430",
+    "year": "1967",
+    "en": "King Kong Escapes",
+    "hk": "金剛的逆襲",
+    "tw": "金剛的逆襲",
+    "imdb": "tt0061868"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q127430",
+    "year": "1968",
+    "en": "King Kong Escapes",
+    "hk": "金剛的逆襲",
+    "tw": "金剛的逆襲",
+    "imdb": "tt0061868"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q127430",
+    "year": "1972",
+    "en": "King Kong Escapes",
+    "hk": "金剛的逆襲",
+    "tw": "金剛的逆襲",
+    "imdb": "tt0061868"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q144756",
+    "year": "2008",
+    "en": "Let the Right One In",
+    "hk": "血色童話",
+    "tw": "血色入侵",
+    "imdb": "tt1139797"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q144756",
+    "year": "2009",
+    "en": "Let the Right One In",
+    "hk": "血色童話",
+    "tw": "血色入侵",
+    "imdb": "tt1139797"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q116928",
+    "year": "2009",
+    "en": "The Twilight Saga: New Moon",
+    "hk": "吸血新世紀：新月傳奇",
+    "tw": "暮光之城2：新月",
+    "imdb": "tt1259571"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q180214",
+    "year": "2010",
+    "en": "Black Swan",
+    "hk": "黑天鵝",
+    "tw": "黑天鵝",
+    "imdb": "tt0947798"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q180214",
+    "year": "2011",
+    "en": "Black Swan",
+    "hk": "黑天鵝",
+    "tw": "黑天鵝",
+    "imdb": "tt0947798"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q122933268",
+    "year": "2024",
+    "en": "Heretic",
+    "hk": "門逃",
+    "tw": "異教詭屋",
+    "imdb": "tt28015403"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q123472063",
+    "year": "2024",
+    "en": "Smile 2",
+    "hk": "魅笑2",
+    "tw": "微笑2",
+    "imdb": "tt29268110"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q118212751",
+    "year": "2025",
+    "en": "Final Destination Bloodlines",
+    "hk": "死神來了：血脈",
+    "tw": "絕命終結站 血脈",
+    "imdb": "tt9619824"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q120986976",
+    "year": "2024",
+    "en": "Imaginary",
+    "hk": "熊出歿",
+    "tw": "伏慄熊",
+    "imdb": "tt26658104"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q119718080",
+    "year": "2023",
+    "en": "Late Night with the Devil",
+    "hk": "與魔鬼度深夜",
+    "tw": "與惡魔共度深夜",
+    "imdb": "tt14966898"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q119718080",
+    "year": "2024",
+    "en": "Late Night with the Devil",
+    "hk": "與魔鬼度深夜",
+    "tw": "與惡魔共度深夜",
+    "imdb": "tt14966898"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q118519174",
+    "year": "2023",
+    "en": "It Lives Inside",
+    "hk": "鬼上身",
+    "tw": "印咒：畢舍遮",
+    "imdb": "tt15683734"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q120758628",
+    "year": "2024",
+    "en": "Abigail",
+    "hk": "血滴姬",
+    "tw": "噬血芭蕾",
+    "imdb": "tt27489557"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q121572303",
+    "year": "2025",
+    "en": "Dust Bunny",
+    "hk": "怪奇魔塵事件",
+    "tw": "邦尼殺死他",
+    "imdb": "tt23172090"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q121572303",
+    "year": "2026",
+    "en": "Dust Bunny",
+    "hk": "怪奇魔塵事件",
+    "tw": "邦尼殺死他",
+    "imdb": "tt23172090"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q117842576",
+    "year": "2024",
+    "en": "The First Omen",
+    "hk": "第一凶兆",
+    "tw": "天魔：惡之初",
+    "imdb": "tt5672290"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q119064873",
+    "year": "2024",
+    "en": "Speak No Evil",
+    "hk": "有詭難言",
+    "tw": "邪惡勿語",
+    "imdb": "tt27534307"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q117842595",
+    "year": "2024",
+    "en": "Night Swim",
+    "hk": "游夜水",
+    "tw": "暗泳",
+    "imdb": "tt9682428"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q121433282",
+    "year": "2025",
+    "en": "Eddington",
+    "hk": "愛丁頓",
+    "tw": "瘋狂小鎮愛丁頓",
+    "imdb": "tt31176520"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q121547814",
+    "year": "2024",
+    "en": "The Watchers",
+    "hk": "窺探者",
+    "tw": "窺探者",
+    "imdb": "tt26736843"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q127602379",
+    "year": "2025",
+    "en": "Bring Her Back",
+    "hk": "還魂",
+    "tw": "滿血復活",
+    "imdb": "tt32246771"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q124077893",
+    "year": "2024",
+    "en": "Trap",
+    "hk": "圈套",
+    "tw": "圈套",
+    "imdb": "tt26753003"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q124435493",
+    "year": "2025",
+    "en": "Black Phone 2",
+    "hk": "接駁靈聲2",
+    "tw": "闇黑電話2",
+    "imdb": "tt29644189"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q124841936",
+    "year": "2025",
+    "en": "The Monkey",
+    "hk": "猴",
+    "tw": "史蒂芬金之猴子",
+    "imdb": "tt27714946"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q63991",
+    "year": "2001",
+    "en": "Trouble Every Day",
+    "hk": "血盆大口",
+    "tw": "此恨綿綿無絕期",
+    "imdb": "tt0204700"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q124482835",
+    "year": "2023",
+    "en": "Lumberjack the Monster",
+    "hk": "怪物樵夫",
+    "tw": "怪物樵夫",
+    "imdb": "tt28090490"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q123992189",
+    "year": "2024",
+    "en": "The Devil's Bath",
+    "hk": "惡魔的洗禮",
+    "tw": "惡魔的洗禮",
+    "imdb": "tt29141112"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q47296",
+    "year": "1976",
+    "en": "Family Plot",
+    "hk": "奇案",
+    "tw": "大巧局",
+    "imdb": "tt0074512"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q47296",
+    "year": "1977",
+    "en": "Family Plot",
+    "hk": "奇案",
+    "tw": "大巧局",
+    "imdb": "tt0074512"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q47296",
+    "year": "1978",
+    "en": "Family Plot",
+    "hk": "奇案",
+    "tw": "大巧局",
+    "imdb": "tt0074512"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q47296",
+    "year": "1979",
+    "en": "Family Plot",
+    "hk": "奇案",
+    "tw": "大巧局",
+    "imdb": "tt0074512"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q126199462",
+    "year": "2024",
+    "en": "Handsome Guys",
+    "hk": "沒有美色殺人狂",
+    "tw": "找死凶宅",
+    "imdb": "tt32475217"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q124758309",
+    "year": "2026",
+    "en": "Scream 7",
+    "hk": "奪命狂呼7",
+    "tw": "驚聲尖叫7",
+    "imdb": "tt27047903"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q124735657",
+    "year": "2026",
+    "en": "The Bride!",
+    "hk": "闇黑新娘",
+    "tw": "科學新娘！",
+    "imdb": "tt30851137"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q125473145",
+    "year": "2025",
+    "en": "Sinners",
+    "hk": "罪人們",
+    "tw": "罪人",
+    "imdb": "tt31193180"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q26644",
+    "year": "1962",
+    "en": "What Ever Happened to Baby Jane?",
+    "hk": "蘭閨驚變",
+    "tw": "姊妹情仇",
+    "imdb": "tt0056687"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q123910753",
+    "year": "2024",
+    "en": "Tarot",
+    "hk": "塔羅怨咒",
+    "tw": "絕命塔羅牌",
+    "imdb": "tt14088510"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q125392328",
+    "year": "2025",
+    "en": "28 Years Later",
+    "hk": "28年後",
+    "tw": "28年毀滅倒數",
+    "imdb": "tt10548174"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q18415",
+    "year": "1968",
+    "en": "Spirits of the Dead",
+    "hk": "攝魄勾魂",
+    "tw": "勾魂攝魄",
+    "imdb": "tt0063715"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q124216482",
+    "year": "2025",
+    "en": "Five Nights at Freddy's 2",
+    "hk": "玩具熊的五夜驚魂2",
+    "tw": "佛萊迪餐館之五夜驚魂2",
+    "imdb": "tt30274401"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q132192625",
+    "year": "2025",
+    "en": "Alpha",
+    "hk": "石殞",
+    "tw": "殞愛",
+    "imdb": "tt32275943"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q132192625",
+    "year": "2026",
+    "en": "Alpha",
+    "hk": "石殞",
+    "tw": "殞愛",
+    "imdb": "tt32275943"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q130044688",
+    "year": "2024",
+    "en": "My Boo",
+    "hk": "撞鬼遇到愛",
+    "tw": "哈囉！萌鬼屋",
+    "imdb": "tt32380407"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q135110499",
+    "year": "2025",
+    "en": "My Daughter Is a Zombie",
+    "hk": "調教我的喪屍女兒",
+    "tw": "我和我的殭屍女兒",
+    "imdb": "tt36553678"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q136522037",
+    "year": "2026",
+    "en": "They Will Kill You",
+    "hk": "殺死你",
+    "tw": "他們要殺你",
+    "imdb": "tt31728330"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q133505340",
+    "year": "2026",
+    "en": "Lee Cronin's The Mummy",
+    "hk": "李克寧 木乃伊",
+    "tw": "李克寧 墓乃伊",
+    "imdb": "tt32612507"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q130368011",
+    "year": "2025",
+    "en": "I Know What You Did Last Summer",
+    "hk": "舊年暑假搞乜鬼",
+    "tw": "是誰搞的鬼",
+    "imdb": "tt4045450"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q129423731",
+    "year": "2026",
+    "en": "28 Years Later: The Bone Temple",
+    "hk": "28年後：人骨聖殿",
+    "tw": "28年毀滅倒數：人骨聖殿",
+    "imdb": "tt32141377"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q128602012",
+    "year": "2025",
+    "en": "Until Dawn",
+    "hk": "Until Dawn 死亡輪迴",
+    "tw": "直到黎明",
+    "imdb": "tt30955489"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q133427678",
+    "year": "2025",
+    "en": "Good Boy",
+    "hk": "夜汪汪 心慌慌",
+    "tw": "乖狗狗",
+    "imdb": "tt35521922"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q133427678",
+    "year": "2026",
+    "en": "Good Boy",
+    "hk": "夜汪汪 心慌慌",
+    "tw": "乖狗狗",
+    "imdb": "tt35521922"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q132731331",
+    "year": "2026",
+    "en": "Evil Dead Burn",
+    "hk": "鬼玩人：煉獄",
+    "tw": "屍變焚場",
+    "imdb": "tt31170389"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q133575909",
+    "year": "2024",
+    "en": "Noise",
+    "hk": "家嘈屋斃",
+    "tw": "噪音殺機",
+    "imdb": "tt29845247"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q133885811",
+    "year": "2005",
+    "en": "Dangerous Animals",
+    "hk": "鯊膽殺人狂",
+    "tw": "鯊人魔",
+    "imdb": "tt32299316"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q133885811",
+    "year": "2025",
+    "en": "Dangerous Animals",
+    "hk": "鯊膽殺人狂",
+    "tw": "鯊人魔",
+    "imdb": "tt32299316"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q132200341",
+    "year": "2026",
+    "en": "Send Help",
+    "hk": "腦細天劫",
+    "tw": "荒島囚救",
+    "imdb": "tt8036976"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q131870558",
+    "year": "2025",
+    "en": "Together",
+    "hk": "長相黐守",
+    "tw": "永遠在一起",
+    "imdb": "tt31184028"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q133857446",
+    "year": "2025",
+    "en": "Primate",
+    "hk": "猩瘋血雨",
+    "tw": "猩瘋血雨",
+    "imdb": "tt33028778"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q133857446",
+    "year": "2026",
+    "en": "Primate",
+    "hk": "猩瘋血雨",
+    "tw": "猩瘋血雨",
+    "imdb": "tt33028778"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q886597",
+    "year": "1974",
+    "en": "The Texas Chain Saw Massacre",
+    "hk": "德州電鋸殺人狂",
+    "tw": "德州電鋸殺人狂",
+    "imdb": "tt0072271"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q886597",
+    "year": "1975",
+    "en": "The Texas Chain Saw Massacre",
+    "hk": "德州電鋸殺人狂",
+    "tw": "德州電鋸殺人狂",
+    "imdb": "tt0072271"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q886597",
+    "year": "1976",
+    "en": "The Texas Chain Saw Massacre",
+    "hk": "德州電鋸殺人狂",
+    "tw": "德州電鋸殺人狂",
+    "imdb": "tt0072271"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q886597",
+    "year": "1977",
+    "en": "The Texas Chain Saw Massacre",
+    "hk": "德州電鋸殺人狂",
+    "tw": "德州電鋸殺人狂",
+    "imdb": "tt0072271"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q886597",
+    "year": "1978",
+    "en": "The Texas Chain Saw Massacre",
+    "hk": "德州電鋸殺人狂",
+    "tw": "德州電鋸殺人狂",
+    "imdb": "tt0072271"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q886597",
+    "year": "1982",
+    "en": "The Texas Chain Saw Massacre",
+    "hk": "德州電鋸殺人狂",
+    "tw": "德州電鋸殺人狂",
+    "imdb": "tt0072271"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q886597",
+    "year": "1984",
+    "en": "The Texas Chain Saw Massacre",
+    "hk": "德州電鋸殺人狂",
+    "tw": "德州電鋸殺人狂",
+    "imdb": "tt0072271"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q865987",
+    "year": "1963",
+    "en": "The Haunting",
+    "hk": "猛鬼屋",
+    "tw": "邪屋",
+    "imdb": "tt0057129"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1132208",
+    "year": "1993",
+    "en": "Warlock: The Armageddon",
+    "hk": "撒旦回歸II 魔使勾魂",
+    "tw": "惡魔之子",
+    "imdb": "tt0108517"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1137310",
+    "year": "2007",
+    "en": "Death Proof",
+    "hk": "玩命·飛車·殺人狂",
+    "tw": "不死殺陣",
+    "imdb": "tt1028528"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1198770",
+    "year": "1999",
+    "en": "The Devil and Ms. D",
+    "hk": "魔鬼‧性‧狂想曲",
+    "tw": "魔鬼、性、狂想曲",
+    "imdb": "tt0172515"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q974771",
+    "year": "1986",
+    "en": "Deadly Friend",
+    "hk": "艷鬼人魔",
+    "tw": "隔壁的女孩",
+    "imdb": "tt0090917"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q974771",
+    "year": "1987",
+    "en": "Deadly Friend",
+    "hk": "艷鬼人魔",
+    "tw": "隔壁的女孩",
+    "imdb": "tt0090917"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1051023",
+    "year": "2012",
+    "en": "Frankenweenie",
+    "hk": "怪誕復活狗",
+    "tw": "科學怪犬",
+    "imdb": "tt1142977"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1051023",
+    "year": "2013",
+    "en": "Frankenweenie",
+    "hk": "怪誕復活狗",
+    "tw": "科學怪犬",
+    "imdb": "tt1142977"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q964657",
+    "year": "2011",
+    "en": "The Darkest Hour",
+    "hk": "世紀末光煞",
+    "tw": "黑暗時刻",
+    "imdb": "tt1093357"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q923911",
+    "year": "2007",
+    "en": "The Orphanage",
+    "hk": "凶宅兒魂",
+    "tw": "靈異孤兒院",
+    "imdb": "tt0464141"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q979196",
+    "year": "1998",
+    "en": "Psycho",
+    "hk": "觸目驚心",
+    "tw": "1999 驚魂記",
+    "imdb": "tt0155975"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q979196",
+    "year": "1999",
+    "en": "Psycho",
+    "hk": "觸目驚心",
+    "tw": "1999 驚魂記",
+    "imdb": "tt0155975"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1056921",
+    "year": "2011",
+    "en": "Paranormal Activity 3",
+    "hk": "午夜再來嚇",
+    "tw": "鬼入鏡3",
+    "imdb": "tt1778304"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1145824",
+    "year": "1985",
+    "en": "A Nightmare on Elm Street 2: Freddy's Revenge",
+    "hk": "猛鬼街第二集猛鬼纒身",
+    "tw": "夜半鬼抱我",
+    "imdb": "tt0089686"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1145824",
+    "year": "1987",
+    "en": "A Nightmare on Elm Street 2: Freddy's Revenge",
+    "hk": "猛鬼街第二集猛鬼纒身",
+    "tw": "夜半鬼抱我",
+    "imdb": "tt0089686"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1144476",
+    "year": "1997",
+    "en": "Cure",
+    "hk": "X聖治",
+    "tw": "X物語",
+    "imdb": "tt0123948"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1144476",
+    "year": "2001",
+    "en": "Cure",
+    "hk": "X聖治",
+    "tw": "X物語",
+    "imdb": "tt0123948"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q908213",
+    "year": "1989",
+    "en": "Pet Sematary",
+    "hk": "夜半仔敲門",
+    "tw": "禁入墳場",
+    "imdb": "tt0098084"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1212537",
+    "year": "1971",
+    "en": "Fright",
+    "hk": "驚心動魄殺人夜",
+    "tw": "怪屋驚魂",
+    "imdb": "tt0067119"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1212537",
+    "year": "1972",
+    "en": "Fright",
+    "hk": "驚心動魄殺人夜",
+    "tw": "怪屋驚魂",
+    "imdb": "tt0067119"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q897429",
+    "year": "1992",
+    "en": "Braindead",
+    "hk": "群屍玩過界",
+    "tw": "新空房禁地",
+    "imdb": "tt0103873"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q897429",
+    "year": "1993",
+    "en": "Braindead",
+    "hk": "群屍玩過界",
+    "tw": "新空房禁地",
+    "imdb": "tt0103873"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1050815",
+    "year": "1998",
+    "en": "Halloween H20: 20 Years Later",
+    "hk": "嚇足20年：月光光心慌慌終極篇",
+    "tw": "H20抓鬼節",
+    "imdb": "tt0120694"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1199722",
+    "year": "1971",
+    "en": "The Night Visitor",
+    "hk": "智多星棋差一着",
+    "tw": "夜之魔",
+    "imdb": "tt0066141"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1199722",
+    "year": "1972",
+    "en": "The Night Visitor",
+    "hk": "智多星棋差一着",
+    "tw": "夜之魔",
+    "imdb": "tt0066141"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1199722",
+    "year": "1973",
+    "en": "The Night Visitor",
+    "hk": "智多星棋差一着",
+    "tw": "夜之魔",
+    "imdb": "tt0066141"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1190492",
+    "year": "2007",
+    "en": "P2",
+    "hk": "奪命停車場",
+    "tw": "停車場夜驚魂",
+    "imdb": "tt0804516"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q221587",
+    "year": "1972",
+    "en": "Frenzy",
+    "hk": "奪命狂兇",
+    "tw": "狂兇記",
+    "imdb": "tt0068611"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q246391",
+    "year": "2012",
+    "en": "Rec 3: Genesis",
+    "hk": "80分鐘死亡直播之變種屍新娘",
+    "tw": "錄到鬼3 腥嫁娘",
+    "imdb": "tt1649444"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1332274",
+    "year": "1996",
+    "en": "The Frighteners",
+    "hk": "不可思議的勾魂事件",
+    "tw": "神通鬼大",
+    "imdb": "tt0116365"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1332274",
+    "year": "1998",
+    "en": "The Frighteners",
+    "hk": "不可思議的勾魂事件",
+    "tw": "神通鬼大",
+    "imdb": "tt0116365"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q235742",
+    "year": "2012",
+    "en": "The Raven",
+    "hk": "神探愛倫坡:黑鴉兇殺案",
+    "tw": "神探愛倫坡:黑鴉疑雲",
+    "imdb": "tt1486192"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1214896",
+    "year": "2002",
+    "en": "The Mothman Prophecies",
+    "hk": "追命慌言",
+    "tw": "天蛾人",
+    "imdb": "tt0265349"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q240713",
+    "year": "2008",
+    "en": "The Mummy: Tomb of the Dragon Emperor",
+    "hk": "盜墓迷城3",
+    "tw": "神鬼傳奇3",
+    "imdb": "tt0859163"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1212537",
+    "year": "1973",
+    "en": "Fright",
+    "hk": "驚心動魄殺人夜",
+    "tw": "怪屋驚魂",
+    "imdb": "tt0067119"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1212537",
+    "year": "1975",
+    "en": "Fright",
+    "hk": "驚心動魄殺人夜",
+    "tw": "怪屋驚魂",
+    "imdb": "tt0067119"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1215052",
+    "year": "1972",
+    "en": "Tombs of the Blind Dead",
+    "hk": "猛鬼大暴動",
+    "tw": "墓地亡靈",
+    "imdb": "tt0067500"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1215052",
+    "year": "1973",
+    "en": "Tombs of the Blind Dead",
+    "hk": "猛鬼大暴動",
+    "tw": "墓地亡靈",
+    "imdb": "tt0067500"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1215052",
+    "year": "1974",
+    "en": "Tombs of the Blind Dead",
+    "hk": "猛鬼大暴動",
+    "tw": "墓地亡靈",
+    "imdb": "tt0067500"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1215041",
+    "year": "1973",
+    "en": "Death Carries a Cane",
+    "hk": "色慾橫流",
+    "tw": "午夜魔手",
+    "imdb": "tt0069064"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1215041",
+    "year": "1974",
+    "en": "Death Carries a Cane",
+    "hk": "色慾橫流",
+    "tw": "午夜魔手",
+    "imdb": "tt0069064"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1215041",
+    "year": "1975",
+    "en": "Death Carries a Cane",
+    "hk": "色慾橫流",
+    "tw": "午夜魔手",
+    "imdb": "tt0069064"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1215041",
+    "year": "1981",
+    "en": "Death Carries a Cane",
+    "hk": "色慾橫流",
+    "tw": "午夜魔手",
+    "imdb": "tt0069064"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1215041",
+    "year": "1984",
+    "en": "Death Carries a Cane",
+    "hk": "色慾橫流",
+    "tw": "午夜魔手",
+    "imdb": "tt0069064"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q263583",
+    "year": "1958",
+    "en": "House on Haunted Hill",
+    "hk": "鬼屋驚魂",
+    "tw": "迷魂樓",
+    "imdb": "tt0051744"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q263583",
+    "year": "1959",
+    "en": "House on Haunted Hill",
+    "hk": "鬼屋驚魂",
+    "tw": "迷魂樓",
+    "imdb": "tt0051744"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q221103",
+    "year": "1978",
+    "en": "Halloween",
+    "hk": "月光光心慌慌",
+    "tw": "月光光心慌慌",
+    "imdb": "tt0077651"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q221103",
+    "year": "1979",
+    "en": "Halloween",
+    "hk": "月光光心慌慌",
+    "tw": "月光光心慌慌",
+    "imdb": "tt0077651"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1253891",
+    "year": "1992",
+    "en": "Dr. Giggles",
+    "hk": "劏人狂魔",
+    "tw": "解剖生人",
+    "imdb": "tt0104139"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q230488",
+    "year": "1981",
+    "en": "Ghost Story",
+    "hk": "鬼勾魂",
+    "tw": "鬼故事",
+    "imdb": "tt0082449"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1265160",
+    "year": "2004",
+    "en": "Dumplings",
+    "hk": "餃子",
+    "tw": "餃子",
+    "imdb": "tt0472458"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1265160",
+    "year": "2005",
+    "en": "Dumplings",
+    "hk": "餃子",
+    "tw": "餃子",
+    "imdb": "tt0472458"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1265160",
+    "year": "2006",
+    "en": "Dumplings",
+    "hk": "餃子",
+    "tw": "餃子",
+    "imdb": "tt0472458"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1214972",
+    "year": "1994",
+    "en": "In the Mouth of Madness",
+    "hk": "完全猛鬼手冊",
+    "tw": "戰慄黑洞",
+    "imdb": "tt0113409"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1214972",
+    "year": "1995",
+    "en": "In the Mouth of Madness",
+    "hk": "完全猛鬼手冊",
+    "tw": "戰慄黑洞",
+    "imdb": "tt0113409"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q302174",
+    "year": "1997",
+    "en": "I Know What You Did Last Summer",
+    "hk": "舊年暑假搞乜鬼",
+    "tw": "是誰搞的鬼",
+    "imdb": "tt0119345"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q302174",
+    "year": "1998",
+    "en": "I Know What You Did Last Summer",
+    "hk": "舊年暑假搞乜鬼",
+    "tw": "是誰搞的鬼",
+    "imdb": "tt0119345"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q323392",
+    "year": "2011",
+    "en": "Scream 4",
+    "hk": "奪命狂呼4",
+    "tw": "驚聲尖叫4",
+    "imdb": "tt1262416"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q279378",
+    "year": "1931",
+    "en": "Dracula",
+    "hk": "殭屍誌異",
+    "tw": "吸血鬼",
+    "imdb": "tt0021814"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q373362",
+    "year": "1987",
+    "en": "A Nightmare on Elm Street 3: Dream Warriors",
+    "hk": "猛鬼街第三集揾替身",
+    "tw": "猛鬼逛街",
+    "imdb": "tt0093629"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q373362",
+    "year": "1988",
+    "en": "A Nightmare on Elm Street 3: Dream Warriors",
+    "hk": "猛鬼街第三集揾替身",
+    "tw": "猛鬼逛街",
+    "imdb": "tt0093629"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q276392",
+    "year": "2006",
+    "en": "Saw III",
+    "hk": "恐懼鬥室3 死神在齒",
+    "tw": "奪魂鋸3",
+    "imdb": "tt0489270"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q276392",
+    "year": "2007",
+    "en": "Saw III",
+    "hk": "恐懼鬥室3 死神在齒",
+    "tw": "奪魂鋸3",
+    "imdb": "tt0489270"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q380667",
+    "year": "2010",
+    "en": "Predators",
+    "hk": "鐵血戰士S",
+    "tw": "終極戰士團",
+    "imdb": "tt1424381"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q326319",
+    "year": "2007",
+    "en": "Saw IV",
+    "hk": "恐懼鬥室4 回頭是岸",
+    "tw": "奪魂鋸4",
+    "imdb": "tt0890870"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q326319",
+    "year": "2008",
+    "en": "Saw IV",
+    "hk": "恐懼鬥室4 回頭是岸",
+    "tw": "奪魂鋸4",
+    "imdb": "tt0890870"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q272608",
+    "year": "2001",
+    "en": "Mulholland Drive",
+    "hk": "失憶大道",
+    "tw": "穆荷蘭大道",
+    "imdb": "tt0166924"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q272608",
+    "year": "2002",
+    "en": "Mulholland Drive",
+    "hk": "失憶大道",
+    "tw": "穆荷蘭大道",
+    "imdb": "tt0166924"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q372514",
+    "year": "1987",
+    "en": "RoboCop",
+    "hk": "鐵甲威龍",
+    "tw": "機器戰警",
+    "imdb": "tt0093870"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q372514",
+    "year": "1988",
+    "en": "RoboCop",
+    "hk": "鐵甲威龍",
+    "tw": "機器戰警",
+    "imdb": "tt0093870"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q289204",
+    "year": "1997",
+    "en": "Lost Highway",
+    "hk": "妖夜慌踪",
+    "tw": "驚狂",
+    "imdb": "tt0116922"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q284042",
+    "year": "2008",
+    "en": "Resident Evil: Degeneration",
+    "hk": "生化危機：惡化",
+    "tw": "惡靈古堡：惡化",
+    "imdb": "tt1174954"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q309048",
+    "year": "1933",
+    "en": "King Kong",
+    "hk": "齊天大聖",
+    "tw": "金剛",
+    "imdb": "tt0024216"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q329434",
+    "year": "1984",
+    "en": "A Nightmare on Elm Street",
+    "hk": "猛鬼街",
+    "tw": "半夜鬼上床",
+    "imdb": "tt0087800"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q329434",
+    "year": "1985",
+    "en": "A Nightmare on Elm Street",
+    "hk": "猛鬼街",
+    "tw": "半夜鬼上床",
+    "imdb": "tt0087800"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q324557",
+    "year": "2010",
+    "en": "Resident Evil: Afterlife",
+    "hk": "生化危機3D：戰神再生",
+    "tw": "惡靈古堡4：陰陽界",
+    "imdb": "tt1220634"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q326177",
+    "year": "2008",
+    "en": "Saw V",
+    "hk": "恐懼鬥室V：人面獸心",
+    "tw": "奪魂鋸5",
+    "imdb": "tt1132626"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q326177",
+    "year": "2009",
+    "en": "Saw V",
+    "hk": "恐懼鬥室V：人面獸心",
+    "tw": "奪魂鋸5",
+    "imdb": "tt1132626"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q364361",
+    "year": "2002",
+    "en": "Double Vision",
+    "hk": "雙瞳",
+    "tw": "雙瞳",
+    "imdb": "tt0284066"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q270410",
+    "year": "2005",
+    "en": "Saw II",
+    "hk": "恐懼鬥室2 死亡困局",
+    "tw": "奪魂鋸2",
+    "imdb": "tt0432348"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q270410",
+    "year": "2006",
+    "en": "Saw II",
+    "hk": "恐懼鬥室2 死亡困局",
+    "tw": "奪魂鋸2",
+    "imdb": "tt0432348"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q391943",
+    "year": "2012",
+    "en": "Lesson of the Evil",
+    "hk": "惡之教典",
+    "tw": "惡之教典",
+    "imdb": "tt2294473"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q389911",
+    "year": "1979",
+    "en": "The Brood",
+    "hk": "魔胎",
+    "tw": "嬰靈",
+    "imdb": "tt0078908"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q389911",
+    "year": "1980",
+    "en": "The Brood",
+    "hk": "魔胎",
+    "tw": "嬰靈",
+    "imdb": "tt0078908"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q389911",
+    "year": "1981",
+    "en": "The Brood",
+    "hk": "魔胎",
+    "tw": "嬰靈",
+    "imdb": "tt0078908"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q389911",
+    "year": "1982",
+    "en": "The Brood",
+    "hk": "魔胎",
+    "tw": "嬰靈",
+    "imdb": "tt0078908"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q389911",
+    "year": "1987",
+    "en": "The Brood",
+    "hk": "魔胎",
+    "tw": "嬰靈",
+    "imdb": "tt0078908"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q381028",
+    "year": "2007",
+    "en": "Paranormal Activity",
+    "hk": "午夜靈異錄像",
+    "tw": "靈動：鬼影實錄",
+    "imdb": "tt1179904"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q381028",
+    "year": "2009",
+    "en": "Paranormal Activity",
+    "hk": "午夜靈異錄像",
+    "tw": "靈動：鬼影實錄",
+    "imdb": "tt1179904"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q387414",
+    "year": "2009",
+    "en": "Orphan",
+    "hk": "孤疑",
+    "tw": "孤兒怨",
+    "imdb": "tt1148204"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q427296",
+    "year": "2010",
+    "en": "The Crazies",
+    "hk": "瘋殺禁區",
+    "tw": "屍心瘋",
+    "imdb": "tt0455407"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q498287",
+    "year": "2013",
+    "en": "Hansel & Gretel: Witch Hunters",
+    "hk": "漢澤爾與格萊特：女巫獵人",
+    "tw": "女巫獵人",
+    "imdb": "tt1428538"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q478395",
+    "year": "1960",
+    "en": "Peeping Tom",
+    "hk": "魔光血影",
+    "tw": "攝魂人",
+    "imdb": "tt0054167"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q478395",
+    "year": "1961",
+    "en": "Peeping Tom",
+    "hk": "魔光血影",
+    "tw": "攝魂人",
+    "imdb": "tt0054167"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q464042",
+    "year": "1997",
+    "en": "Anaconda",
+    "hk": "狂蟒之災1",
+    "tw": "大蟒蛇：神出鬼沒",
+    "imdb": "tt0118615"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q504961",
+    "year": "1927",
+    "en": "The Lodger: A Story of the London Fog",
+    "hk": "房客",
+    "tw": "怪房客：倫敦霧夜奇案",
+    "imdb": "tt0017075"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q461540",
+    "year": "2004",
+    "en": "Hellboy",
+    "hk": "天魔特攻",
+    "tw": "地獄怪客",
+    "imdb": "tt0167190"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q466792",
+    "year": "1983",
+    "en": "The Dead Zone",
+    "hk": "觸靈",
+    "tw": "再死一次",
+    "imdb": "tt0085407"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q466792",
+    "year": "1984",
+    "en": "The Dead Zone",
+    "hk": "觸靈",
+    "tw": "再死一次",
+    "imdb": "tt0085407"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q474093",
+    "year": "2011",
+    "en": "The Girl with the Dragon Tattoo",
+    "hk": "龍紋身的女孩",
+    "tw": "龍紋身的女孩",
+    "imdb": "tt1568346"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q474093",
+    "year": "2012",
+    "en": "The Girl with the Dragon Tattoo",
+    "hk": "龍紋身的女孩",
+    "tw": "龍紋身的女孩",
+    "imdb": "tt1568346"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q544434",
+    "year": "1971",
+    "en": "Play Misty for Me",
+    "hk": "飛來艷福閻王帖",
+    "tw": "迷霧追魂",
+    "imdb": "tt0067588"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q544434",
+    "year": "1972",
+    "en": "Play Misty for Me",
+    "hk": "飛來艷福閻王帖",
+    "tw": "迷霧追魂",
+    "imdb": "tt0067588"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q544434",
+    "year": "1973",
+    "en": "Play Misty for Me",
+    "hk": "飛來艷福閻王帖",
+    "tw": "迷霧追魂",
+    "imdb": "tt0067588"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q544434",
+    "year": "1974",
+    "en": "Play Misty for Me",
+    "hk": "飛來艷福閻王帖",
+    "tw": "迷霧追魂",
+    "imdb": "tt0067588"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q486239",
+    "year": "2003",
+    "en": "Saw",
+    "hk": "恐懼鬥室",
+    "tw": "奪魂鋸",
+    "imdb": "tt0387564"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q486239",
+    "year": "2004",
+    "en": "Saw",
+    "hk": "恐懼鬥室",
+    "tw": "奪魂鋸",
+    "imdb": "tt0387564"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q486239",
+    "year": "2005",
+    "en": "Saw",
+    "hk": "恐懼鬥室",
+    "tw": "奪魂鋸",
+    "imdb": "tt0387564"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q468700",
+    "year": "1986",
+    "en": "The Fly",
+    "hk": "變形人魔",
+    "tw": "變蠅人",
+    "imdb": "tt0091064"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q468700",
+    "year": "1987",
+    "en": "The Fly",
+    "hk": "變形人魔",
+    "tw": "變蠅人",
+    "imdb": "tt0091064"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q493807",
+    "year": "1987",
+    "en": "Angel Heart",
+    "hk": "天使追魂",
+    "tw": "天使心",
+    "imdb": "tt0092563"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q488222",
+    "year": "2006",
+    "en": "The Host",
+    "hk": "韓流怪嚇",
+    "tw": "駭人怪物",
+    "imdb": "tt0468492"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q488222",
+    "year": "2007",
+    "en": "The Host",
+    "hk": "韓流怪嚇",
+    "tw": "駭人怪物",
+    "imdb": "tt0468492"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q483780",
+    "year": "2009",
+    "en": "Thirst",
+    "hk": "饑渴誘罪",
+    "tw": "蝙蝠：血色情慾",
+    "imdb": "tt0762073"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1410735",
+    "year": "1989",
+    "en": "A Nightmare on Elm Street 5: The Dream Child",
+    "hk": "猛鬼街第五集：夜夜鬼纏身",
+    "tw": "猛鬼怪胎",
+    "imdb": "tt0097981"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1410735",
+    "year": "1990",
+    "en": "A Nightmare on Elm Street 5: The Dream Child",
+    "hk": "猛鬼街第五集：夜夜鬼纏身",
+    "tw": "猛鬼怪胎",
+    "imdb": "tt0097981"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q607179",
+    "year": "1968",
+    "en": "Rosemary's Baby",
+    "hk": "魔鬼怪嬰",
+    "tw": "失嬰記",
+    "imdb": "tt0063522"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q660950",
+    "year": "1986",
+    "en": "Blue Velvet",
+    "hk": "藍色夜合花",
+    "tw": "藍絲絨",
+    "imdb": "tt0090756"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q551823",
+    "year": "1981",
+    "en": "Scanners",
+    "hk": "奪命兇眼",
+    "tw": "掃描者大決鬥",
+    "imdb": "tt0081455"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q551823",
+    "year": "1982",
+    "en": "Scanners",
+    "hk": "奪命兇眼",
+    "tw": "掃描者大決鬥",
+    "imdb": "tt0081455"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q551823",
+    "year": "1983",
+    "en": "Scanners",
+    "hk": "奪命兇眼",
+    "tw": "掃描者大決鬥",
+    "imdb": "tt0081455"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q627060",
+    "year": "1973",
+    "en": "The Crazies",
+    "hk": "殺出狂人鎮",
+    "tw": "屍心瘋",
+    "imdb": "tt0069895"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q627060",
+    "year": "1974",
+    "en": "The Crazies",
+    "hk": "殺出狂人鎮",
+    "tw": "屍心瘋",
+    "imdb": "tt0069895"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q627060",
+    "year": "1978",
+    "en": "The Crazies",
+    "hk": "殺出狂人鎮",
+    "tw": "屍心瘋",
+    "imdb": "tt0069895"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q627060",
+    "year": "1979",
+    "en": "The Crazies",
+    "hk": "殺出狂人鎮",
+    "tw": "屍心瘋",
+    "imdb": "tt0069895"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q627060",
+    "year": "1983",
+    "en": "The Crazies",
+    "hk": "殺出狂人鎮",
+    "tw": "屍心瘋",
+    "imdb": "tt0069895"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q604449",
+    "year": "2003",
+    "en": "Identity",
+    "hk": "致命身份",
+    "tw": "致命ID",
+    "imdb": "tt0309698"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1516994",
+    "year": "1975",
+    "en": "Deep Red",
+    "hk": "深夜止步",
+    "tw": "深夜止步",
+    "imdb": "tt0073582"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1516994",
+    "year": "1976",
+    "en": "Deep Red",
+    "hk": "深夜止步",
+    "tw": "深夜止步",
+    "imdb": "tt0073582"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1364051",
+    "year": "1988",
+    "en": "A Nightmare on Elm Street 4: The Dream Master",
+    "hk": "猛鬼街第四集幽冥鬼手",
+    "tw": "幽冥鬼手",
+    "imdb": "tt0095742"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1364051",
+    "year": "1989",
+    "en": "A Nightmare on Elm Street 4: The Dream Master",
+    "hk": "猛鬼街第四集幽冥鬼手",
+    "tw": "幽冥鬼手",
+    "imdb": "tt0095742"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q642842",
+    "year": "1958",
+    "en": "Dracula",
+    "hk": "吸血殭屍",
+    "tw": "古堡怪客",
+    "imdb": "tt0051554"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q631947",
+    "year": "1964",
+    "en": "Hush... Hush, Sweet Charlotte",
+    "hk": "最毒婦人心",
+    "tw": "最毒婦人心",
+    "imdb": "tt0058213"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q573104",
+    "year": "2004",
+    "en": "Godsend",
+    "hk": "複製兒魂",
+    "tw": "嬰魂",
+    "imdb": "tt0335121"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q716759",
+    "year": "2009",
+    "en": "Anacondas: Trail of Blood",
+    "hk": "狂蟒之災4",
+    "tw": "大蟒蛇4：血路斑駁",
+    "imdb": "tt1150934"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q661847",
+    "year": "2011",
+    "en": "Final Destination 5",
+    "hk": "死神5來了",
+    "tw": "絕命終結站5",
+    "imdb": "tt1622979"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q18151446",
+    "year": "2015",
+    "en": "Knock Knock",
+    "hk": "夜半女敲門",
+    "tw": "當辣妹來敲門",
+    "imdb": "tt3605418"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q18151446",
+    "year": "2016",
+    "en": "Knock Knock",
+    "hk": "夜半女敲門",
+    "tw": "當辣妹來敲門",
+    "imdb": "tt3605418"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q116032682",
+    "year": "2024",
+    "en": "MaXXXine",
+    "hk": "血腥瑪辛",
+    "tw": "血腥瑪辛",
+    "imdb": "tt22048412"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q725552",
+    "year": "1990",
+    "en": "Misery",
+    "hk": "危情十日",
+    "tw": "戰慄遊戲",
+    "imdb": "tt0100157"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q725552",
+    "year": "1991",
+    "en": "Misery",
+    "hk": "危情十日",
+    "tw": "戰慄遊戲",
+    "imdb": "tt0100157"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q660950",
+    "year": "1987",
+    "en": "Blue Velvet",
+    "hk": "藍色夜合花",
+    "tw": "藍絲絨",
+    "imdb": "tt0090756"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q115804772",
+    "year": "2023",
+    "en": "Dream Scenario",
+    "hk": "大叔夢中人",
+    "tw": "夢行者保羅",
+    "imdb": "tt21942866"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q115804772",
+    "year": "2024",
+    "en": "Dream Scenario",
+    "hk": "大叔夢中人",
+    "tw": "夢行者保羅",
+    "imdb": "tt21942866"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q117210104",
+    "year": "2023",
+    "en": "Thanksgiving",
+    "hk": "血腥假期",
+    "tw": "恐怖感恩劫",
+    "imdb": "tt1448754"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q116980365",
+    "year": "2024",
+    "en": "Immaculate",
+    "hk": "魔胎",
+    "tw": "鬼聖胎",
+    "imdb": "tt23137390"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q31213145",
+    "year": "1974",
+    "en": "Ghost of the Mirror",
+    "hk": "古鏡幽魂",
+    "tw": "古鏡幽魂",
+    "imdb": "tt0071586"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q116470610",
+    "year": "2024",
+    "en": "Longlegs",
+    "hk": "長腿",
+    "tw": "長腿",
+    "imdb": "tt23468450"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q675618",
+    "year": "2002",
+    "en": "The Eye",
+    "hk": "見鬼",
+    "tw": "見鬼",
+    "imdb": "tt0325655"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q21869840",
+    "year": "2016",
+    "en": "Split",
+    "hk": "思·裂",
+    "tw": "分裂",
+    "imdb": "tt4972582"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q693745",
+    "year": "2001",
+    "en": "Valentine",
+    "hk": "玩盡殺絕情人節",
+    "tw": "致命砍人節",
+    "imdb": "tt0242998"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q117253366",
+    "year": "2024",
+    "en": "The Wailing",
+    "hk": "凶靈摧花咒",
+    "tw": "泣聲驚魂",
+    "imdb": "tt26750774"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q117253366",
+    "year": "2025",
+    "en": "The Wailing",
+    "hk": "凶靈摧花咒",
+    "tw": "泣聲驚魂",
+    "imdb": "tt26750774"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q20899737",
+    "year": "2016",
+    "en": "Shin Godzilla",
+    "hk": "真·哥斯拉",
+    "tw": "正宗哥吉拉",
+    "imdb": "tt4262980"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q20899737",
+    "year": "2017",
+    "en": "Shin Godzilla",
+    "hk": "真·哥斯拉",
+    "tw": "正宗哥吉拉",
+    "imdb": "tt4262980"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q21512706",
+    "year": "2023",
+    "en": "Five Nights at Freddy's",
+    "hk": "玩具熊的五夜驚魂",
+    "tw": "佛萊迪餐館之五夜驚魂",
+    "imdb": "tt4589218"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q39070473",
+    "year": "2018",
+    "en": "A Quiet Place",
+    "hk": "無聲絕境",
+    "tw": "噤界",
+    "imdb": "tt6644200"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q717447",
+    "year": "2006",
+    "en": "Silk",
+    "hk": "詭絲",
+    "tw": "詭絲",
+    "imdb": "tt0486480"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q666082",
+    "year": "1961",
+    "en": "The Innocents",
+    "hk": "古堡魅影",
+    "tw": "古屋驚魂",
+    "imdb": "tt0055018"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q666082",
+    "year": "1962",
+    "en": "The Innocents",
+    "hk": "古堡魅影",
+    "tw": "古屋驚魂",
+    "imdb": "tt0055018"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q116193178",
+    "year": "2022",
+    "en": "Talk to Me",
+    "hk": "手靈",
+    "tw": "鬼手鬼手 請開口",
+    "imdb": "tt10638522"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q116193178",
+    "year": "2023",
+    "en": "Talk to Me",
+    "hk": "手靈",
+    "tw": "鬼手鬼手 請開口",
+    "imdb": "tt10638522"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q687068",
+    "year": "2003",
+    "en": "The Twins Effect",
+    "hk": "千機變",
+    "tw": "千機變",
+    "imdb": "tt0351887"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q10670621",
+    "year": "1970",
+    "en": "Fear Has 1000 Eyes",
+    "hk": "魔鬼淫娃",
+    "tw": "她是惡魔",
+    "imdb": "tt0070703"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q7771741",
+    "year": "1998",
+    "en": "The Untold Story 2",
+    "hk": "人肉叉燒包II之天誅地滅",
+    "tw": "人肉叉燒包II之天誅地滅",
+    "imdb": "tt0186658"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1972417",
+    "year": "2012",
+    "en": "The Possession",
+    "hk": "陰魂轉讓",
+    "tw": "聚魔櫃",
+    "imdb": "tt0431021"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1537099",
+    "year": "1977",
+    "en": "Ultimo mondo cannibale",
+    "hk": "食人族殘酷世界",
+    "tw": "最後吃人族",
+    "imdb": "tt0078437"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1963096",
+    "year": "1977",
+    "en": "Emanuelle and the Last Cannibals",
+    "hk": "性愛艾曼妞",
+    "tw": "野性的獵物",
+    "imdb": "tt0075984"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1963096",
+    "year": "1978",
+    "en": "Emanuelle and the Last Cannibals",
+    "hk": "性愛艾曼妞",
+    "tw": "野性的獵物",
+    "imdb": "tt0075984"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1963096",
+    "year": "1979",
+    "en": "Emanuelle and the Last Cannibals",
+    "hk": "性愛艾曼妞",
+    "tw": "野性的獵物",
+    "imdb": "tt0075984"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1963096",
+    "year": "1980",
+    "en": "Emanuelle and the Last Cannibals",
+    "hk": "性愛艾曼妞",
+    "tw": "野性的獵物",
+    "imdb": "tt0075984"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1963096",
+    "year": "1981",
+    "en": "Emanuelle and the Last Cannibals",
+    "hk": "性愛艾曼妞",
+    "tw": "野性的獵物",
+    "imdb": "tt0075984"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q3358646",
+    "year": "2012",
+    "en": "Outpost: Black Sun",
+    "hk": "死亡哨站II：黑太陽",
+    "tw": "獵殺前線2 : 黑死太陽",
+    "imdb": "tt1418712"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q3205542",
+    "year": "1971",
+    "en": "The Strange Vice of Mrs. Wardh",
+    "hk": "辣手情狂",
+    "tw": "別怕！茱莉",
+    "imdb": "tt0066412"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q3205542",
+    "year": "1972",
+    "en": "The Strange Vice of Mrs. Wardh",
+    "hk": "辣手情狂",
+    "tw": "別怕！茱莉",
+    "imdb": "tt0066412"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q3205542",
+    "year": "1975",
+    "en": "The Strange Vice of Mrs. Wardh",
+    "hk": "辣手情狂",
+    "tw": "別怕！茱莉",
+    "imdb": "tt0066412"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q16253888",
+    "year": "2014",
+    "en": "Ouija",
+    "hk": "死亡占卜",
+    "tw": "碟仙",
+    "imdb": "tt1204977"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q16253888",
+    "year": "2015",
+    "en": "Ouija",
+    "hk": "死亡占卜",
+    "tw": "碟仙",
+    "imdb": "tt1204977"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q3231493",
+    "year": "1977",
+    "en": "Dogs",
+    "hk": "癲狗",
+    "tw": "狗",
+    "imdb": "tt0074419"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1538253",
+    "year": "1961",
+    "en": "Gorgo",
+    "hk": "海陸空圍攻：萬年怪獸",
+    "tw": "戈戈",
+    "imdb": "tt0054938"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1783930",
+    "year": "2009",
+    "en": "Triangle",
+    "hk": "汪洋血迷宫",
+    "tw": "汪洋血迷宮",
+    "imdb": "tt1187064"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q2420676",
+    "year": "1956",
+    "en": "Rodan",
+    "hk": "空中大怪獸拉頓",
+    "tw": "飛天大怪獸",
+    "imdb": "tt0049782"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q2420676",
+    "year": "1957",
+    "en": "Rodan",
+    "hk": "空中大怪獸拉頓",
+    "tw": "飛天大怪獸",
+    "imdb": "tt0049782"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q2420676",
+    "year": "1958",
+    "en": "Rodan",
+    "hk": "空中大怪獸拉頓",
+    "tw": "飛天大怪獸",
+    "imdb": "tt0049782"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1637826",
+    "year": "2011",
+    "en": "Juan of the Dead",
+    "hk": "夏灣拿獵屍王",
+    "tw": "死不了的阿璜",
+    "imdb": "tt1838571"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1637826",
+    "year": "2012",
+    "en": "Juan of the Dead",
+    "hk": "夏灣拿獵屍王",
+    "tw": "死不了的阿璜",
+    "imdb": "tt1838571"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q3107331",
+    "year": "2003",
+    "en": "Bright Future",
+    "hk": "鏡花水母",
+    "tw": "光明的未來",
+    "imdb": "tt0363235"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q3879249",
+    "year": "1975",
+    "en": "Nude per l'assassino",
+    "hk": "慾海摧花手",
+    "tw": "別怕！芬芝",
+    "imdb": "tt0073470"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q3518748",
+    "year": "1982",
+    "en": "Visiting Hours",
+    "hk": "探病攞命",
+    "tw": "會客時間",
+    "imdb": "tt0083296"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1763497",
+    "year": "1993",
+    "en": "Ghost in the Machine",
+    "hk": "鬼食腦",
+    "tw": "機器鬧鬼",
+    "imdb": "tt0107009"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1763497",
+    "year": "1994",
+    "en": "Ghost in the Machine",
+    "hk": "鬼食腦",
+    "tw": "機器鬧鬼",
+    "imdb": "tt0107009"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1950984",
+    "year": "2000",
+    "en": "Spiders",
+    "hk": "變種蜘蛛",
+    "tw": "天蛛地滅",
+    "imdb": "tt0203940"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q2701566",
+    "year": "2011",
+    "en": "Sleep Tight",
+    "hk": "隔門有眼",
+    "tw": "你快樂，所以我不快樂",
+    "imdb": "tt1437358"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q2701566",
+    "year": "2012",
+    "en": "Sleep Tight",
+    "hk": "隔門有眼",
+    "tw": "你快樂，所以我不快樂",
+    "imdb": "tt1437358"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1624872",
+    "year": "2006",
+    "en": "Hollow Man 2",
+    "hk": "透明人魔2",
+    "tw": "透明人2",
+    "imdb": "tt0469916"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q5399178",
+    "year": "1983",
+    "en": "Esprit d'amour",
+    "hk": "陰陽錯",
+    "tw": "陰陽錯",
+    "imdb": "tt0086616"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q4027450",
+    "year": "2013",
+    "en": "The Complex",
+    "hk": "黑百合住宅區",
+    "tw": "黑百合公寓",
+    "imdb": "tt2493466"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q2698139",
+    "year": "1967",
+    "en": "Gappa: The Triphibian Monster",
+    "hk": "獸王尋子記",
+    "tw": "大海怪",
+    "imdb": "tt0061550"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q13693967",
+    "year": "2012",
+    "en": "Cross",
+    "hk": "第6誡",
+    "tw": "第6誡",
+    "imdb": "tt1700439"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1812726",
+    "year": "1973",
+    "en": "Sssssss",
+    "hk": "蛇魔",
+    "tw": "變形蛇魔",
+    "imdb": "tt0070622"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1812726",
+    "year": "1974",
+    "en": "Sssssss",
+    "hk": "蛇魔",
+    "tw": "變形蛇魔",
+    "imdb": "tt0070622"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1812726",
+    "year": "1975",
+    "en": "Sssssss",
+    "hk": "蛇魔",
+    "tw": "變形蛇魔",
+    "imdb": "tt0070622"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1812726",
+    "year": "1976",
+    "en": "Sssssss",
+    "hk": "蛇魔",
+    "tw": "變形蛇魔",
+    "imdb": "tt0070622"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q1812726",
+    "year": "1977",
+    "en": "Sssssss",
+    "hk": "蛇魔",
+    "tw": "變形蛇魔",
+    "imdb": "tt0070622"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q5493376",
+    "year": "1967",
+    "en": "Wait Until Dark",
+    "hk": "奇謀妙計女福星",
+    "tw": "盲女驚魂記",
+    "imdb": "tt0062467"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q3819409",
+    "year": "1973",
+    "en": "Invasion of the Bee Girls",
+    "hk": "奪魄嬌娃",
+    "tw": "夜蜂女",
+    "imdb": "tt0070222"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q3822915",
+    "year": "1976",
+    "en": "Werewolf Woman",
+    "hk": "狼女慾潮",
+    "tw": "月夜風高",
+    "imdb": "tt0074829"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q83430460",
+    "en": "Blade",
+    "hk": "幽靈刺客",
+    "tw": "刀鋒戰士",
+    "imdb": "tt10671440"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q118753835",
+    "en": "Tiger Stripes",
+    "hk": "虎紋少女",
+    "tw": "虎紋少女",
+    "imdb": "tt10803634"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q106817801",
+    "year": "2023",
+    "en": "Beau Is Afraid",
+    "hk": "寶驚魂",
+    "tw": "寶可噩夢",
+    "imdb": "tt13521006"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q111464581",
+    "year": "2025",
+    "en": "Wolf Man",
+    "hk": "狼男",
+    "tw": "狼人",
+    "imdb": "tt4216984"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q112274158",
+    "year": "2022",
+    "en": "Incantation",
+    "hk": "咒",
+    "tw": "咒",
+    "imdb": "tt18968540"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q102180106",
+    "year": "2024",
+    "en": "Deadpool & Wolverine",
+    "hk": "死侍與狼人",
+    "tw": "死侍與金鋼狼",
+    "imdb": "tt6263850"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q107394970",
+    "year": "2023",
+    "en": "The Last Voyage of the Demeter",
+    "hk": "吸血鬼船",
+    "tw": "德米特號：噬血航程",
+    "imdb": "tt1001520"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q112183404",
+    "year": "2024",
+    "en": "A Quiet Place: Day One",
+    "hk": "無聲絕境外傳：首襲日",
+    "tw": "噤界：入侵日",
+    "imdb": "tt13433802"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q111530175",
+    "year": "2023",
+    "en": "The Boogeyman",
+    "hk": "凶門惡煞",
+    "tw": "鬼出櫃",
+    "imdb": "tt3427252"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q110811753",
+    "year": "2023",
+    "en": "Renfield",
+    "hk": "吸血鬼奴才：雷菲爾",
+    "tw": "吸血鬼特助：雷菲爾",
+    "imdb": "tt11358390"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q107883998",
+    "year": "2022",
+    "en": "Crimes of the Future",
+    "hk": "後人類罪行",
+    "tw": "未來犯罪",
+    "imdb": "tt14549466"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q107883998",
+    "year": "2023",
+    "en": "Crimes of the Future",
+    "hk": "後人類罪行",
+    "tw": "未來犯罪",
+    "imdb": "tt14549466"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q105584511",
+    "year": "2021",
+    "en": "The Black Phone",
+    "hk": "接駁靈聲",
+    "tw": "闇黑電話",
+    "imdb": "tt7144666"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q105584511",
+    "year": "2022",
+    "en": "The Black Phone",
+    "hk": "接駁靈聲",
+    "tw": "闇黑電話",
+    "imdb": "tt7144666"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q106371709",
+    "year": "2021",
+    "en": "Lamb",
+    "hk": "羊嬰傳說",
+    "tw": "羊懼",
+    "imdb": "tt9812474"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q106371709",
+    "year": "2022",
+    "en": "Lamb",
+    "hk": "羊嬰傳說",
+    "tw": "羊懼",
+    "imdb": "tt9812474"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q106838911",
+    "year": "2022",
+    "en": "Final Cut",
+    "hk": "煞科",
+    "tw": "一屍到底：法屍浪漫",
+    "imdb": "tt14317880"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q111426635",
+    "year": "2022",
+    "en": "Werewolf by Night",
+    "hk": "午夜人狼",
+    "tw": "暗夜狼人",
+    "imdb": "tt15318872"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q104214267",
+    "year": "2020",
+    "en": "Prey for the Devil",
+    "hk": "魔鬼之光",
+    "tw": "鬼禱",
+    "imdb": "tt9271672"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q104214267",
+    "year": "2022",
+    "en": "Prey for the Devil",
+    "hk": "魔鬼之光",
+    "tw": "鬼禱",
+    "imdb": "tt9271672"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q113467000",
+    "year": "2023",
+    "en": "Insidious: The Red Door",
+    "hk": "兒凶：血色大門",
+    "tw": "陰兒房：鬼門陰深處",
+    "imdb": "tt13405778"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q115746288",
+    "year": "2023",
+    "en": "In My Mother's Skin",
+    "hk": "凶靈夜媽媽",
+    "tw": "母侵夢魘",
+    "imdb": "tt20413870"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q836298",
+    "year": "1976",
+    "en": "The Omen",
+    "hk": "凶兆",
+    "tw": "天魔",
+    "imdb": "tt0075005"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q87220906",
+    "year": "2021",
+    "en": "Willy's Wonderland",
+    "hk": "屠出殺樂園",
+    "tw": "弒樂園",
+    "imdb": "tt8114980"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q834327",
+    "year": "2009",
+    "en": "Saw VI",
+    "hk": "恐懼鬥室VI：萬罰朝中",
+    "tw": "奪魂鋸6",
+    "imdb": "tt1233227"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q50418548",
+    "year": "2019",
+    "en": "The Silence",
+    "hk": "收聲剎",
+    "tw": "寂靜殺機",
+    "imdb": "tt7315484"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q64174928",
+    "year": "2019",
+    "en": "Little Monsters",
+    "hk": "老師·喪屍·小BB",
+    "tw": "校外打怪教學",
+    "imdb": "tt7390588"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q64174928",
+    "year": "2020",
+    "en": "Little Monsters",
+    "hk": "老師·喪屍·小BB",
+    "tw": "校外打怪教學",
+    "imdb": "tt7390588"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q101229556",
+    "year": "2022",
+    "en": "Orphan: First Kill",
+    "hk": "孤疑前傳",
+    "tw": "孤兒怨2：最黑暗的過去",
+    "imdb": "tt11851548"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q849162",
+    "year": "1997",
+    "en": "Event Horizon",
+    "hk": "異煞",
+    "tw": "撕裂地平線",
+    "imdb": "tt0119081"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q849162",
+    "year": "1998",
+    "en": "Event Horizon",
+    "hk": "異煞",
+    "tw": "撕裂地平線",
+    "imdb": "tt0119081"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q87720297",
+    "year": "1993",
+    "en": "The Buddhist Spell",
+    "hk": "菩提幽魂",
+    "tw": "菩薩戒",
+    "imdb": "tt0084551"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q832363",
+    "year": "1998",
+    "en": "I Still Know What You Did Last Summer",
+    "hk": "舊年暑假仲有鬼",
+    "tw": "到底是誰搞的鬼",
+    "imdb": "tt0130018"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q832363",
+    "year": "1999",
+    "en": "I Still Know What You Did Last Summer",
+    "hk": "舊年暑假仲有鬼",
+    "tw": "到底是誰搞的鬼",
+    "imdb": "tt0130018"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q763024",
+    "year": "1992",
+    "en": "Hellraiser III: Hell on Earth",
+    "hk": "猛鬼追魂III：地獄之城",
+    "tw": "養鬼吃人3",
+    "imdb": "tt0104409"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q55223237",
+    "year": "2017",
+    "en": "One Cut of the Dead",
+    "hk": "屍殺片場",
+    "tw": "一屍到底",
+    "imdb": "tt7914416"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q55223237",
+    "year": "2018",
+    "en": "One Cut of the Dead",
+    "hk": "屍殺片場",
+    "tw": "一屍到底",
+    "imdb": "tt7914416"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q100233511",
+    "year": "2022",
+    "en": "Umma",
+    "hk": "噩媽",
+    "tw": "母礙",
+    "imdb": "tt13235822"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q87877516",
+    "year": "1990",
+    "en": "Ming Ghost",
+    "hk": "聖女的慾望",
+    "tw": "阿嬰",
+    "imdb": "tt0103632"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q834530",
+    "year": "1967",
+    "en": "The Fearless Vampire Killers",
+    "hk": "天師捉妖",
+    "tw": "天師捉妖",
+    "imdb": "tt0061655"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q727893",
+    "year": "2000",
+    "en": "Bless the Child",
+    "hk": "生於某月某日",
+    "tw": "靈異總動員",
+    "imdb": "tt0163983"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q727893",
+    "year": "2001",
+    "en": "Bless the Child",
+    "hk": "生於某月某日",
+    "tw": "靈異總動員",
+    "imdb": "tt0163983"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q67279679",
+    "year": "2021",
+    "en": "Halloween Kills",
+    "hk": "月光光殺清光",
+    "tw": "月光光新慌慌：萬聖殺",
+    "imdb": "tt10665338"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q82430214",
+    "year": "2021",
+    "en": "Nightmare Alley",
+    "hk": "毒心術",
+    "tw": "夜路",
+    "imdb": "tt7740496"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q82430214",
+    "year": "2022",
+    "en": "Nightmare Alley",
+    "hk": "毒心術",
+    "tw": "夜路",
+    "imdb": "tt7740496"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q820811",
+    "year": "2006",
+    "en": "Final Destination 3",
+    "hk": "死神再3來了",
+    "tw": "絕命終結站3",
+    "imdb": "tt0414982"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q749011",
+    "year": "2004",
+    "en": "Dawn of the Dead",
+    "hk": "活死人凶間",
+    "tw": "活人生吃",
+    "imdb": "tt0363547"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q820009",
+    "year": "2003",
+    "en": "Final Destination 2",
+    "hk": "死神又來了",
+    "tw": "絕命終結站2",
+    "imdb": "tt0309593"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q60737911",
+    "year": "2020",
+    "en": "Run",
+    "hk": "疑·媽",
+    "tw": "逃",
+    "imdb": "tt8633478"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q60737911",
+    "year": "2021",
+    "en": "Run",
+    "hk": "疑·媽",
+    "tw": "逃",
+    "imdb": "tt8633478"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q65562126",
+    "year": "2019",
+    "en": "Extra Ordinary",
+    "hk": "驅驅有鬼故",
+    "tw": "通靈駕訓班",
+    "imdb": "tt8233874"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q73536317",
+    "year": "2021",
+    "en": "Things Heard and Seen",
+    "hk": "謎屋闇語",
+    "tw": "謎屋闇語",
+    "imdb": "tt10962368"
+  },
+  {
+    "film": "http://www.wikidata.org/entity/Q785087",
+    "year": "1987",
+    "en": "The Witches of Eastwick",
+    "hk": "衰鬼捉伊人",
+    "tw": "紫屋魔戀",
+    "imdb": "tt0094332"
+  }
+]

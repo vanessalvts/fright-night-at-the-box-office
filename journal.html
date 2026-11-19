@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Review queue | Fright Across the Strait</title>
+  <meta name="description" content="A reproducible 50-title manual verification queue for the horror-title corpus.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="prose-page" data-page="review">
+  <a class="skip" href="#main" data-en="Skip to content" data-zh="跳至內容">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">F/</span><span>Fright Across the Strait <small data-en="HK × Taiwan title atlas" data-zh="香港 × 台灣片名圖譜">HK × Taiwan title atlas</small></span></a>
+    <nav aria-label="Main navigation"><a href="index.html" data-en="Explore" data-zh="探索">Explore</a><a href="report.html" data-en="Learning report" data-zh="學習報告">Learning report</a><a href="codebook.html" data-en="Codebook" data-zh="編碼簿">Codebook</a><div class="lang-switch" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="zh">繁</button></div></nav>
+  </header>
+
+  <main id="main" class="prose">
+    <div class="eyebrow"><span class="signal"></span><span data-en="Quality-control worksheet" data-zh="品質控制工作紙">Quality-control worksheet</span></div>
+    <h1 data-en="The 50-title verification queue." data-zh="50 條片名的人工核查清單。">The 50-title verification queue.</h1>
+    <p class="lead" data-en="A fixed-seed sample for checking the English, Hong Kong, and Taiwan titles against each linked IMDb page." data-zh="以固定種子抽出的樣本，用來把英文、香港及台灣片名逐一對照 IMDb 頁面。">A fixed-seed sample for checking the English, Hong Kong, and Taiwan titles against each linked IMDb page.</p>
+    <div class="notice"><strong data-en="This worksheet does not alter the official corpus." data-zh="此工作紙不會改動正式語料庫。">This worksheet does not alter the official corpus.</strong> <span data-en="Your ticks are stored only in this browser. After completing the review, report the number of errors found so the corresponding rows can be corrected and marked human_checked = yes in the data files." data-zh="勾選結果只儲存在本瀏覽器。完成核查後，請報告找到的錯誤數量，以便修正相應紀錄，並在資料檔中標為 human_checked = yes。">Your ticks are stored only in this browser. After completing the review, report the number of errors found so the corresponding rows can be corrected and marked human_checked = yes in the data files.</span></div>
+    <p><strong data-en="Sampling method:" data-zh="抽樣方法：">Sampling method:</strong> <span data-en="Fisher–Yates shuffle of the 500 final records using seed 20261205; the first 50 records are shown in sampled order. This review sample is separate from the corpus-building seed 20261119." data-zh="以種子 20261205 對 500 條最終紀錄執行 Fisher–Yates 洗牌，顯示首 50 條及抽樣次序。此核查樣本與建庫種子 20261119 分開。">Fisher–Yates shuffle of the 500 final records using seed 20261205; the first 50 records are shown in sampled order. This review sample is separate from the corpus-building seed 20261119.</span></p>
+    <div class="metric-strip">
+      <div><strong>50</strong><span data-en="planned checks" data-zh="計劃核查">planned checks</span></div>
+      <div><strong id="review-complete">0</strong><span data-en="completed locally" data-zh="本機已完成">completed locally</span></div>
+      <div><strong id="review-errors">0</strong><span data-en="errors noted" data-zh="已記錄錯誤">errors noted</span></div>
+      <div><strong>20261205</strong><span data-en="review seed" data-zh="核查種子">review seed</span></div>
+    </div>
+    <p><button class="button primary" id="review-export" data-en="Export local review notes" data-zh="匯出本機核查記錄">Export local review notes</button> <button class="button ghost" id="review-clear" data-en="Clear local ticks" data-zh="清除本機勾選">Clear local ticks</button></p>
+    <div id="review-grid" class="review-grid"></div>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>
