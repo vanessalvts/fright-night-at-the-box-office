@@ -33,7 +33,6 @@
           <span class="thorn-tree thorn-tree-right"></span>
         </div>
         <div><h1 data-en="Film Titles and Box Office" data-zh="片名與票房圖表">Film Titles and Box Office</h1></div>
-        <p><span data-en="Compare box office and see how translation strategies differ by market." data-zh="比較票房，看看兩地使用翻譯策略的方式有何不同。">Compare box office and see how translation strategies differ by market.</span> <a href="report.html?v=site-sections#genre-scope" data-en="Why these genres?" data-zh="為何選這些類型？">Why these genres?</a></p>
       </div>
 
       <nav class="explorer-sections" aria-label="Charts and film titles">
@@ -67,7 +66,7 @@
 
       <div class="viz-grid">
         <article class="viz-card wide theatre" id="box-office-by-market">
-          <header><div><h3 data-en="Which Market Earned More?" data-zh="港、台票房對照">Which Market Earned More?</h3></div><p id="gross-chart-caption">For the same film, which market earned more on the selected measure?</p></header>
+          <header><div><h3 data-en="Which Market Earned More?" data-zh="港、台票房對照">Which Market Earned More?</h3></div><p id="gross-chart-caption">Where did each film earn more?</p></header>
           <div class="chart-tools">
             <fieldset class="share-metric market-views" id="gross-chart">
               <legend data-en="Choose a view" data-zh="選擇圖表">Choose a view</legend>
@@ -78,13 +77,13 @@
           </div>
           <div class="chart-tools" id="gross-order-tools" hidden><label for="gross-order" data-en="Order films by" data-zh="排序方式">Order films by</label><select id="gross-order"><option value="combined" data-en="Combined gross" data-zh="合計票房">Combined gross</option><option value="gap" data-en="Gross gap" data-zh="票房差距">Gross gap</option></select></div>
           <div id="gross-stage" class="theatre-stage"><div id="box-office" class="viz-body"><div id="paired-gross-summary" class="paired-gross-summary" hidden></div><div id="gross-scatter" hidden></div><div id="gross-bars"></div></div></div>
-          <div class="viz-help gross-source-note"><span data-en="To compare markets of different sizes, divide Box Office Mojo’s reported gross by the market’s population in the film’s year and scale it to one million residents." data-zh="為比較人口不同的市場，我們以 Box Office Mojo 的美元票房除以電影年份的市場人口，再換算為每百萬人口票房。">To compare markets of different sizes, divide Box Office Mojo’s reported gross by the market’s population in the film’s year and scale it to one million residents.</span> <a href="report.html?v=site-sections#population-method" data-en="Method and population source" data-zh="計算方法及人口來源">Method and population source</a></div>
+          <div class="viz-help gross-source-note"><a href="report.html?v=site-sections#population-method" data-en="How we adjust for population" data-zh="如何按人口換算">How we adjust for population</a></div>
         </article>
 
         <article class="viz-card wide podium-card" id="strategy-performance">
           <header>
             <h3 id="strategy-performance-heading" tabindex="-1" data-en="Box Office by Translation Strategy" data-zh="翻譯策略票房排行">Box Office by Translation Strategy</h3>
-            <p data-en="Which translation strategies had the highest median box office in each market?" data-zh="哪種翻譯策略在各市場的票房中位數最高？">Which translation strategies had the highest median box office in each market?</p>
+            <p data-en="Which strategy had the highest median gross?" data-zh="哪種譯法的票房中位數最高？">Which strategy had the highest median gross?</p>
           </header>
           <div class="chart-tools" hidden id="tier-filter-tools"><button type="button" class="button ghost tiny" id="clear-performance" data-en="Clear top-fifth filter" data-zh="清除票房前兩成篩選">Clear top-fifth filter</button></div>
           <div id="strategy-ranking" class="viz-body"></div>
@@ -94,13 +93,13 @@
         <article class="viz-card wide share-card" id="strategy-proportions">
           <header>
             <h3 data-en="Film Share and Box-Office Share" data-zh="譯法使用頻率與票房佔比">Film Share and Box-Office Share</h3>
-            <p data-en="How common is each strategy, and how much of the box office do its films earn?" data-zh="各種譯法有多常見？相關電影又佔多少票房？">How common is each strategy, and how much of the box office do its films earn?</p>
+            <p data-en="Do common strategies also earn a larger share of revenue?" data-zh="越常用的譯法，票房佔比也越高嗎？">Do common strategies also earn a larger share of revenue?</p>
           </header>
           <div class="share-controls">
             <fieldset class="share-metric" id="share-metric">
               <legend class="sr-only" data-en="Measure" data-zh="指標">Measure</legend>
-              <label><input class="sr-only" id="share-titles" type="radio" name="share-metric" value="titles" checked><span data-en="Which strategies are most common?" data-zh="哪些譯法最常用？">Which strategies are most common?</span></label>
-              <label><input class="sr-only" id="share-compare" type="radio" name="share-metric" value="compare"><span data-en="Do film and revenue shares match?" data-zh="片數多，票房也多嗎？">Do film and revenue shares match?</span></label>
+              <label><input class="sr-only" id="share-titles" type="radio" name="share-metric" value="titles" checked><span data-en="Film share" data-zh="片數佔比">Film share</span></label>
+              <label><input class="sr-only" id="share-compare" type="radio" name="share-metric" value="compare"><span data-en="Compare both shares" data-zh="對照片數與票房佔比">Compare both shares</span></label>
             </fieldset>
           </div>
           <div id="share-chart" class="viz-body"></div>
@@ -109,7 +108,7 @@
         <article class="viz-card wide share-card" id="strategy-pairs">
           <header>
             <h3 data-en="Hong Kong and Taiwan Strategy Pairs" data-zh="香港與台灣的譯法組合">Hong Kong and Taiwan Strategy Pairs</h3>
-            <p data-en="Which strategies are most often paired on the same film?" data-zh="同一部電影在香港與台灣最常採用哪組策略？">Which strategies are most often paired on the same film?</p>
+            <p data-en="Which strategy pairs are most common?" data-zh="兩地最常見的譯法組合是甚麼？">Which strategy pairs are most common?</p>
           </header>
           <div id="crossovers" class="viz-body"></div>
         </article>
@@ -131,11 +130,11 @@
       <div id="drawer-body"></div>
     </aside>
   </div>
-  <script src="js/markets.js?v=site-sections"></script>
-  <script src="js/performance.js?v=site-sections"></script>
-  <script src="js/strategy-shares.js?v=site-sections"></script>
+  <script src="js/markets.js?v=concise-charts"></script>
+  <script src="js/performance.js?v=concise-charts"></script>
+  <script src="js/strategy-shares.js?v=concise-charts"></script>
   <script src="js/review-corrections.js?v=site-sections"></script>
-  <script src="js/paired-analysis.js?v=site-sections"></script>
+  <script src="js/paired-analysis.js?v=concise-charts"></script>
   <script src="js/app.js?v=site-sections"></script>
 </body>
 </html>

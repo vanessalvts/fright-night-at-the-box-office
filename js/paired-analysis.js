@@ -248,7 +248,7 @@ function renderRankOutcomeHeatmap() {
     return visibleIds.has(row.imdb_id) && hk !== tw && WITHIN_FILM_STRATEGIES.includes(hk) && WITHIN_FILM_STRATEGIES.includes(tw);
   });
   const groups = [...Map.groupBy(ranks, pairedStrategyKey)].sort((a, b) => b[1].length - a[1].length);
-  const heading = local("When Hong Kong and Taiwan use different strategies, which is linked to a higher box-office rank?", "兩地譯法不同時，哪種譯法對應較高的票房排名？");
+  const heading = local("When strategies differ, where do the same films rank higher?", "兩地譯法不同時，同一部電影在哪邊排名較高？");
   if (!groups.length) {
     target.innerHTML = `<figure class="rank-outcome-figure"><figcaption>${heading}</figcaption><p class="empty-chart">${local(
       "No films in this view have both comparable box-office figures and different common strategies in the two markets.", "目前沒有符合篩選、兩地都有可比較票房，而且採用不同常見譯法的電影。")}</p></figure>`;
@@ -260,13 +260,13 @@ function renderRankOutcomeHeatmap() {
   const outcome = countRankDirections(largest);
   const nearSplit = Math.min(outcome.hk, outcome.tw) >= .4 * largest.length;
   const example = nearSplit ? local(
-    `Of the ${largest.length} films that used ${hkStrategy.toLowerCase()} in Hong Kong and ${twStrategy.toLowerCase()} in Taiwan, ${outcome.hk} ranked higher in Hong Kong and ${outcome.tw} ranked higher in Taiwan${outcome.tie ? `, with ${outcome.tie} tied` : ""}. The split is nearly even, so this pairing shows little sign of a ranking advantage in either market.`,
-    `${largest.length} 部電影在香港用${hkStrategy}、在台灣用${twStrategy}。其中 ${outcome.hk} 部在香港排名較高，${outcome.tw} 部在台灣排名較高${outcome.tie ? `，另有 ${outcome.tie} 部排名相同` : ""}。兩邊的片數相近，未見哪一地有明顯優勢。`
+    `The largest group was nearly even. With ${hkStrategy.toLowerCase()} in Hong Kong and ${twStrategy.toLowerCase()} in Taiwan, ${outcome.hk} films ranked higher in Hong Kong and ${outcome.tw} in Taiwan${outcome.tie ? `, with ${outcome.tie} tied` : ""}.`,
+    `最大一組的結果接近。香港用${hkStrategy}、台灣用${twStrategy}時，${outcome.hk} 部在香港排名較高，${outcome.tw} 部在台灣較高${outcome.tie ? `，${outcome.tie} 部排名相同` : ""}。`
   ) : "";
   const nextSize = groups[1]?.[1].length;
   const coverage = nextSize ? local(
-    `Each other strategy pairing has at most ${nextSize} films, so its results may depend on just a few titles.`,
-    `其他譯法組合每組最多只有 ${nextSize} 部電影，個別電影就可能左右結果。`
+    `Other pairs have ${nextSize} films or fewer.`,
+    `其他組合最多只有 ${nextSize} 部。`
   ) : "";
   const columns = [
     ["hk", local("HK higher", "香港較高")], ["tie", local("Tied", "同排名")], ["tw", local("Taiwan higher", "台灣較高")]
@@ -285,8 +285,8 @@ function renderRankOutcomeHeatmap() {
           <td>${films.length}</td></tr>`;
       }).join("")}</tbody></table></div>
     <p class="coverage-note">${local(
-      `Based on ${grossMeasureLabel()}. Ranks use the full paired sample. Read each strategy pair Hong Kong first, Taiwan second. Stronger colour means a larger share of that row. Select a pair to see all matching titles in the corpus, including films with no paired grosses.`,
-      `以${grossMeasureLabel()}計算，排名以完整配對樣本為準。每組先列香港譯法，再列台灣譯法。顏色越深代表該結果在組內越常見。點選配對可查看語料中符合該配對的電影，包括缺少配對票房的電影。`
+      `${grossMeasureLabel()} · Ranks use every film with grosses in both markets. Darker cells show larger shares. Select a pair to see all matching titles.`,
+      `${grossMeasureLabel()} · 排名以全部兩地均有票房的電影計算。顏色越深，組內佔比越高。點選組合可查看所有符合的電影。`
     )}</p>
   </figure>`;
 }

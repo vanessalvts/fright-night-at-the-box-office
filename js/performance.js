@@ -45,8 +45,8 @@ function performancePoints(markets = visibleMarkets()) {
 function renderRevenueChart() {
   const scatter = state.grossChart === "scatter";
   $("#gross-chart-caption").textContent = scatter
-    ? local("How does box-office performance vary by release year and market?", "不同上映年份和市場的票房表現有何差異？")
-    : local("For the same film, which market earned more on the selected measure?", "按所選指標，同一部電影在哪個市場票房較高？");
+    ? local("How did grosses vary by release year?", "不同上映年份的票房有何差異？")
+    : local("Where did each film earn more?", "同一部電影在哪個市場票房較高？");
   $("#gross-scatter").hidden = !scatter;
   $("#gross-bars").hidden = scatter;
   $("#scatter-metric").disabled = !scatter;
@@ -101,7 +101,7 @@ function renderRevenueChart() {
     ${yearTicks.map(year => `<text x="${x(year)}" y="${bottom + 20}" text-anchor="middle">${year}</text>`).join("")}
     <text x="${(left + right) / 2}" y="318" text-anchor="middle">${local("Release year", "上映年份")}</text>${marks}</svg></div>
     <p class="coverage-note">${metric === "percentile"
-      ? local("Percentiles show how each film ranked among all films with reported grosses in both markets.", "百分位顯示每部電影在當地的票房排名，排名涵蓋所有兩地均有公布票房的電影。")
+      ? local("Percentiles are based on all films with grosses in both markets.", "百分位按所有兩地均有票房的電影計算。")
       : local(`${points.length} figures shown · ${grossMeasureLabel()}`, `顯示 ${points.length} 筆數據 · ${grossMeasureLabel()}`)}</p>`;
 }
 
@@ -140,8 +140,8 @@ function renderStrategyRanking() {
   $("#tier-filter-tools").hidden = !state.performancePath;
   $("#strategy-ranking").innerHTML = `
     <p class="coverage-note podium-key">${esc(grossMeasureLabel())} · ${local(
-      "The podium ranks strategies by median box office, the middle value for each group. Select a Top 20% count to see those films.",
-      "頒獎台按票房中位數排列，即各譯法組別的中間值。點選前兩成片數，可查看入榜電影。")}</p>
+      "Median = middle gross. Select a top-20% count to see the films.",
+      "中位數是組內票房的中間值。點選前兩成片數可查看電影。")}</p>
     <div class="strategy-tier-panels podium-panels">${panels.map(({ market, ranked, unranked }) => {
       const podium = ranked.slice(0, 3);
       const rest = ranked.slice(3);
@@ -167,8 +167,8 @@ function renderStrategyRanking() {
       </section>`;
     }).join("")}</div>
     <p class="coverage-note">${local(
-      "Under Top 20%, the first number is how many films reached the local top fifth. The second is the total number of films in that strategy group. The top fifth is based on reported grosses in the full paired sample.",
-      "「前兩成」的第一個數字是進入當地票房前兩成的電影數目，第二個是該策略組的總片數。前兩成按完整配對樣本在各市場的原始票房計算。")}</p>`;
+      "Top 20% = local top-fifth films / films in the group with grosses in both markets. Top-fifth ranks use reported totals.",
+      "前兩成＝當地入榜片數／組內兩地均有票房的片數。前兩成按原始總票房計算。")}</p>`;
 }
 
 function renderStrategyCharts() {

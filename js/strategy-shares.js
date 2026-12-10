@@ -63,8 +63,8 @@ function renderStrategyTreemap() {
     return local(`${t(market)} ${domesticated.length} titles`, `${t(market)} ${domesticated.length} 個片名`);
   }) : [];
   const coverage = unavailable.length ? `<p class="coverage-note">${esc(local(
-    `The domesticated titles in this view lack comparable box-office figures (${unavailable.join(" · ")}).`,
-    `符合篩選的歸化片名都缺少可比較的兩地票房（${unavailable.join("・")}）。`
+    `Domestication has no paired grosses here (${unavailable.join(" · ")}).`,
+    `目前的歸化片名缺少兩地票房（${unavailable.join("・")}）。`
   ))}</p>` : "";
   if (!films.length) {
     $("#share-chart").innerHTML = `<p class="empty-chart">${compare
@@ -83,11 +83,11 @@ function renderStrategyTreemap() {
   const grossLabel = local("Share of box office", "票房佔比");
   const bothLabel = local("Show both markets", "顯示香港及台灣");
   const summary = local(
-    `Tile size shows each strategy’s share of ${films.length} films with coded titles in both markets.`, `方格大小代表各策略佔片數的比例，以港、台片名均有策略編碼的 ${films.length} 部電影計算。`
+    `Tile size shows film share across ${films.length} films coded in both markets.`, `方格大小代表片數佔比，涵蓋兩地均已分類的 ${films.length} 部電影。`
   );
   const comparisonNote = local(
-    `Both shares use the same ${films.length} films with box-office data in Hong Kong and Taiwan. When a strategy’s share of revenue is larger than its share of films, those films earned more per film than the local sample average. Tile size shows the revenue share.`,
-    `兩個佔比都用同一批在港、台有票房數據的 ${films.length} 部電影。如果票房佔比高於片數佔比，代表該組電影平均每部票房高於當地樣本平均。方格大小代表票房佔比。`
+    `Same ${films.length} films in both markets. Larger tiles show a larger revenue share. A revenue share above the film share means higher-than-average gross per film.`,
+    `兩地比較同一批 ${films.length} 部電影。方格越大，票房佔比越高。票房佔比高於片數佔比，即每部平均票房高於當地樣本平均。`
   );
   const takeaway = markets.map(market => {
     const { shares } = primary.distribution[market];
@@ -96,15 +96,13 @@ function renderStrategyTreemap() {
       const difference = key => revenue[key] - shares[key];
       const key = shownKeys.reduce((best, current) => Math.abs(difference(current)) > Math.abs(difference(best)) ? current : best);
       if (percentage.format(shares[key]) === percentage.format(revenue[key])) {
-        return local(`In ${t(market)}, the shares of films and revenue are similar for the strategies shown.`,
-          `${t(market)}目前顯示的譯法，片數佔比與票房佔比相近。`);
+        return local(`${t(market)} · Film and revenue shares are similar.`, `${t(market)} · 片數與票房佔比相近。`);
       }
       const name = strategyName(key);
       const filmShare = percentage.format(shares[key]);
       const grossShare = percentage.format(revenue[key]);
-      const direction = difference(key) > 0 ? local("more", "高於") : local("less", "低於");
-      return local(`In ${t(market)}, films using ${name.toLowerCase()} made up ${filmShare} of the sample and earned ${grossShare} of its box office. They earned ${direction} per film than the sample average.`,
-        `在${t(market)}，採用${name}的電影佔樣本片數的 ${filmShare}，以及票房的 ${grossShare}。這組電影的平均票房${direction}當地樣本平均。`);
+      return local(`${t(market)} · Biggest gap for ${name.toLowerCase()} (${filmShare} of films, ${grossShare} of revenue).`,
+        `${t(market)} · ${name}的差距最大（片數佔 ${filmShare}，票房佔 ${grossShare}）。`);
     }
     const largest = shownKeys.reduce((best, key) => shares[key] > shares[best] ? key : best);
     const share = percentage.format(shares[largest]);

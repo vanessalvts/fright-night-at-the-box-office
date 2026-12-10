@@ -138,7 +138,7 @@ function renderPairedGrossSummary() {
   const higher = usesPopulation() ? local("had higher box office per million residents", "每百萬人口票房較高")
     : local("earned more", "總票房較高");
   const conclusion = leader === "tie"
-    ? local("Hong Kong and Taiwan each earned more on the same number of films.", "兩地票房較高的電影數目相同。")
+    ? local(`Neither market led more often across ${films.length} films.`, `${films.length} 部電影中，兩地票房較高的片數相同。`)
     : local(`${t(leader)} ${higher} on ${counts[leader]} of ${films.length} films.`,
         `${films.length} 部配對電影中，有 ${counts[leader]} 部在${t(leader)}的${higher}。`);
   const percent = new Intl.NumberFormat(document.documentElement.lang, { style: "percent", maximumFractionDigits: 1 });
@@ -150,9 +150,7 @@ function renderPairedGrossSummary() {
       <strong>${local(`Higher box office for ${counts[market]} films`, `${counts[market]} 部票房較高`)} · ${percent.format(counts[market] / films.length)}</strong>
       <small>${detail(market)}</small>
     </div>`).join("")}</div>
-    <p class="coverage-note">${local(`These ${films.length} films in the current view have USD grosses for both markets.`,
-      `目前顯示的電影中，有 ${films.length} 部在兩地都有美元票房。`)}
-      ${counts.tie ? local(`${counts.tie} had the same reported gross in both markets.`, `其中 ${counts.tie} 部在兩地的票房相同。`) : ""}</p>`;
+    ${counts.tie ? `<p class="coverage-note">${local(`${counts.tie} tied.`, `${counts.tie} 部票房相同。`)}</p>` : ""}`;
 }
 
 function renderBoxOffice() {
@@ -250,12 +248,12 @@ function renderCrossovers() {
   const takeaway = mostCommon ? (() => {
     const [hk, tw] = mostCommon[0].split("/").map(key => strategyName(key));
     return `<p class="graph-takeaway">${local(
-      `The most common pairing is ${hk} in Hong Kong and ${tw} in Taiwan (${max} films in this view).`,
-      `目前最常見的配對是香港的${hk}與台灣的${tw}（${max} 部）。`)}</p>`;
+      `Most common · Hong Kong ${hk} / Taiwan ${tw} (${max} films)`,
+      `最常見 · 香港${hk}／台灣${tw}（${max} 部）`)}</p>`;
   })() : "";
   const note = `<p class="coverage-note">${local(
-    `Of the ${state.rows.length} films shown, ${coded.length} have a strategy recorded for both markets.`,
-    `目前顯示的 ${state.rows.length} 部電影中，有 ${coded.length} 部已為兩地譯名分類。`
+    `${coded.length} of ${state.rows.length} films have strategies for both markets.`,
+    `${state.rows.length} 部中有 ${coded.length} 部已為兩地譯名分類。`
   )}</p>`;
   $("#crossovers").innerHTML = takeaway + note + `<div class="matrix-wrap"><table class="strategy-matrix"><thead><tr><th scope="col">HK / TW</th>
     ${keys.map(key => `<th scope="col">${strategySearchLink(key, strategyName(key, true))}</th>`).join("")}

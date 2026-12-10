@@ -24,7 +24,7 @@ SUPPLEMENT_CONFIRMED = {
     335: "https://www.imdb.com/title/tt2002718/releaseinfo/",
     344: "https://a24films.com/films/dream-scenario",
     365: "https://www.youtube.com/watch?v=hJiPAJKjUVg",
-    368: "https://www.universalpictures.com/movies/abigail",
+    368: "https://www.universalpicturesathome.com/movies/abigail-2024",
     392: "https://a24films.com/films/eddington",
     417: "https://www.imdb.com/title/tt3605418/releaseinfo/",
     453: "https://press.disney.co.uk/press-kit/deadpool-and-wolverine",
