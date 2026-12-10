@@ -929,83 +929,74 @@ body::after { inset-inline-end: 0; }
 }
 
 .hero .popcorn-carton {
-  --carton-ink: #441e2a;
+  position: relative;
+  isolation: isolate;
   min-width: 0;
-  padding: 0;
+  padding: 3.65rem 0 1.55rem;
   border: 0;
-  filter: drop-shadow(.4rem .65rem 0 #11090ebe);
+  filter: drop-shadow(0 1.2rem 1.1rem #14080bb3);
+}
+.popcorn-carton::before {
+  position: absolute;
+  z-index: -1;
+  inset: 2.7rem 0 0;
+  background:
+    linear-gradient(90deg, #6c212755, transparent 12% 88%, #63151d55),
+    linear-gradient(0deg, #761d2244, transparent 32%),
+    repeating-linear-gradient(90deg, #ae3b43 0 7.5%, #f9e4bd 7.5% 16%);
+  clip-path: polygon(0 0, 100% 0, 94% 100%, 6% 100%);
+  content: "";
+}
+.popcorn-carton::after {
+  position: absolute;
+  inset: 2.56rem 0 auto;
+  height: .63rem;
+  border: 1px solid #a5323c;
+  border-radius: .2rem;
+  background: linear-gradient(#efac83, #ce5150 26% 66%, #a9313d);
+  box-shadow: 0 .2rem .3rem #71242b50;
+  content: "";
 }
 .popcorn-kernels {
-  position: relative;
-  width: 94%;
-  aspect-ratio: 3.5;
-  margin: 0 auto -.9rem;
+  position: absolute;
+  z-index: -2;
+  inset: 0 1.75% auto;
+  height: 3.05rem;
+  pointer-events: none;
 }
 .popcorn-kernels span {
   position: absolute;
-  top: var(--y);
   left: var(--x);
-  width: var(--size);
-  aspect-ratio: 1.28;
-  transform: translate(-50%, -25%) rotate(var(--tilt));
-  filter: drop-shadow(0 -2px var(--carton-ink)) drop-shadow(0 2px var(--carton-ink))
-    drop-shadow(-2px 0 var(--carton-ink)) drop-shadow(2px 0 var(--carton-ink));
+  bottom: var(--rise);
+  width: 13%;
+  height: 1.85rem;
+  transform: translateX(-50%) rotate(var(--tilt));
+  border-radius: 45% 58% 42% 51%;
+  background: radial-gradient(ellipse at 38% 23%, #fff7d9 0 27%, #f7dd9d 57%, #d5954e 100%);
+  box-shadow: 0 .2rem .34rem #63313679;
 }
-.popcorn-kernels span::before {
-  display: block;
-  height: 100%;
-  background:
-    radial-gradient(ellipse at 25% 30%, #fff7d7 0 52%, transparent 56%) 10% 19% / 29% 23% no-repeat,
-    radial-gradient(ellipse at 53% 55%, #e9a554 0 58%, transparent 64%) 63% 66% / 27% 23% no-repeat,
-    linear-gradient(160deg, #ffe7a7 48%, #f2bb67 52%);
-  mask-image:
-    radial-gradient(ellipse 28% 32% at 26% 47%, #000 96%, transparent),
-    radial-gradient(ellipse 28% 32% at 51% 28%, #000 96%, transparent),
-    radial-gradient(ellipse 26% 24% at 76% 44%, #000 96%, transparent),
-    radial-gradient(ellipse 36% 30% at 57% 69%, #000 96%, transparent);
-  content: "";
-}
-.popcorn-kernels span:nth-child(3n)::before {
-  filter: brightness(1.1) saturate(.8);
-}
-.popcorn-box {
-  position: relative;
-  isolation: isolate;
-  padding: 1.45rem 0 1.65rem;
-  filter: drop-shadow(0 3px var(--carton-ink)) drop-shadow(3px 0 var(--carton-ink))
-    drop-shadow(-3px 0 var(--carton-ink));
-}
-.popcorn-box::before {
+.popcorn-kernels span::before,
+.popcorn-kernels span::after {
   position: absolute;
-  z-index: -1;
-  inset: 0;
-  background:
-    linear-gradient(0deg, #7627354d, #7627354d .52rem, transparent .52rem),
-    repeating-linear-gradient(90deg, #ce4a50 0 8%, #ffdb94 8% 16%);
-  border-radius: 1.1rem 1.1rem 2.4rem 2.4rem;
-  clip-path: polygon(0 0, 100% 0, 93% 100%, 7% 100%);
+  width: 59%;
+  height: 78%;
+  border-radius: 56% 44% 61% 39%;
+  background: radial-gradient(ellipse at 42% 30%, #fff9e8, #fae1a7 68%, #dcaa64);
   content: "";
 }
-.popcorn-box::after {
-  position: absolute;
-  inset: -.12rem -.15rem auto;
-  height: .9rem;
-  border: 2px solid var(--carton-ink);
-  border-radius: 999px;
-  background: #f5796e;
-  box-shadow: inset 0 2px #ffad8c, inset 0 -2px #b53849;
-  content: "";
-}
+.popcorn-kernels span::before { top: -.35rem; left: -.1rem; }
+.popcorn-kernels span::after { top: -.18rem; right: -.13rem; transform: rotate(29deg); }
 .popcorn-label {
   --ink-soft: #4f3535;
   position: relative;
   margin-inline: clamp(1.15rem, 2.75vw, 2.2rem);
   padding: clamp(.9rem, 1.6vw, 1.25rem);
-  border: 2px solid var(--carton-ink);
-  border-radius: 1.25rem;
-  background: #fff1d0;
+  border: 1px solid #c58f71;
+  border-radius: .55rem;
+  outline: 2px solid #f8e7c6;
+  background: #fff3da;
   color: #422229;
-  box-shadow: .2rem .26rem #7c3541, inset 0 0 0 3px #f7d09b;
+  box-shadow: 0 .22rem .7rem #672b3454;
 }
 .popcorn-label #research-answer-headline { font-size: clamp(1.55rem, 2.6vw, 2.1rem); text-wrap: balance; }
 .popcorn-label :is(#research-answer-evidence, #research-answer-scope) {
