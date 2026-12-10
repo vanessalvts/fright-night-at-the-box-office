@@ -62,8 +62,15 @@
           </fieldset>
           <p class="table-caption" id="film-titles-question" data-en="How was each English film title translated in Hong Kong and Taiwan?" data-zh="每部英文電影在香港和台灣分別用了甚麼譯名？">How was each English film title translated in Hong Kong and Taiwan?</p>
           <p class="table-caption" data-en="Mainland Chinese titles are included for reference. The strategy and box-office comparisons cover Hong Kong and Taiwan." data-zh="中國內地譯名供參考。翻譯策略和票房比較以香港與台灣為範圍。">Mainland Chinese titles are included for reference. The strategy and box-office comparisons cover Hong Kong and Taiwan.</p>
+          <p class="table-caption source-link" id="corpus-sources">
+            <strong data-en="Corpus sources" data-zh="語料來源">Corpus sources</strong> ·
+            <a href="https://data.imdb.com/non-commercial-datasets/" data-en="IMDb datasets" data-zh="IMDb 資料集">IMDb datasets</a> ·
+            <a href="https://www.wikidata.org/wiki/Wikidata:Main_Page">Wikidata</a> ·
+            <a href="report.html?v=site-sections#method" data-en="How the corpus was built" data-zh="語料蒐集方法">How the corpus was built</a><br>
+            <span data-en="Select an English title below to see the source links for that film." data-zh="點選下方的英文片名，即可查看該部電影的來源連結。">Select an English title below to see the source links for that film.</span>
+          </p>
           <div class="table-wrap">
-            <table aria-describedby="film-titles-question">
+            <table aria-describedby="film-titles-question corpus-sources">
               <thead><tr><th><button class="sort" data-sort="year" data-en="Year" data-zh="年份">Year</button></th><th><button class="sort" data-sort="source_text" data-en="English title" data-zh="英文片名">English title</button></th><th data-market-heading="hk"><button class="sort" data-sort="hk_title" data-en="Hong Kong" data-zh="香港">Hong Kong</button></th><th data-market-heading="tw"><button class="sort" data-sort="tw_title" data-en="Taiwan" data-zh="台灣">Taiwan</button></th><th id="mainland-heading" data-market-heading="cn"><button class="sort" data-sort="cn_title" data-en="Mainland China (reference)" data-zh="中國內地（參考）">Mainland China (reference)</button></th><th id="title-strategy-heading" data-en="Translation strategy" data-zh="翻譯策略">Translation strategy</th><th data-en="Subgenre" data-zh="類型／次類型">Subgenre</th><th data-en="Checked" data-zh="核查">Checked</th></tr></thead>
               <tbody id="table-body"></tbody>
             </table>
