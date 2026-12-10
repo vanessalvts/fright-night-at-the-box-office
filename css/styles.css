@@ -929,27 +929,36 @@ body::after { inset-inline-end: 0; }
 }
 
 .hero .popcorn-carton {
-  position: relative;
-  isolation: isolate;
   min-width: 0;
-  padding: 3.65rem 0 1.55rem;
+  padding: 0;
   border: 0;
   filter: drop-shadow(0 1.2rem 1.1rem #14080bb3);
 }
-.popcorn-carton::before {
+.popcorn-kernels {
+  display: block;
+  width: 98%;
+  height: auto;
+  margin: 0 auto -.32rem;
+}
+.popcorn-box {
+  position: relative;
+  isolation: isolate;
+  padding: 1.15rem 0 1.55rem;
+}
+.popcorn-box::before {
   position: absolute;
   z-index: -1;
-  inset: 2.7rem 0 0;
+  inset: 0;
   background:
-    linear-gradient(90deg, #6c212755, transparent 12% 88%, #63151d55),
-    linear-gradient(0deg, #761d2244, transparent 32%),
-    repeating-linear-gradient(90deg, #ae3b43 0 7.5%, #f9e4bd 7.5% 16%);
-  clip-path: polygon(0 0, 100% 0, 94% 100%, 6% 100%);
+    linear-gradient(90deg, #4d1a246b, transparent 17%, #fff2d027 42%, transparent 69%, #4d1a2480),
+    linear-gradient(0deg, #5d263063, transparent 32%),
+    repeating-linear-gradient(90deg, #ae3b43 0 7.5%, #f2dbb1 7.5% 16%);
+  clip-path: polygon(0 0, 100% 0, 94% 98.5%, 81% 100%, 19% 100%, 6% 98.5%);
   content: "";
 }
-.popcorn-carton::after {
+.popcorn-box::after {
   position: absolute;
-  inset: 2.56rem 0 auto;
+  inset: 0 0 auto;
   height: .63rem;
   border: 1px solid #a5323c;
   border-radius: .2rem;
@@ -957,35 +966,6 @@ body::after { inset-inline-end: 0; }
   box-shadow: 0 .2rem .3rem #71242b50;
   content: "";
 }
-.popcorn-kernels {
-  position: absolute;
-  z-index: -2;
-  inset: 0 1.75% auto;
-  height: 3.05rem;
-  pointer-events: none;
-}
-.popcorn-kernels span {
-  position: absolute;
-  left: var(--x);
-  bottom: var(--rise);
-  width: 13%;
-  height: 1.85rem;
-  transform: translateX(-50%) rotate(var(--tilt));
-  border-radius: 45% 58% 42% 51%;
-  background: radial-gradient(ellipse at 38% 23%, #fff7d9 0 27%, #f7dd9d 57%, #d5954e 100%);
-  box-shadow: 0 .2rem .34rem #63313679;
-}
-.popcorn-kernels span::before,
-.popcorn-kernels span::after {
-  position: absolute;
-  width: 59%;
-  height: 78%;
-  border-radius: 56% 44% 61% 39%;
-  background: radial-gradient(ellipse at 42% 30%, #fff9e8, #fae1a7 68%, #dcaa64);
-  content: "";
-}
-.popcorn-kernels span::before { top: -.35rem; left: -.1rem; }
-.popcorn-kernels span::after { top: -.18rem; right: -.13rem; transform: rotate(29deg); }
 .popcorn-label {
   --ink-soft: #4f3535;
   position: relative;
