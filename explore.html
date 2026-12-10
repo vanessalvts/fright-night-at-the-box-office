@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title data-en="Explore Film Titles | Fright Night at the Box Office" data-zh="探索電影片名">Explore Film Titles | Fright Night at the Box Office</title>
+  <meta name="description" content="A bilingual corpus explorer comparing the Hong Kong and Taiwan Chinese titles of 500 horror and related films with original English titles.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css?v=cinema-banners">
+</head>
+<body class="cinema-page" data-page="explore">
+  <a class="skip" href="#main" data-en="Skip to content" data-zh="跳至內容">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="index.html?v=site-sections"><span class="brand-mark">F/</span><span>Fright Night <small data-en="Hong Kong and Taiwan horror titles" data-zh="香港、台灣恐怖片名">Hong Kong and Taiwan horror titles</small></span></a>
+    <nav aria-label="Main navigation">
+      <a href="index.html?v=site-sections" data-en="Home" data-zh="首頁">Home</a>
+      <a href="explore.html?v=site-sections" aria-current="page" data-corpus-page="explore.html" data-en="Explore" data-zh="探索">Explore</a>
+      <a href="visualize.html?v=site-sections" data-corpus-page="visualize.html" data-en="Visualize" data-zh="圖表">Visualize</a>
+      <a href="codebook.html?v=site-sections" data-en="Codebook" data-zh="編碼簿">Codebook</a>
+      <a href="report.html?v=site-sections" data-en="Report" data-zh="報告">Report</a>
+      <a href="about.html?v=site-sections" data-en="About" data-zh="關於">About</a>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button data-lang="en">EN</button><button data-lang="zh">繁</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="shell explorer" id="explore">
+      <div class="section-head cinema-banner">
+        <div class="hero-woods" aria-hidden="true">
+          <span class="thorn-tree thorn-tree-left"></span>
+          <span class="thorn-tree thorn-tree-right"></span>
+        </div>
+        <div><h1 data-en="Explore Film Titles" data-zh="探索電影片名">Explore Film Titles</h1></div>
+        <p><span data-en="Search the corpus and compare the English original with its regional titles." data-zh="搜尋語料，比較電影的英文原名和各地譯名。">Search the corpus and compare the English original with its regional titles.</span> <a href="report.html?v=site-sections#genre-scope" data-en="Why these genres?" data-zh="為何選這些類型？">Why these genres?</a> <a href="visualize.html?v=site-sections" class="banner-link" data-corpus-page="visualize.html" data-en="View charts" data-zh="查看圖表">View charts</a></p>
+      </div>
+
+      <div class="controls panel">
+        <label class="search-field"><span class="sr-only" data-en="Search" data-zh="搜尋">Search</span><span class="search-icon">⌕</span><input id="search" type="search" placeholder="Search titles…" data-en-placeholder="Search titles…" data-zh-placeholder="搜尋片名…"></label>
+        <div class="control-group"><label for="market" data-en="Box-office markets" data-zh="票房比較地區">Box-office markets</label><select id="market"><option value="both" data-en="Both markets" data-zh="香港及台灣">Both markets</option><option value="hk" data-en="Hong Kong only" data-zh="只分析香港">Hong Kong only</option><option value="tw" data-en="Taiwan only" data-zh="只分析台灣">Taiwan only</option></select></div>
+        <div class="control-group"><label for="strategy" data-en="Translation strategy" data-zh="翻譯策略">Translation strategy</label><select id="strategy"></select></div>
+        <div class="control-group"><label for="checked" data-en="Verification" data-zh="人工核查">Verification</label><select id="checked"><option value="all" data-en="All entries" data-zh="全部紀錄">All entries</option><option value="yes" data-en="Manually checked" data-zh="已人工核查">Manually checked</option><option value="no" data-en="Awaiting check" data-zh="待人工核查">Awaiting check</option></select></div>
+        <div class="control-group"><label for="coverage" data-en="Box-office data" data-zh="票房資料">Box-office data</label><select id="coverage"><option value="all" data-en="All films" data-zh="全部電影">All films</option><option value="both" data-en="With data for both markets" data-zh="港、台均有票房資料">With data for both markets</option></select></div>
+        <button class="button ghost" id="reset" data-en="Reset view" data-zh="重設視圖">Reset view</button>
+      </div>
+
+      <div class="result-line">
+        <span><strong id="result-count">500</strong> <span data-en="entries in view" data-zh="條符合紀錄">entries in view</span></span>
+        <span id="active-filters" class="active-filters"></span>
+        <span id="share-status" class="share-status" aria-live="polite"></span>
+      </div>
+
+      <div class="viz-grid">
+        <article class="viz-card wide" id="film-titles">
+          <header><div><h3 data-en="Film titles" data-zh="電影片名表">Film titles</h3></div><button class="button tiny ghost" id="export" data-en="Export filtered CSV" data-zh="匯出篩選結果 CSV">Export filtered CSV</button></header>
+          <fieldset class="title-regions" id="title-regions">
+            <legend data-en="Chinese titles shown" data-zh="顯示中文片名">Chinese titles shown</legend>
+            <label><input type="checkbox" name="title-region" value="hk" checked><span data-en="Hong Kong" data-zh="香港">Hong Kong</span></label>
+            <label><input type="checkbox" name="title-region" value="tw" checked><span data-en="Taiwan" data-zh="台灣">Taiwan</span></label>
+            <label><input type="checkbox" name="title-region" value="cn" checked><span data-en="Mainland China" data-zh="中國內地">Mainland China</span></label>
+          </fieldset>
+          <p class="table-caption" id="film-titles-question" data-en="How was each English film title translated in Hong Kong and Taiwan?" data-zh="每部英文電影在香港和台灣分別用了甚麼譯名？">How was each English film title translated in Hong Kong and Taiwan?</p>
+          <p class="table-caption" data-en="Mainland Chinese titles are included for reference. The strategy and box-office comparisons cover Hong Kong and Taiwan." data-zh="中國內地譯名供參考。翻譯策略和票房比較以香港與台灣為範圍。">Mainland Chinese titles are included for reference. The strategy and box-office comparisons cover Hong Kong and Taiwan.</p>
+          <div class="table-wrap">
+            <table aria-describedby="film-titles-question">
+              <thead><tr><th><button class="sort" data-sort="year" data-en="Year" data-zh="年份">Year</button></th><th><button class="sort" data-sort="source_text" data-en="English title" data-zh="英文片名">English title</button></th><th data-market-heading="hk"><button class="sort" data-sort="hk_title" data-en="Hong Kong" data-zh="香港">Hong Kong</button></th><th data-market-heading="tw"><button class="sort" data-sort="tw_title" data-en="Taiwan" data-zh="台灣">Taiwan</button></th><th id="mainland-heading" data-market-heading="cn"><button class="sort" data-sort="cn_title" data-en="Mainland China (reference)" data-zh="中國內地（參考）">Mainland China (reference)</button></th><th id="title-strategy-heading" data-en="Translation strategy" data-zh="翻譯策略">Translation strategy</th><th data-en="Subgenre" data-zh="類型／次類型">Subgenre</th><th data-en="Checked" data-zh="核查">Checked</th></tr></thead>
+              <tbody id="table-body"></tbody>
+            </table>
+          </div>
+          <div class="pagination"><span id="page-info"></span><div><button id="prev-page" aria-label="Previous page">←</button><button id="next-page" aria-label="Next page">→</button></div></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer shell">
+    <div><strong>Fright Night at the Box Office</strong><p data-en="A student project on horror film titles and box office." data-zh="關於恐怖片名與票房的學生研究。">A student project on horror film titles and box office.</p></div>
+    <div class="footer-links"><a href="about.html?v=site-sections" data-en="About" data-zh="關於">About</a><a href="codebook.html?v=site-sections" data-en="Codebook" data-zh="編碼簿">Codebook</a><a href="report.html?v=site-sections#ai" data-en="AI use" data-zh="AI 使用">AI use</a><a href="journal.html?v=site-sections" data-en="Review log" data-zh="核查記錄">Review log</a></div>
+  </footer>
+
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer-backdrop" data-close></div>
+    <aside role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+      <button class="drawer-close" data-close aria-label="Close">×</button>
+      <span class="card-label" id="drawer-id"></span>
+      <h2 id="drawer-title"></h2>
+      <div id="drawer-body"></div>
+    </aside>
+  </div>
+  <script src="js/markets.js?v=site-sections"></script>
+  <script src="js/performance.js?v=site-sections"></script>
+  <script src="js/review-corrections.js?v=site-sections"></script>
+  <script src="js/app.js?v=site-sections"></script>
+</body>
+</html>

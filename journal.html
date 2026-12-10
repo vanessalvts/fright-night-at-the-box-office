@@ -3,33 +3,75 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Review queue | Fright Across the Strait</title>
+  <title>Review queue | Fright Night at the Box Office</title>
   <meta name="description" content="A reproducible 50-title manual verification queue for the horror-title corpus.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/styles.css?v=cinema-banners">
 </head>
 <body class="prose-page" data-page="review">
   <a class="skip" href="#main" data-en="Skip to content" data-zh="跳至內容">Skip to content</a>
   <header class="topbar">
-    <a class="brand" href="index.html"><span class="brand-mark">F/</span><span>Fright Across the Strait <small data-en="HK × Taiwan title atlas" data-zh="香港 × 台灣片名圖譜">HK × Taiwan title atlas</small></span></a>
-    <nav aria-label="Main navigation"><a href="index.html" data-en="Explore" data-zh="探索">Explore</a><a href="report.html" data-en="Learning report" data-zh="學習報告">Learning report</a><a href="codebook.html" data-en="Codebook" data-zh="編碼簿">Codebook</a><div class="lang-switch" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="zh">繁</button></div></nav>
+    <a class="brand" href="index.html?v=site-sections"><span class="brand-mark">F/</span><span>Fright Night <small data-en="Hong Kong and Taiwan horror titles" data-zh="香港、台灣恐怖片名">Hong Kong and Taiwan horror titles</small></span></a>
+    <nav aria-label="Main navigation">
+      <a href="index.html?v=site-sections" data-en="Home" data-zh="首頁">Home</a>
+      <a href="explore.html?v=site-sections" data-en="Explore" data-zh="探索">Explore</a>
+      <a href="visualize.html?v=site-sections" data-en="Visualize" data-zh="圖表">Visualize</a>
+      <a href="codebook.html?v=site-sections" data-en="Codebook" data-zh="編碼簿">Codebook</a>
+      <a href="report.html?v=site-sections" data-en="Report" data-zh="報告">Report</a>
+      <a href="about.html?v=site-sections" data-en="About" data-zh="關於">About</a>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button data-lang="en">EN</button><button data-lang="zh">繁</button>
+      </div>
+    </nav>
   </header>
 
   <main id="main" class="prose">
-    <div class="eyebrow"><span class="signal"></span><span data-en="Quality-control worksheet" data-zh="品質控制工作紙">Quality-control worksheet</span></div>
-    <h1 data-en="The 50-title verification queue." data-zh="50 條片名的人工核查清單。">The 50-title verification queue.</h1>
-    <p class="lead" data-en="A fixed-seed sample for checking the English, Hong Kong, and Taiwan titles against each linked IMDb page." data-zh="以固定種子抽出的樣本，用來把英文、香港及台灣片名逐一對照 IMDb 頁面。">A fixed-seed sample for checking the English, Hong Kong, and Taiwan titles against each linked IMDb page.</p>
-    <div class="notice"><strong data-en="This worksheet does not alter the official corpus." data-zh="此工作紙不會改動正式語料庫。">This worksheet does not alter the official corpus.</strong> <span data-en="Your ticks are stored only in this browser. After completing the review, report the number of errors found so the corresponding rows can be corrected and marked human_checked = yes in the data files." data-zh="勾選結果只儲存在本瀏覽器。完成核查後，請報告找到的錯誤數量，以便修正相應紀錄，並在資料檔中標為 human_checked = yes。">Your ticks are stored only in this browser. After completing the review, report the number of errors found so the corresponding rows can be corrected and marked human_checked = yes in the data files.</span></div>
-    <p><strong data-en="Sampling method:" data-zh="抽樣方法：">Sampling method:</strong> <span data-en="Fisher–Yates shuffle of the 500 final records using seed 20261205; the first 50 records are shown in sampled order. This review sample is separate from the corpus-building seed 20261119." data-zh="以種子 20261205 對 500 條最終紀錄執行 Fisher–Yates 洗牌，顯示首 50 條及抽樣次序。此核查樣本與建庫種子 20261119 分開。">Fisher–Yates shuffle of the 500 final records using seed 20261205; the first 50 records are shown in sampled order. This review sample is separate from the corpus-building seed 20261119.</span></p>
+    <div class="eyebrow"><span class="signal"></span><span data-en="Verification journal" data-zh="人工核查日誌">Verification journal</span></div>
+    <h1 data-en="50-film verification checklist" data-zh="50 部電影核查清單">50-film verification checklist</h1>
+    <p class="lead" data-en="This checklist uses a random sample that can be reproduced. Use the linked IMDb and Wikidata records to check the English originals and the Hong Kong and Taiwan titles." data-zh="這份清單由可重現的隨機抽樣產生。可用附上的 IMDb 和 Wikidata 連結核對英文原名以及香港、台灣譯名。">This checklist uses a random sample that can be reproduced. Use the linked IMDb and Wikidata records to check the English originals and the Hong Kong and Taiwan titles.</p>
+    <div class="notice"><strong data-en="Saved verification results" data-zh="已儲存的核查結果">Saved verification results</strong> <span data-en="The corpus includes the final checks for all 50 films. You can save and export additional notes in this browser." data-zh="語料已記錄全部 50 部電影的最終核查結果。你可以在此瀏覽器儲存和匯出補充筆記。">The corpus includes the final checks for all 50 films. You can save and export additional notes in this browser.</span></div>
+    <p><strong data-en="Sampling method:" data-zh="抽樣方法：">Sampling method:</strong> <span data-en="I shuffled the 500 records using Fisher–Yates and seed 20261205, then took the first 50 in that order. The initial corpus sample used seed 20261119." data-zh="我用 Fisher–Yates 洗牌法及種子 20261205 打亂 500 筆紀錄，再按這個次序取首 50 筆。初次抽取語料的種子為 20261119。">I shuffled the 500 records using Fisher–Yates and seed 20261205, then took the first 50 in that order. The initial corpus sample used seed 20261119.</span></p>
     <div class="metric-strip">
-      <div><strong>50</strong><span data-en="planned checks" data-zh="計劃核查">planned checks</span></div>
-      <div><strong id="review-complete">0</strong><span data-en="completed locally" data-zh="本機已完成">completed locally</span></div>
-      <div><strong id="review-errors">0</strong><span data-en="errors noted" data-zh="已記錄錯誤">errors noted</span></div>
-      <div><strong>20261205</strong><span data-en="review seed" data-zh="核查種子">review seed</span></div>
+      <div><strong id="review-strategy-errors">0</strong><span data-en="strategy flags" data-zh="策略有異">strategy flags</span></div>
+      <div><strong id="review-complete">0</strong><span data-en="title checks recorded" data-zh="已記錄片名核查">title checks recorded</span></div>
+      <div><strong id="review-errors">0</strong><span data-en="titles flagged in this browser" data-zh="在此瀏覽器標記的片名">titles flagged in this browser</span></div>
+      <div><strong id="review-unresolved">0</strong><span data-en="need more evidence" data-zh="待補來源">need more evidence</span></div>
     </div>
-    <p><button class="button primary" id="review-export" data-en="Export local review notes" data-zh="匯出本機核查記錄">Export local review notes</button> <button class="button ghost" id="review-clear" data-en="Clear local ticks" data-zh="清除本機勾選">Clear local ticks</button></p>
+    <p><button class="button primary" id="review-export" data-en="Export local review notes" data-zh="匯出本機核查記錄">Export local review notes</button> <button class="button ghost" id="review-clear" data-en="Clear saved reviews" data-zh="清除儲存嘅核查記錄">Clear saved reviews</button></p>
+    <div class="notice">
+      <label for="review-import"><strong data-en="Import an exported checklist" data-zh="匯入已匯出的清單">Import an exported checklist</strong></label>
+      <input type="file" id="review-import" accept=".tsv,text/tab-separated-values">
+      <p data-en="Select the corrections you want to apply. The website and report will show them in this browser." data-zh="選擇要套用的更正。此瀏覽器的網站和報告會顯示這些更正。">Select the corrections you want to apply. The website and report will show them in this browser.</p>
+      <button class="button ghost" id="review-preview-saved" type="button" data-en="Preview saved checks" data-zh="預覽已儲存核查">Preview saved checks</button>
+      <a href="report.html?v=site-sections#manual-verification" data-en="See the results in the report" data-zh="在報告查看核查結果">See the results in the report</a>
+      <p id="review-import-status" role="status"></p>
+      <button class="button ghost" id="review-restore-notes" type="button" hidden data-en="Restore notes into blank fields" data-zh="將筆記填入空白欄位">Restore notes into blank fields</button>
+      <div id="review-import-preview" hidden>
+        <h3 data-en="Title approvals" data-zh="片名確認">Title approvals</h3>
+        <ul id="review-import-title"></ul>
+        <button class="button ghost" id="review-apply-title" type="button" data-en="Apply selected title approvals" data-zh="套用所選片名確認">Apply selected title approvals</button>
+        <h3 data-en="Strategy approvals" data-zh="策略確認">Strategy approvals</h3>
+        <ul id="review-import-strategy"></ul>
+        <button class="button ghost" id="review-apply-strategy" type="button" data-en="Apply selected strategy approvals" data-zh="套用所選策略確認">Apply selected strategy approvals</button>
+        <p id="review-import-skipped" style="white-space: pre-line"></p>
+      </div>
+    </div>
+    <p id="source-check-summary" aria-live="polite"></p>
+    <p class="source-check-note"><span data-en="The comparison shows where titles match, differ in formatting or use a different release title. Check the linked sources before recording your decision." data-zh="比對結果列出片名相同、格式不同或使用其他發行片名的情況。記錄判斷前，請先查閱連結中的來源。">The comparison shows where titles match, differ in formatting or use a different release title. Check the linked sources before recording your decision.</span> <a href="https://developer.imdb.com/non-commercial-datasets/" data-en="IMDb dataset documentation" data-zh="IMDb 資料集說明">IMDb dataset documentation</a></p>
+
+    <div class="chart-tools journal-nav" id="journal-nav" hidden>
+      <button class="button ghost" id="review-prev" data-en="Previous film" data-zh="上一部">Previous film</button>
+      <label for="review-jump" class="sr-only" data-en="Jump to a film" data-zh="跳至指定電影">Jump to a film</label>
+      <select id="review-jump"></select>
+      <button class="button ghost" id="review-next" data-en="Next film" data-zh="下一部">Next film</button>
+      <button class="button ghost" id="review-next-unchecked" data-en="Next unfinished review" data-zh="下一部未完成核查">Next unfinished review</button>
+      <label class="review-show-all"><input type="checkbox" id="review-show-all"> <span data-en="Show all 50" data-zh="顯示全部 50 部">Show all 50</span></label>
+    </div>
+    <p id="review-position" class="coverage-note" aria-live="polite"></p>
     <div id="review-grid" class="review-grid"></div>
   </main>
-  <script src="js/app.js"></script>
+  <script src="js/markets.js?v=site-sections"></script>
+  <script src="js/review-corrections.js?v=site-sections"></script>
+  <script src="js/app.js?v=site-sections"></script>
 </body>
 </html>

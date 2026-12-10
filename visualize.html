@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title data-en="Film Titles and Box Office | Fright Night at the Box Office" data-zh="片名與票房圖表">Film Titles and Box Office | Fright Night at the Box Office</title>
+  <meta name="description" content="A bilingual corpus explorer comparing the Hong Kong and Taiwan Chinese titles of 500 horror and related films with original English titles.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css?v=cinema-banners">
+</head>
+<body class="cinema-page" data-page="visualize">
+  <a class="skip" href="#main" data-en="Skip to content" data-zh="跳至內容">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="index.html?v=site-sections"><span class="brand-mark">F/</span><span>Fright Night <small data-en="Hong Kong and Taiwan horror titles" data-zh="香港、台灣恐怖片名">Hong Kong and Taiwan horror titles</small></span></a>
+    <nav aria-label="Main navigation">
+      <a href="index.html?v=site-sections" data-en="Home" data-zh="首頁">Home</a>
+      <a href="explore.html?v=site-sections" data-corpus-page="explore.html" data-en="Explore" data-zh="探索">Explore</a>
+      <a href="visualize.html?v=site-sections" aria-current="page" data-corpus-page="visualize.html" data-en="Visualize" data-zh="圖表">Visualize</a>
+      <a href="codebook.html?v=site-sections" data-en="Codebook" data-zh="編碼簿">Codebook</a>
+      <a href="report.html?v=site-sections" data-en="Report" data-zh="報告">Report</a>
+      <a href="about.html?v=site-sections" data-en="About" data-zh="關於">About</a>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button data-lang="en">EN</button><button data-lang="zh">繁</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="shell explorer" id="explore">
+      <div class="section-head cinema-banner">
+        <div class="hero-woods" aria-hidden="true">
+          <span class="thorn-tree thorn-tree-left"></span>
+          <span class="thorn-tree thorn-tree-right"></span>
+        </div>
+        <div><h1 data-en="Film Titles and Box Office" data-zh="片名與票房圖表">Film Titles and Box Office</h1></div>
+        <p><span data-en="Compare box office and see how translation strategies differ by market." data-zh="比較票房，看看兩地使用翻譯策略的方式有何不同。">Compare box office and see how translation strategies differ by market.</span> <a href="report.html?v=site-sections#genre-scope" data-en="Why these genres?" data-zh="為何選這些類型？">Why these genres?</a></p>
+      </div>
+
+      <nav class="explorer-sections" aria-label="Charts and film titles">
+        <a href="#box-office-by-market" class="vampire-link"><span class="horror-portrait" aria-hidden="true"></span><span data-en="Market comparison" data-zh="港、台票房">Market comparison</span></a>
+        <a href="#strategy-performance" class="skull-link"><span class="horror-portrait" aria-hidden="true"></span><span data-en="Box office by strategy" data-zh="各譯法票房排行">Box office by strategy</span></a>
+        <a href="#rank-outcome-heatmap" class="ghost-link"><span class="horror-portrait" aria-hidden="true"></span><span data-en="Box-office ranks by market" data-zh="同片票房排名對照">Box-office ranks by market</span></a>
+        <a href="#strategy-proportions" class="witch-link"><span class="horror-portrait" aria-hidden="true"></span><span data-en="Film and revenue shares" data-zh="片數與票房佔比">Film and revenue shares</span></a>
+        <a href="#strategy-pairs" class="creature-link"><span class="horror-portrait" aria-hidden="true"></span><span data-en="Strategy pairs" data-zh="兩地譯法組合">Strategy pairs</span></a>
+        <a href="explore.html#film-titles" data-corpus-page="explore.html" data-corpus-anchor="#film-titles" class="pumpkin-link"><span class="horror-portrait" aria-hidden="true"></span><span data-en="Film titles" data-zh="片名表">Film titles</span></a>
+      </nav>
+
+      <div class="controls panel">
+        <label class="search-field"><span class="sr-only" data-en="Search" data-zh="搜尋">Search</span><span class="search-icon">⌕</span><input id="search" type="search" placeholder="Search titles…" data-en-placeholder="Search titles…" data-zh-placeholder="搜尋片名…"></label>
+        <div class="control-group"><label for="market" data-en="Box-office markets" data-zh="票房比較地區">Box-office markets</label><select id="market"><option value="both" data-en="Both markets" data-zh="香港及台灣">Both markets</option><option value="hk" data-en="Hong Kong only" data-zh="只分析香港">Hong Kong only</option><option value="tw" data-en="Taiwan only" data-zh="只分析台灣">Taiwan only</option></select></div>
+        <div class="control-group"><label for="strategy" data-en="Translation strategy" data-zh="翻譯策略">Translation strategy</label><select id="strategy"></select></div>
+        <div class="control-group"><label for="checked" data-en="Verification" data-zh="人工核查">Verification</label><select id="checked"><option value="all" data-en="All entries" data-zh="全部紀錄">All entries</option><option value="yes" data-en="Manually checked" data-zh="已人工核查">Manually checked</option><option value="no" data-en="Awaiting check" data-zh="待人工核查">Awaiting check</option></select></div>
+        <div class="control-group"><label for="coverage" data-en="Box-office data" data-zh="票房資料">Box-office data</label><select id="coverage"><option value="all" data-en="All films" data-zh="全部電影">All films</option><option value="both" data-en="With data for both markets" data-zh="港、台均有票房資料">With data for both markets</option></select></div>
+        <button class="button ghost" id="reset" data-en="Reset view" data-zh="重設視圖">Reset view</button>
+      </div>
+
+      <div class="result-line">
+        <span><strong id="result-count">500</strong> <span data-en="entries in view" data-zh="條符合紀錄">entries in view</span></span>
+        <span id="active-filters" class="active-filters"></span>
+        <div class="measure-field">
+            <label for="gross-basis" data-en="Box-office measure" data-zh="票房指標">Box-office measure</label>
+            <select id="gross-basis"><option value="per-million" data-en="USD per million residents" data-zh="每百萬人口票房（美元）">USD per million residents</option><option value="usd" data-en="Reported totals (USD)" data-zh="原始總票房（美元）">Reported totals (USD)</option></select>
+        </div>
+        <a class="button ghost tiny" href="explore.html#film-titles" data-corpus-page="explore.html" data-corpus-anchor="#film-titles" data-en="View matching films" data-zh="查看符合條件的電影">View matching films</a>
+        <span id="share-status" class="share-status" aria-live="polite"></span>
+      </div>
+
+      <div class="viz-grid">
+        <article class="viz-card wide theatre" id="box-office-by-market">
+          <header><div><h3 data-en="Which Market Earned More?" data-zh="港、台票房對照">Which Market Earned More?</h3></div><p id="gross-chart-caption">For the same film, which market earned more on the selected measure?</p></header>
+          <div class="chart-tools">
+            <fieldset class="share-metric market-views" id="gross-chart">
+              <legend data-en="Choose a view" data-zh="選擇圖表">Choose a view</legend>
+              <label><input class="sr-only" type="radio" name="gross-chart" value="bars" checked><span data-en="Side-by-side bars" data-zh="並排長條圖">Side-by-side bars</span></label>
+              <label><input class="sr-only" type="radio" name="gross-chart" value="scatter"><span data-en="Release-year scatter plot" data-zh="上映年份散點圖">Release-year scatter plot</span></label>
+            </fieldset>
+            <label for="scatter-metric" data-en="Vertical axis" data-zh="縱軸" hidden>Vertical axis</label><select id="scatter-metric" hidden><option value="log" data-en="Box office (log scale)" data-zh="票房（對數刻度）">Box office (log scale)</option><option value="raw" data-en="Box office (linear scale)" data-zh="票房（線性刻度）">Box office (linear scale)</option><option value="percentile" data-en="Percentile within each market" data-zh="各市場票房百分位">Percentile within each market</option></select>
+          </div>
+          <div class="chart-tools" id="gross-order-tools" hidden><label for="gross-order" data-en="Order films by" data-zh="排序方式">Order films by</label><select id="gross-order"><option value="combined" data-en="Combined gross" data-zh="合計票房">Combined gross</option><option value="gap" data-en="Gross gap" data-zh="票房差距">Gross gap</option></select></div>
+          <div id="gross-stage" class="theatre-stage"><div id="box-office" class="viz-body"><div id="paired-gross-summary" class="paired-gross-summary" hidden></div><div id="gross-scatter" hidden></div><div id="gross-bars"></div></div></div>
+          <div class="viz-help gross-source-note"><span data-en="To compare markets of different sizes, divide Box Office Mojo’s reported gross by the market’s population in the film’s year and scale it to one million residents." data-zh="為比較人口不同的市場，我們以 Box Office Mojo 的美元票房除以電影年份的市場人口，再換算為每百萬人口票房。">To compare markets of different sizes, divide Box Office Mojo’s reported gross by the market’s population in the film’s year and scale it to one million residents.</span> <a href="report.html?v=site-sections#population-method" data-en="Method and population source" data-zh="計算方法及人口來源">Method and population source</a></div>
+        </article>
+
+        <article class="viz-card wide podium-card" id="strategy-performance">
+          <header>
+            <h3 id="strategy-performance-heading" tabindex="-1" data-en="Box Office by Translation Strategy" data-zh="翻譯策略票房排行">Box Office by Translation Strategy</h3>
+            <p data-en="Which translation strategies had the highest median box office in each market?" data-zh="哪種翻譯策略在各市場的票房中位數最高？">Which translation strategies had the highest median box office in each market?</p>
+          </header>
+          <div class="chart-tools" hidden id="tier-filter-tools"><button type="button" class="button ghost tiny" id="clear-performance" data-en="Clear top-fifth filter" data-zh="清除票房前兩成篩選">Clear top-fifth filter</button></div>
+          <div id="strategy-ranking" class="viz-body"></div>
+          <div id="rank-outcome-heatmap" class="viz-body rank-outcome-heatmap" hidden></div>
+        </article>
+
+        <article class="viz-card wide share-card" id="strategy-proportions">
+          <header>
+            <h3 data-en="Film Share and Box-Office Share" data-zh="譯法使用頻率與票房佔比">Film Share and Box-Office Share</h3>
+            <p data-en="How common is each strategy, and how much of the box office do its films earn?" data-zh="各種譯法有多常見？相關電影又佔多少票房？">How common is each strategy, and how much of the box office do its films earn?</p>
+          </header>
+          <div class="share-controls">
+            <fieldset class="share-metric" id="share-metric">
+              <legend class="sr-only" data-en="Measure" data-zh="指標">Measure</legend>
+              <label><input class="sr-only" id="share-titles" type="radio" name="share-metric" value="titles" checked><span data-en="Which strategies are most common?" data-zh="哪些譯法最常用？">Which strategies are most common?</span></label>
+              <label><input class="sr-only" id="share-compare" type="radio" name="share-metric" value="compare"><span data-en="Do film and revenue shares match?" data-zh="片數多，票房也多嗎？">Do film and revenue shares match?</span></label>
+            </fieldset>
+          </div>
+          <div id="share-chart" class="viz-body"></div>
+        </article>
+
+        <article class="viz-card wide share-card" id="strategy-pairs">
+          <header>
+            <h3 data-en="Hong Kong and Taiwan Strategy Pairs" data-zh="香港與台灣的譯法組合">Hong Kong and Taiwan Strategy Pairs</h3>
+            <p data-en="Which strategies are most often paired on the same film?" data-zh="同一部電影在香港與台灣最常採用哪組策略？">Which strategies are most often paired on the same film?</p>
+          </header>
+          <div id="crossovers" class="viz-body"></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer shell">
+    <div><strong>Fright Night at the Box Office</strong><p data-en="A student project on horror film titles and box office." data-zh="關於恐怖片名與票房的學生研究。">A student project on horror film titles and box office.</p></div>
+    <div class="footer-links"><a href="about.html?v=site-sections" data-en="About" data-zh="關於">About</a><a href="codebook.html?v=site-sections" data-en="Codebook" data-zh="編碼簿">Codebook</a><a href="report.html?v=site-sections#ai" data-en="AI use" data-zh="AI 使用">AI use</a><a href="journal.html?v=site-sections" data-en="Review log" data-zh="核查記錄">Review log</a></div>
+  </footer>
+
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer-backdrop" data-close></div>
+    <aside role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+      <button class="drawer-close" data-close aria-label="Close">×</button>
+      <span class="card-label" id="drawer-id"></span>
+      <h2 id="drawer-title"></h2>
+      <div id="drawer-body"></div>
+    </aside>
+  </div>
+  <script src="js/markets.js?v=site-sections"></script>
+  <script src="js/performance.js?v=site-sections"></script>
+  <script src="js/strategy-shares.js?v=site-sections"></script>
+  <script src="js/review-corrections.js?v=site-sections"></script>
+  <script src="js/paired-analysis.js?v=site-sections"></script>
+  <script src="js/app.js?v=site-sections"></script>
+</body>
+</html>

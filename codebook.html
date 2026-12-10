@@ -3,101 +3,113 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Codebook | Fright Across the Strait</title>
+  <title>Codebook | Fright Night at the Box Office</title>
   <meta name="description" content="Codebook for comparing Hong Kong and Taiwan horror-film titles.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/styles.css?v=cinema-banners">
 </head>
 <body class="prose-page" data-page="codebook">
   <a class="skip" href="#main" data-en="Skip to content" data-zh="跳至內容">Skip to content</a>
   <header class="topbar">
-    <a class="brand" href="index.html"><span class="brand-mark">F/</span><span>Fright Across the Strait <small data-en="HK × Taiwan title atlas" data-zh="香港 × 台灣片名圖譜">HK × Taiwan title atlas</small></span></a>
-    <nav aria-label="Main navigation"><a href="index.html" data-en="Explore" data-zh="探索">Explore</a><a href="report.html" data-en="Learning report" data-zh="學習報告">Learning report</a><a href="codebook.html" data-en="Codebook" data-zh="編碼簿">Codebook</a><div class="lang-switch" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="zh">繁</button></div></nav>
+    <a class="brand" href="index.html?v=site-sections"><span class="brand-mark">F/</span><span>Fright Night <small data-en="Hong Kong and Taiwan horror titles" data-zh="香港、台灣恐怖片名">Hong Kong and Taiwan horror titles</small></span></a>
+    <nav aria-label="Main navigation">
+      <a href="index.html?v=site-sections" data-en="Home" data-zh="首頁">Home</a>
+      <a href="explore.html?v=site-sections" data-en="Explore" data-zh="探索">Explore</a>
+      <a href="visualize.html?v=site-sections" data-en="Visualize" data-zh="圖表">Visualize</a>
+      <a href="codebook.html?v=site-sections" aria-current="page" data-en="Codebook" data-zh="編碼簿">Codebook</a>
+      <a href="report.html?v=site-sections" data-en="Report" data-zh="報告">Report</a>
+      <a href="about.html?v=site-sections" data-en="About" data-zh="關於">About</a>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button data-lang="en">EN</button><button data-lang="zh">繁</button>
+      </div>
+    </nav>
   </header>
 
   <main id="main" class="prose">
-    <div class="eyebrow"><span class="signal"></span><span data-en="Published coding scheme" data-zh="公開編碼方案">Published coding scheme</span></div>
-    <h1 data-en="How each title pair was coded." data-zh="每個片名組如何編碼。">How each title pair was coded.</h1>
-    <p class="lead" data-en="The unit is one English-language horror film with its Hong Kong and Taiwan Chinese release titles. Categories are mutually exclusive and can be recomputed from the data." data-zh="分析單位是一部英語恐怖電影及其香港與台灣中文發行片名。類別互斥，並可由資料重新計算。">The unit is one English-language horror film with its Hong Kong and Taiwan Chinese release titles. Categories are mutually exclusive and can be recomputed from the data.</p>
-    <div class="metric-strip">
-      <div><strong>162</strong><span data-en="equivalence" data-zh="對等">equivalence</span></div>
-      <div><strong>63</strong><span data-en="calque" data-zh="仿譯">calque</span></div>
-      <div><strong>118</strong><span data-en="domestication" data-zh="歸化">domestication</span></div>
-      <div><strong>157</strong><span data-en="adaptation" data-zh="改譯">adaptation</span></div>
-    </div>
-
-    <h2 data-en="Operational definitions" data-zh="操作定義">Operational definitions</h2>
-    <p data-en="Before classification, each title is normalized by Unicode NFKC, casefolding, and removal of spaces and punctuation. Chinese text itself is not converted between Simplified and Traditional forms. The “shared CJK run” means the longest identical contiguous sequence of Han characters in the two regional titles. A horror cue is any item on the fixed lexicon published below." data-zh="分類前，每個片名會經 Unicode NFKC、大小寫摺疊及移除空格與標點處理；中文文字本身不會在簡體與繁體之間轉換。「共同中文字串」指兩地片名中最長且連續完全相同的漢字序列。恐怖提示是下方公開固定詞表中的任何項目。">Before classification, each title is normalized by Unicode NFKC, casefolding, and removal of spaces and punctuation. Chinese text itself is not converted between Simplified and Traditional forms. The “shared CJK run” means the longest identical contiguous sequence of Han characters in the two regional titles. A horror cue is any item on the fixed lexicon published below.</p>
-
-    <section class="codebook-card">
-      <span class="card-label">01 · equivalence · 162 entries</span>
-      <h3 data-en="Equivalence" data-zh="對等">Equivalence</h3>
-      <p><strong data-en="Definition:" data-zh="定義：">Definition:</strong> <span data-en="After punctuation and spacing are removed, the Hong Kong and Taiwan titles are exactly the same." data-zh="移除標點及空格後，香港與台灣片名完全相同。">After punctuation and spacing are removed, the Hong Kong and Taiwan titles are exactly the same.</span></p>
-      <p><strong data-en="Theory source:" data-zh="理論來源：">Theory source:</strong> <span data-en="Vinay and Darbelnet’s direct procedure of equivalence, supported by Toury (1995) on translational norms: repeated identical titles reveal a shared distribution expectation." data-zh="Vinay 與 Darbelnet 的直接翻譯程序「對等」，並配以 Toury（1995）的翻譯規範：重複出現的相同片名反映共同發行期待。">Vinay and Darbelnet’s direct procedure of equivalence, supported by Toury (1995) on translational norms: repeated identical titles reveal a shared distribution expectation.</span></p>
-      <p class="rule" data-en="Decision rule: normalized HK title = normalized TW title." data-zh="判斷規則：標準化後的香港片名 = 標準化後的台灣片名。">Decision rule: normalized HK title = normalized TW title.</p>
-      <p><strong data-en="Positive example:" data-zh="正例：">Positive example:</strong> <span data-en="Alien → 異形 / 異形." data-zh="Alien →《異形》／《異形》。">Alien → 異形 / 異形.</span></p>
-      <p><strong data-en="Negative example:" data-zh="反例：">Negative example:</strong> <span data-en="Frenzy → 奪命狂兇 / 狂兇記. The titles share 狂兇 but differ as full strings." data-zh="Frenzy →《奪命狂兇》／《狂兇記》。片名共用「狂兇」，但完整字串不同。">Frenzy → 奪命狂兇 / 狂兇記. The titles share 狂兇 but differ as full strings.</span></p>
-      <p><strong data-en="Boundary case:" data-zh="邊界案例：">Boundary case:</strong> <span data-en="The Lodger: A Story of the London Fog is not equivalent to Taiwan’s expanded 怪房客：倫敦霧夜奇案 even though Hong Kong’s 房客 is a substring; the full strings must match." data-zh="香港《房客》雖是台灣《怪房客：倫敦霧夜奇案》的子字串，也不能視為對等；必須完整字串相同。">The Lodger: A Story of the London Fog is not equivalent to Taiwan’s expanded 怪房客：倫敦霧夜奇案 even though Hong Kong’s 房客 is a substring; the full strings must match.</span></p>
-    </section>
-
-    <section class="codebook-card">
-      <span class="card-label">02 · domestication · 118 entries</span>
-      <h3 data-en="Domestication" data-zh="歸化">Domestication</h3>
-      <p><strong data-en="Definition:" data-zh="定義：">Definition:</strong> <span data-en="One regional title is made more recognisably local or generic by adding an explicit horror cue, while the other title remains unmarked." data-zh="其中一地的片名透過加入明確恐怖提示，使作品更符合當地或類型期待；另一地片名則保持無標記。">One regional title is made more recognisably local or generic by adding an explicit horror cue, while the other title remains unmarked.</span></p>
-      <p><strong data-en="Theory source:" data-zh="理論來源：">Theory source:</strong> <span data-en="Nord (1997) on skopos and Venuti (1995) on domestication: a market-facing title may foreground genre recognition over source wording." data-zh="Nord（1997）的目的論與 Venuti（1995）的歸化：面向市場的片名可能把類型辨識置於原文措辭之上。">Nord (1997) on skopos and Venuti (1995) on domestication: a market-facing title may foreground genre recognition over source wording.</span></p>
-      <p class="rule" data-en="Decision rule: after exact-title checking, exactly one side has a cue from the published lexicon." data-zh="判斷規則：排除完全相同片名後，只有其中一邊包含公開詞表中的恐怖提示。">Decision rule: after exact-title checking, exactly one side has a cue from the published lexicon.</p>
-      <p><strong data-en="Positive example:" data-zh="正例：">Positive example:</strong> <span data-en="Peeping Tom → 魔光血影 / 偷窺狂." data-zh="Peeping Tom →《魔光血影》／《偷窺狂》。">Peeping Tom → 魔光血影 / 偷窺狂.</span></p>
-      <p><strong data-en="Negative example:" data-zh="反例：">Negative example:</strong> <span data-en="Psycho → 觸目驚心 / 驚魂記 has cues on both sides, so it does not fit the asymmetry rule." data-zh="Psycho →《觸目驚心》／《驚魂記》兩邊都有提示，因此不符合不對稱規則。">Psycho → 觸目驚心 / 驚魂記 has cues on both sides, so it does not fit the asymmetry rule.</span></p>
-      <p><strong data-en="Boundary case:" data-zh="邊界案例：">Boundary case:</strong> <span data-en="The Innocents → 古堡魅影 / 惡魔附身的小孩 has horror atmosphere on both sides after the lexicon is applied; it is therefore coded by the next available rule (calque or adaptation), not by one-sided domestication." data-zh="The Innocents →《古堡魅影》／《惡魔附身的小孩》套用詞表後兩邊都有恐怖氣氛，因此按下一條可用規則（仿譯或改譯）分類，而非單邊歸化。">The Innocents → 古堡魅影 / 惡魔附身的小孩 has horror atmosphere on both sides after the lexicon is applied; it is therefore coded by the next available rule (calque or adaptation), not by one-sided domestication.</span></p>
-    </section>
-
-    <section class="codebook-card">
-      <span class="card-label">03 · calque · 63 entries</span>
-      <h3 data-en="Calque" data-zh="仿譯">Calque</h3>
-      <p><strong data-en="Definition:" data-zh="定義：">Definition:</strong> <span data-en="The two regional titles differ, but they retain a source-derived Chinese lexical core of at least two contiguous characters instead of replacing the central concept." data-zh="兩地片名不同，但保留至少兩個連續漢字、源自原片名的詞彙核心，而非取代中心概念。">The two regional titles differ, but they retain a source-derived Chinese lexical core of at least two contiguous characters instead of replacing the central concept.</span></p>
-      <p><strong data-en="Theory source:" data-zh="理論來源：">Theory source:</strong> <span data-en="Vinay and Darbelnet’s calque and literal translation, with Toury’s comparison of recurrent translational solutions." data-zh="Vinay 與 Darbelnet 的仿譯及直譯，並配以 Toury 對反覆翻譯方案的比較。">Vinay and Darbelnet’s calque and literal translation, with Toury’s comparison of recurrent translational solutions.</span></p>
-      <p class="rule" data-en="Decision rule: titles differ; horror cues are both present or both absent; longest shared CJK run ≥ 2." data-zh="判斷規則：片名不同；兩地同樣有或同樣沒有恐怖提示；最長共同中文字串 ≥ 2。">Decision rule: titles differ; horror cues are both present or both absent; longest shared CJK run ≥ 2.</p>
-      <p><strong data-en="Positive example:" data-zh="正例：">Positive example:</strong> <span data-en="Rodan → 空中大怪獸拉頓 / 飛天大怪獸. The title keeps the shared core 大怪獸 while varying the modifier." data-zh="Rodan →《空中大怪獸拉頓》／《飛天大怪獸》。保留共同核心「大怪獸」，但修飾語不同。">Rodan → 空中大怪獸拉頓 / 飛天大怪獸. The title keeps the shared core 大怪獸 while varying the modifier.</span></p>
-      <p><strong data-en="Negative example:" data-zh="反例：">Negative example:</strong> <span data-en="King Kong → 齊天大聖 / 金剛 has no two-character shared core." data-zh="King Kong →《齊天大聖》／《金剛》沒有兩字共同核心。">King Kong → 齊天大聖 / 金剛 has no two-character shared core.</span></p>
-      <p><strong data-en="Boundary case:" data-zh="邊界案例：">Boundary case:</strong> <span data-en="Psycho → 觸目驚心 / 驚魂記 shares only 驚, a one-character run, so it falls into adaptation under the operational rule." data-zh="Psycho →《觸目驚心》／《驚魂記》只共用「驚」一個字，因此按操作規則歸入改譯。">Psycho → 觸目驚心 / 驚魂記 shares only 驚, a one-character run, so it falls into adaptation under the operational rule.</span></p>
-    </section>
-
-    <section class="codebook-card">
-      <span class="card-label">04 · adaptation · 157 entries</span>
-      <h3 data-en="Adaptation" data-zh="改譯">Adaptation</h3>
-      <p><strong data-en="Definition:" data-zh="定義：">Definition:</strong> <span data-en="The regional titles replace the source title with a new Chinese concept and share no contiguous Han-character sequence of two or more characters." data-zh="地區片名以新的中文概念取代原片名，且兩地沒有共用的兩字或以上連續漢字序列。">The regional titles replace the source title with a new Chinese concept and share no contiguous Han-character sequence of two or more characters.</span></p>
-      <p><strong data-en="Theory source:" data-zh="理論來源：">Theory source:</strong> <span data-en="Vinay and Darbelnet’s adaptation and Chesterman (1997) on pragmatic re-creation; this is a new title concept, not evidence of a bad translation." data-zh="Vinay 與 Darbelnet 的改譯，以及 Chesterman（1997）的語用重寫；這描述新的片名概念，而非劣譯證據。">Vinay and Darbelnet’s adaptation and Chesterman (1997) on pragmatic re-creation; this is a new title concept, not evidence of a bad translation.</span></p>
-      <p class="rule" data-en="Decision rule: none of the three earlier rules apply and the longest shared CJK run is 0 or 1." data-zh="判斷規則：前三條規則均不適用，且最長共同中文字串為 0 或 1。">Decision rule: none of the three earlier rules apply and the longest shared CJK run is 0 or 1.</p>
-      <p><strong data-en="Positive example:" data-zh="正例：">Positive example:</strong> <span data-en="King Kong → 齊天大聖 / 金剛." data-zh="King Kong →《齊天大聖》／《金剛》。">King Kong → 齊天大聖 / 金剛.</span></p>
-      <p><strong data-en="Negative example:" data-zh="反例：">Negative example:</strong> <span data-en="Wait Until Dark → 奇謀妙計女福星 / 盲女驚魂記 has one-sided horror framing, so it is coded as domestication even though the wording is otherwise adaptive." data-zh="Wait Until Dark →《奇謀妙計女福星》／《盲女驚魂記》有單邊恐怖框架；即使措辭本身具改譯性質，仍優先歸入歸化。">Wait Until Dark → 奇謀妙計女福星 / 盲女驚魂記 has one-sided horror framing, so it is coded as domestication even though the wording is otherwise adaptive.</span></p>
-      <p><strong data-en="Boundary case:" data-zh="邊界案例：">Boundary case:</strong> <span data-en="A pair sharing one semantic character is still adaptation under the operational rule. This deliberately avoids treating a single character as evidence of the same title concept." data-zh="只共用一個語義字仍按操作規則歸入改譯；這可避免把單字錯誤視為同一片名概念的證據。">A pair sharing one semantic character is still adaptation under the operational rule. This deliberately avoids treating a single character as evidence of the same title concept.</span></p>
-    </section>
-
-    <h2 data-en="Published horror-cue lexicon" data-zh="公開恐怖提示詞表">Published horror-cue lexicon</h2>
-    <p class="rule" data-en="恐怖、驚嚇、惊吓、驚悚、惊悚、驚、惊、恐、悚、鬼、靈、灵、魔、妖、咒、陰、阴、屍、尸、血、殺、杀、亡、骸、凶、厄、噬、怨、邪、魂、魅、怪、異、异" data-zh="恐怖、驚嚇、惊吓、驚悚、惊悚、驚、惊、恐、悚、鬼、靈、灵、魔、妖、咒、陰、阴、屍、尸、血、殺、杀、亡、骸、凶、厄、噬、怨、邪、魂、魅、怪、異、异">恐怖、驚嚇、惊吓、驚悚、惊悚、驚、惊、恐、悚、鬼、靈、灵、魔、妖、咒、陰、阴、屍、尸、血、殺、杀、亡、骸、凶、厄、噬、怨、邪、魂、魅、怪、異、异</p>
-    <p data-en="The lexicon is deliberately inclusive. It measures whether a title explicitly signals horror, not whether every cue is equally strong. A title can be frightening without using any cue; such titles remain in the “no cue” condition. Both cue presence and exact forms are stored in the data." data-zh="詞表刻意採取較寬的收錄範圍。它測量片名是否明確提示恐怖，而非假設每個提示一樣強。恐怖片名可以不使用任何提示；這類片名仍歸入「無提示」條件。資料同時保存有無提示及實際形式。">The lexicon is deliberately inclusive. It measures whether a title explicitly signals horror, not whether every cue is equally strong. A title can be frightening without using any cue; such titles remain in the “no cue” condition. Both cue presence and exact forms are stored in the data.</p>
-
-    <h2 data-en="Revision log" data-zh="修訂記錄">Revision log</h2>
-    <p data-en="v0.1 · initial pilot. I tested the four categories on 24 title pairs before the full sample. The first draft defined a “shared title” as two titles with the same main noun. This failed on titles such as The Lodger: A Story of the London Fog, where an expanded description shares a word but not the release name. I replaced the rule with normalized full-string equality." data-zh="v0.1 · 初步試編。正式抽樣前，我先在 24 組片名上測試四個類別。初稿把「共同片名」定義為共享主要名詞；但 The Lodger: A Story of the London Fog 等例子顯示擴充描述可以共享詞語而非發行片名，因此改為標準化完整字串相等。">v0.1 · initial pilot. I tested the four categories on 24 title pairs before the full sample. The first draft defined a “shared title” as two titles with the same main noun. This failed on titles such as The Lodger: A Story of the London Fog, where an expanded description shares a word but not the release name. I replaced the rule with normalized full-string equality.</p>
-    <p data-en="v0.2 · horror-cue pilot. The cue list initially contained only 恐怖, 鬼, 靈, 魔, and 血. This missed common genre signals such as 驚, 魂, and 怪. I added these forms after the 24-pair pilot because the original list systematically undercounted both regions. The inclusive list is now published so the classification can be audited." data-zh="v0.2 · 恐怖提示試編。初版詞表只包含「恐怖、鬼、靈、魔、血」，漏掉「驚、魂、怪」等常見類型提示。由於原詞表系統性低估兩地，我在 24 組試編後加入這些形式；現已公開完整詞表以便審核。">v0.2 · horror-cue pilot. The cue list initially contained only 恐怖, 鬼, 靈, 魔, and 血. This missed common genre signals such as 驚, 魂, and 怪. I added these forms after the 24-pair pilot because the original list systematically undercounted both regions. The inclusive list is now published so the classification can be audited.</p>
-    <p data-en="v1.0 · locked rules. I fixed the priority order as equivalence → one-sided domestication → calque → adaptation. This resolves boundary cases such as Wait Until Dark, where a title differs substantially but one side adds a horror cue; the market-facing domesticating move is treated as the primary pattern." data-zh="v1.0 · 固定規則。類別次序固定為對等 → 單邊歸化 → 仿譯 → 改譯。這可處理 Wait Until Dark 等邊界案例：片名雖然大幅不同，但一邊加入恐怖提示，因此把面向市場的歸化操作視為主要模式。">v1.0 · locked rules. I fixed the priority order as equivalence → one-sided domestication → calque → adaptation. This resolves boundary cases such as Wait Until Dark, where a title differs substantially but one side adds a horror cue; the market-facing domesticating move is treated as the primary pattern.</p>
-    <p data-en="v2.0 · theory alignment. The first labels described surface relations (“shared title” and “independent recreation”). I renamed the four classes after translation procedures and theories: equivalence, calque, domestication, and adaptation. The operational rules did not change, so the same four underlying patterns remain auditable while the report more directly explains the translation concepts relevant to an oral presentation." data-zh="v2.0 · 理論對齊。初版名稱只描述表面關係（「共同片名」與「獨立重寫」）。我把四類改名為翻譯程序及理論：對等、仿譯、歸化與改譯。操作規則沒有改變，因此四個底層模式仍可審核，而報告亦能更直接解釋口頭匯報所需的翻譯概念。">v2.0 · theory alignment. The first labels described surface relations (“shared title” and “independent recreation”). I renamed the four classes after translation procedures and theories: equivalence, calque, domestication, and adaptation. The operational rules did not change, so the same four underlying patterns remain auditable while the report more directly explains the translation concepts relevant to an oral presentation.</p>
-
-    <h2 data-en="Data dictionary" data-zh="資料字典">Data dictionary</h2>
-    <div class="table-wrap"><table class="data-table"><thead><tr><th data-en="Field" data-zh="欄位">Field</th><th data-en="Meaning" data-zh="意思">Meaning</th></tr></thead><tbody>
-      <tr><td><code>source_text</code></td><td data-en="English release title selected by the documented alias rule." data-zh="按既定別名規則選出的英語發行片名。">English release title selected by the documented alias rule.</td></tr>
-      <tr><td><code>target_text</code></td><td data-en="Combined HK and TW titles for display; the regional fields are used for analysis." data-zh="供顯示的香港及台灣片名組合；分析使用分區欄位。">Combined HK and TW titles for display; the regional fields are used for analysis.</td></tr>
-      <tr><td><code>source</code></td><td data-en="Source datasets, IMDb ID, retrieval date, and random seed." data-zh="來源資料集、IMDb 編號、擷取日期及隨機種子。">Source datasets, IMDb ID, retrieval date, and random seed.</td></tr>
-      <tr><td><code>category</code></td><td data-en="One of four mutually exclusive theory-based classes: equivalence, calque, domestication, or adaptation." data-zh="四個互斥的翻譯理論類別之一：對等、仿譯、歸化或改譯。">One of four mutually exclusive theory-based classes: equivalence, calque, domestication, or adaptation.</td></tr>
-      <tr><td><code>human_checked</code></td><td data-en="Yes only after personal comparison with the linked source. Currently no." data-zh="只有親自對照來源後才標為 yes；目前全部為 no。">Yes only after personal comparison with the linked source. Currently no.</td></tr>
-      <tr><td><code>unit</code></td><td data-en="Always “film title” in this corpus." data-zh="本語料庫固定為「電影片名」。">Always “film title” in this corpus.</td></tr>
-      <tr><td><code>hk_title</code> / <code>tw_title</code></td><td data-en="Regional release titles used for the comparison." data-zh="用作比較的香港與台灣發行片名。">Regional release titles used for the comparison.</td></tr>
-      <tr><td><code>shared_run</code></td><td data-en="Length of the longest contiguous shared Han-character sequence." data-zh="最長連續共同漢字序列的長度。">Length of the longest contiguous shared Han-character sequence.</td></tr>
-      <tr><td><code>hk_horror_cue</code> / <code>tw_horror_cue</code></td><td data-en="Whether the title contains at least one cue in the published lexicon." data-zh="片名是否包含公開詞表中的至少一個提示。">Whether the title contains at least one cue in the published lexicon.</td></tr>
-    </tbody></table></div>
-
-    <p><a class="button primary" href="index.html" data-en="Apply the codebook" data-zh="使用編碼簿">Apply the codebook</a> <a class="button ghost" href="journal.html" data-en="Open the review queue" data-zh="開啟核查清單">Open the review queue</a></p>
+<h1 data-en="Translation strategy codebook" data-zh="片名翻譯策略編碼簿">Translation strategy codebook</h1>
+<section class="codebook-card" id="literal">
+<h2 data-en="Literal translation" data-zh="直譯">Literal translation</h2>
+<h3 class="codebook-label" data-en="Definition" data-zh="定義">Definition</h3>
+<p data-en="Literal translation uses Chinese equivalents for the main words in the English title. It keeps the original meaning and imagery, with changes to word order or grammar where needed." data-zh="直譯用相應的中文字詞翻譯英文原名，保留原意和意象，並按中文習慣調整語序或語法。">Literal translation uses Chinese equivalents for the main words in the English title. It keeps the original meaning and imagery, with changes to word order or grammar where needed.</p>
+<h3 class="codebook-label" data-en="Theory source" data-zh="理論來源">Theory source</h3>
+<p data-en="Vinay and Darbelnet’s direct procedure of literal translation guides this rule. Molina and Hurtado Albir also describe literal translation as translating an expression word for word." data-zh="Vinay 與 Darbelnet 的直譯程序是本規則的基礎。Molina 與 Hurtado Albir 也以逐字翻譯來說明直譯手法。">Vinay and Darbelnet’s direct procedure of literal translation guides this rule. Molina and Hurtado Albir also describe literal translation as translating an expression word for word.</p>
+<p class="source-link"><a href="https://benjamins.com/catalog/btl.11">Vinay and Darbelnet (1995), §1.4.1</a> · <a href="https://doi.org/10.7202/008033ar">Molina and Hurtado Albir (2002), pp. 510–511</a></p>
+<h3 class="codebook-label" data-en="Decision rule" data-zh="判斷規則">Decision rule</h3>
+<p data-en="Match the main words in the English title to their Chinese equivalents. Changes in word order are acceptable. If added wording points to a specific threat, plot detail, or genre, consider explicitation." data-zh="先比對原題主要詞語和中文對應詞，確認核心意象或概念仍然相同。按中文習慣調整語序仍可編為直譯。若新增用字點明具體威脅、情節或類型，可考慮顯化。">Match the main words in the English title to their Chinese equivalents. Changes in word order are acceptable. If added wording points to a specific threat, plot detail, or genre, consider explicitation.</p>
+<h3 class="codebook-label" data-en="Positive example" data-zh="正例">Positive example</h3>
+<p data-en="Black Swan is called 黑天鵝 in both markets. 黑 means “black,” and 天鵝 means “swan.”" data-zh="《Black Swan》在兩地都譯為《黑天鵝》，「黑」和「天鵝」分別對應原名的兩個詞。">Black Swan is called 黑天鵝 in both markets. 黑 means “black,” and 天鵝 means “swan.”</p>
+<h3 class="codebook-label" data-en="Negative example" data-zh="反例">Negative example</h3>
+<p data-en="The Nun → 鬼修女 (Taiwan). 鬼 adds a supernatural clue, so the title is explicitation." data-zh="《The Nun》台灣譯作《鬼修女》。「鬼」加上超自然線索，因此編為顯化。">The Nun → 鬼修女 (Taiwan). 鬼 adds a supernatural clue, so the title is explicitation.</p>
+<h3 class="codebook-label" data-en="Boundary case" data-zh="邊界案例">Boundary case</h3>
+<p data-en="Taiwan’s title for It is 牠, a pronoun usually used for animals. That choice makes the title more specific, so it could count as explicitation. I coded it as literal translation because it still leaves the creature unnamed." data-zh="《It》的台灣譯名是《牠》。「牠」通常用來指動物，比英文原名具體，因此也有顯化的成分。我將它歸為直譯，因為片名仍然以代詞指稱，沒有說明是甚麼生物。">Taiwan’s title for It is 牠, a pronoun usually used for animals. That choice makes the title more specific, so it could count as explicitation. I coded it as literal translation because it still leaves the creature unnamed.</p>
+</section>
+<section class="codebook-card" id="borrowing">
+<h2 data-en="Transliteration" data-zh="音譯">Transliteration</h2>
+<h3 class="codebook-label" data-en="Definition" data-zh="定義">Definition</h3>
+<p data-en="Transliteration uses Chinese characters that sound like the English name or word when read in the local language. The characters are chosen mainly for their sound." data-zh="音譯選用與英文姓名或詞語讀音相近的漢字。選字主要看這些字在當地的讀音。">Transliteration uses Chinese characters that sound like the English name or word when read in the local language. The characters are chosen mainly for their sound.</p>
+<h3 class="codebook-label" data-en="Theory source" data-zh="理論來源">Theory source</h3>
+<p data-en="Vinay and Darbelnet discuss borrowing as a translation procedure. I use transliteration for the cases in which an English name or word is written in Chinese characters that match its sound." data-zh="Vinay 與 Darbelnet 將借用列為翻譯方法之一。本研究採用範圍較窄的「音譯」，指用讀音相近的漢字寫出英文姓名或詞語。">Vinay and Darbelnet discuss borrowing as a translation procedure. I use transliteration for the cases in which an English name or word is written in Chinese characters that match its sound.</p>
+<p class="source-link"><a href="https://benjamins.com/catalog/btl.11">Vinay and Darbelnet (1995), §1.4.1</a> · <a href="https://doi.org/10.7202/008033ar">Molina and Hurtado Albir (2002), p. 510</a></p>
+<h3 class="codebook-label" data-en="Decision rule" data-zh="判斷規則">Decision rule</h3>
+<p data-en="Read the Chinese title aloud and compare it with the English pronunciation. Use transliteration when the main purpose is to preserve the sound. If the title also names a specific threat, consider explicitation." data-zh="讀出中文片名，與英文原名的讀音比較。若譯名主要保留原名的讀音，就歸為音譯。若片名也說明了具體威脅，可考慮歸為顯化。">Read the Chinese title aloud and compare it with the English pronunciation. Use transliteration when the main purpose is to preserve the sound. If the title also names a specific threat, consider explicitation.</p>
+<h3 class="codebook-label" data-en="Positive example" data-zh="正例">Positive example</h3>
+<p data-en="In Hong Kong, Nosferatu is called 諾斯費拉圖. The Chinese characters are pronounced much like the original name." data-zh="《Nosferatu》的香港譯名是《諾斯費拉圖》，各個漢字的讀音與原名相近。">In Hong Kong, Nosferatu is called 諾斯費拉圖. The Chinese characters are pronounced much like the original name.</p>
+<h3 class="codebook-label" data-en="Negative example" data-zh="反例">Negative example</h3>
+<p data-en="Black Swan → 黑天鵝. The two Chinese words match the English meanings, so this is literal translation." data-zh="《Black Swan》譯作《黑天鵝》。兩個中文詞語對應原文意思，因此屬直譯。">Black Swan → 黑天鵝. The two Chinese words match the English meanings, so this is literal translation.</p>
+<h3 class="codebook-label" data-en="Boundary case" data-zh="邊界案例">Boundary case</h3>
+<p data-en="Taiwan’s title, 吸血鬼：諾斯費拉圖, keeps the sound of Nosferatu and adds 吸血鬼 (“vampire”). It fits transliteration as well as explicitation. I chose explicitation because the added word tells viewers what kind of creature to expect." data-zh="台灣的《吸血鬼：諾斯費拉圖》以「諾斯費拉圖」保留原名讀音，並加上「吸血鬼」。兩種譯法都說得通，我將它歸為顯化，因為新增的字詞說明了電影中的生物是甚麼。">Taiwan’s title, 吸血鬼：諾斯費拉圖, keeps the sound of Nosferatu and adds 吸血鬼 (“vampire”). It fits transliteration as well as explicitation. I chose explicitation because the added word tells viewers what kind of creature to expect.</p>
+</section>
+<section class="codebook-card" id="explicitation">
+<h2 data-en="Explicitation" data-zh="顯化">Explicitation</h2>
+<h3 class="codebook-label" data-en="Definition" data-zh="定義">Definition</h3>
+<p data-en="Explicitation keeps the central idea of the English title and spells out something the original only suggests, such as a plot detail, the nature of the threat or the film’s genre." data-zh="顯化保留英文原名的核心意思，並把原名沒有說明的資訊寫出來，例如劇情細節、威脅的性質或電影類型。">Explicitation keeps the central idea of the English title and spells out something the original only suggests, such as a plot detail, the nature of the threat or the film’s genre.</p>
+<h3 class="codebook-label" data-en="Theory source" data-zh="理論來源">Theory source</h3>
+<p data-en="Chesterman’s explicitness change (Pr2) guides the rule for making implicit information more explicit. Molina and Hurtado Albir discuss adding details that the source leaves unstated." data-zh="Chesterman 的明確度變化（Pr2）說明如何把隱含資訊說清楚。Molina 與 Hurtado Albir 也討論譯文如何補出原文沒有明言的細節。">Chesterman’s explicitness change (Pr2) guides the rule for making implicit information more explicit. Molina and Hurtado Albir discuss adding details that the source leaves unstated.</p>
+<p class="source-link"><a href="https://benjamins.com/catalog/btl.123.c4">Chesterman (2016), chapter 4, explicitness and information change</a> · <a href="https://doi.org/10.7202/008033ar">Molina and Hurtado Albir (2002), p. 510</a></p>
+<h3 class="codebook-label" data-en="Decision rule" data-zh="判斷規則">Decision rule</h3>
+<p data-en="Look for what the Chinese title keeps from the original and what it makes clearer. If the title builds around a new idea or a pun specific to the film, consider transcreation." data-zh="先看譯名保留了原名的甚麼意思，再找出哪些字詞把資訊說得更清楚。若譯名主要用電影特有的新構思或雙關，可考慮歸為創譯。">Look for what the Chinese title keeps from the original and what it makes clearer. If the title builds around a new idea or a pun specific to the film, consider transcreation.</p>
+<h3 class="codebook-label" data-en="Positive example" data-zh="正例">Positive example</h3>
+<p data-en="The Nun → 詭修女 (Hong Kong) and 鬼修女 (Taiwan). Both keep “nun” and add a word that signals horror." data-zh="《The Nun》香港譯作《詭修女》，台灣譯作《鬼修女》。兩地皆保留「修女」，並加上一字提示恐怖類型。">The Nun → 詭修女 (Hong Kong) and 鬼修女 (Taiwan). Both keep “nun” and add a word that signals horror.</p>
+<h3 class="codebook-label" data-en="Negative example" data-zh="反例">Negative example</h3>
+<p data-en="The English title It leaves the threat unnamed. In Hong Kong’s 小丑回魂, 小丑 identifies the clown, so there is an element of explicitation. I chose transcreation because the full title builds around the clown’s return, an idea absent from the English title." data-zh="英文原名《It》沒有說明威脅是甚麼。香港譯名《小丑回魂》用「小丑」點出威脅的形象，因此有顯化成分。我將整個譯名歸為創譯，因為它以小丑回來作為片名的重點，而英文原名並無這個意思。">The English title It leaves the threat unnamed. In Hong Kong’s 小丑回魂, 小丑 identifies the clown, so there is an element of explicitation. I chose transcreation because the full title builds around the clown’s return, an idea absent from the English title.</p>
+<h3 class="codebook-label" data-en="Boundary case" data-zh="邊界案例">Boundary case</h3>
+<p data-en="Taiwan’s title for Constantine is 康斯坦汀：驅魔神探. 康斯坦汀 is a transliteration because it uses Chinese characters that sound like the name Constantine. I coded the full title as explicitation because 驅魔神探 tells viewers that Constantine investigates supernatural cases and casts out demons, details the English title leaves unstated." data-zh="《Constantine》的台灣譯名是《康斯坦汀：驅魔神探》。「康斯坦汀」用讀音相近的漢字保留原名的發音，因此屬於音譯。整個譯名則歸為顯化，因為「驅魔神探」告訴觀眾主角會調查靈異案件和驅魔，補充了英文原名沒有交代的資訊。">Taiwan’s title for Constantine is 康斯坦汀：驅魔神探. 康斯坦汀 is a transliteration because it uses Chinese characters that sound like the name Constantine. I coded the full title as explicitation because 驅魔神探 tells viewers that Constantine investigates supernatural cases and casts out demons, details the English title leaves unstated.</p>
+</section>
+<section class="codebook-card" id="transcreation">
+<h2 data-en="Transcreation" data-zh="創譯">Transcreation</h2>
+<h3 class="codebook-label" data-en="Definition" data-zh="定義">Definition</h3>
+<p data-en="Transcreation gives the film a new title by using a pun, rhyme or other wordplay, or by drawing attention to a different part of the story." data-zh="創譯可用雙關、押韻或其他文字遊戲重新命名，也可將片名的焦點轉向故事的另一部分。">Transcreation gives the film a new title by using a pun, rhyme or other wordplay, or by drawing attention to a different part of the story.</p>
+<h3 class="codebook-label" data-en="Theory source" data-zh="理論來源">Theory source</h3>
+<p data-en="Pedersen discusses transcreation in marketing. Molina and Hurtado Albir describe a related technique, which they call discursive creation." data-zh="Pedersen 討論創譯在市場宣傳中的應用。Molina 與 Hurtado Albir 則提出相關的翻譯技巧，稱為話語創造。">Pedersen discusses transcreation in marketing. Molina and Hurtado Albir describe a related technique, which they call discursive creation.</p>
+<p class="source-link"><a href="https://pure.au.dk/portal/en/publications/exploring-the-concept-of-transcreation-transcreation-as-more-than/">Pedersen (2014), on creative adaptation for different markets</a> · <a href="https://doi.org/10.7202/008033ar">Molina and Hurtado Albir (2002), p. 510, on discursive creation</a></p>
+<h3 class="codebook-label" data-en="Decision rule" data-zh="判斷規則">Decision rule</h3>
+<p data-en="Ask what new idea the title draws attention to. If there is a pun, identify the expression it plays on. If the wordplay mainly clarifies a detail while keeping the original idea, consider explicitation." data-zh="先看譯名把焦點放在甚麼新構思上。若用了雙關，可指出它借用了哪個說法。若文字遊戲保留原意，主要是說清楚某項細節，可考慮歸為顯化。">Ask what new idea the title draws attention to. If there is a pun, identify the expression it plays on. If the wordplay mainly clarifies a detail while keeping the original idea, consider explicitation.</p>
+<h3 class="codebook-label" data-en="Positive example" data-zh="正例">Positive example</h3>
+<p data-en="Hong Kong’s title for The Menu, 五腥級盛宴, plays on 五星級 (“five-star”). Replacing 星 with 腥 gives the familiar phrase a bloody meaning." data-zh="《The Menu》的香港譯名《五腥級盛宴》借用「五星級」，把「星」換成「腥」，讓人聯想到一場血腥的盛宴。">Hong Kong’s title for The Menu, 五腥級盛宴, plays on 五星級 (“five-star”). Replacing 星 with 腥 gives the familiar phrase a bloody meaning.</p>
+<h3 class="codebook-label" data-en="Negative example" data-zh="反例">Negative example</h3>
+<p data-en="Hong Kong’s title for The Substance is 《完美物質》. It keeps 物質 (“substance”) and adds 完美 (“perfect”), spelling out the promise of perfection. I coded it as explicitation." data-zh="《The Substance》的香港譯名《完美物質》保留「物質」，並加入「完美」，點出這種物質帶來的誘惑。我將它歸為顯化。">Hong Kong’s title for The Substance is 《完美物質》. It keeps 物質 (“substance”) and adds 完美 (“perfect”), spelling out the promise of perfection. I coded it as explicitation.</p>
+<h3 class="codebook-label" data-en="Boundary case" data-zh="邊界案例">Boundary case</h3>
+<p data-en="Taiwan’s title for House at the End of the Street is 地下弒, which sounds like 地下室 (“basement”) in Mandarin. Naming the basement could count as explicitation. I chose transcreation because the title replaces the original location with a pun on 弒, a word for killing." data-zh="《House at the End of the Street》的台灣譯名《地下弒》與「地下室」在普通話同音。點出地下室這個場景可以視為顯化，但譯名用「弒」和「室」玩雙關，將原名的街尾場景換成另一個構思，因此我歸為創譯。">Taiwan’s title for House at the End of the Street is 地下弒, which sounds like 地下室 (“basement”) in Mandarin. Naming the basement could count as explicitation. I chose transcreation because the title replaces the original location with a pun on 弒, a word for killing.</p>
+</section>
+<section class="codebook-card" id="domestication">
+<h2  data-en="Domestication" data-zh="歸化">Domestication</h2>
+<h3 class="codebook-label" data-en="Definition" data-zh="定義">Definition</h3>
+<p data-en="Domestication uses naming patterns already familiar to local audiences, such as common horror phrases, established series names or wording associated with a star." data-zh="歸化採用當地觀眾熟悉的命名方式，例如恐怖片常用的字詞、已有的系列片名，或讓觀眾聯想到某位明星的用語。">Domestication uses naming patterns already familiar to local audiences, such as common horror phrases, established series names or wording associated with a star.</p>
+<h3 class="codebook-label" data-en="Theory source" data-zh="理論來源">Theory source</h3>
+<p data-en="Venuti’s work on how translation follows local conventions guides this category. I also draw on Toury’s work on translation norms and Nord’s discussion of how titles appeal to readers." data-zh="這個分類以 Venuti 對翻譯如何採用本地慣例的討論為基礎，也參考 Toury 對翻譯規範的研究，以及 Nord 對標題如何吸引讀者的分析。">Venuti’s work on how translation follows local conventions guides this category. I also draw on Toury’s work on translation norms and Nord’s discussion of how titles appeal to readers.</p>
+<p class="source-link"><a href="https://www.loc.gov/item/hlas-bi96014907/">Venuti (1995), pp. 19–20</a> · <a href="https://benjamins.com/catalog/btl.4.c2">Toury (1995), pp. 58–59</a> · <a href="https://www.benjamins.com/catalog/target.7.2.05nor">Nord (1995), pp. 261–284</a></p>
+<h3 class="codebook-label" data-en="Decision rule" data-zh="判斷規則">Decision rule</h3>
+<p data-en="Check whether wording such as ……驚魂 or 終極…… appears in other titles. Ask whether the same pattern could fit ten other films in the genre or with the same star. If the main feature is a pun specific to the film or an added plot detail, consider transcreation or explicitation." data-zh="先查「……驚魂」或「終極……」等用法是否也見於其他片名，再想想這個格式能否用於另外十部同類型或同一明星演出的電影。若譯名的重點是這部電影特有的雙關或新增的劇情細節，可考慮歸為創譯或顯化。">Check whether wording such as ……驚魂 or 終極…… appears in other titles. Ask whether the same pattern could fit ten other films in the genre or with the same star. If the main feature is a pun specific to the film or an added plot detail, consider transcreation or explicitation.</p>
+<h3 class="codebook-label" data-en="Positive example" data-zh="正例">Positive example</h3>
+<p data-en="House on Haunted Hill → 鬼屋驚魂 (Hong Kong). The title drops the hill and uses the familiar ……驚魂 horror formula." data-zh="《House on Haunted Hill》香港譯作《鬼屋驚魂》。譯名省去山丘，改用常見的恐怖片命名格式「……驚魂」。">House on Haunted Hill → 鬼屋驚魂 (Hong Kong). The title drops the hill and uses the familiar ……驚魂 horror formula.</p>
+<h3 class="codebook-label" data-en="Negative example" data-zh="反例">Negative example</h3>
+<p data-en="M3GAN → 窒友梅根 (Taiwan) and 人工殺姬 (Hong Kong). The puns on 摯友 and 殺機 fit this particular robot companion, so both titles are transcreation." data-zh="《M3GAN》的台灣《窒友梅根》和香港《人工殺姬》分別借「摯友」和「殺機」玩諧音，扣緊本片的機械人玩伴，兩者皆屬創譯。">M3GAN → 窒友梅根 (Taiwan) and 人工殺姬 (Hong Kong). The puns on 摯友 and 殺機 fit this particular robot companion, so both titles are transcreation.</p>
+<h3 class="codebook-label" data-en="Boundary case" data-zh="邊界案例">Boundary case</h3>
+<p data-en="Taiwan’s title for P2 is 《停車場夜驚魂》. 停車場 makes the setting clear, which fits explicitation. I chose domestication because the title is built around a familiar horror naming pattern that pairs a setting with 驚魂. The same pattern could be used for another film set in a parking garage." data-zh="《P2》的台灣譯名是《停車場夜驚魂》。「停車場」點明故事發生的地方，因此有顯化成分。我將整個片名歸為歸化，因為它沿用了恐怖片常見的命名方式，把場景和「驚魂」組合起來。這種格式也可用於其他以停車場為背景的電影。">Taiwan’s title for P2 is 《停車場夜驚魂》. 停車場 makes the setting clear, which fits explicitation. I chose domestication because the title is built around a familiar horror naming pattern that pairs a setting with 驚魂. The same pattern could be used for another film set in a parking garage.</p>
+</section>
+<p id="codebook-revision-log" class="source-link"><span id="domestication-pilot" data-en="The learning report explains how I tested and revised this codebook." data-zh="學習報告交代了我如何試編及修訂這份編碼簿。">The learning report explains how I tested and revised this codebook.</span> <a href="report.html?v=site-sections#strategy-verification" data-en="Read the pilot reviews and revision log" data-zh="查看試編、人工覆核及修訂紀錄">Read the pilot reviews and revision log</a></p>
   </main>
-  <script src="js/app.js"></script>
+  <script src="js/review-corrections.js?v=site-sections"></script>
+  <script src="js/app.js?v=site-sections"></script>
 </body>
 </html>

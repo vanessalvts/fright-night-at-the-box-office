@@ -1,0 +1,49 @@
+imdb_id,english_title,market,local_title,plausible_codes_before_clarification,code_after_clarification,reason
+tt0083296,Visiting Hours,hk,探病攞命,explicitation / transcreation,explicitation,探病 keeps the visiting premise; 攞命 makes the threat clear.
+tt0083296,Visiting Hours,tw,會客時間,literal,literal,會客時間 keeps the idea of visiting hours.
+tt0111679,Hello! Who Is It?!,hk,喂，搵邊位？,literal / transcreation,literal,The Cantonese wording directly asks who is calling; it adds no new hook.
+tt0111679,Hello! Who Is It?!,tw,喂，你找誰？,literal,literal,The question still asks who is calling.
+tt0195714,Final Destination,hk,死神來了,explicitation / transcreation,transcreation,The focus moves from a destination to Death arriving.
+tt0195714,Final Destination,tw,絕命終結站,explicitation / transcreation,explicitation,終結站 keeps the idea of a final destination; 絕命 clarifies the stakes.
+tt0338526,Van Helsing,hk,狙魔人,explicitation / transcreation,transcreation,A demon hunter replaces the character’s name as the main hook.
+tt0338526,Van Helsing,tw,凡赫辛,transliteration,transliteration,凡赫辛 approximates the sound of Van Helsing.
+tt0397065,House of Wax,hk,恐怖蠟像館,explicitation / literal,explicitation,蠟像館 keeps the wax museum; 恐怖 adds a horror cue.
+tt0397065,House of Wax,tw,恐怖蠟像館,explicitation / literal,explicitation,蠟像館 keeps the wax museum; 恐怖 adds a horror cue.
+tt0414982,Final Destination 3,hk,死神再3來了,transcreation,transcreation,Death arriving again becomes the main hook.
+tt0414982,Final Destination 3,tw,絕命終結站3,explicitation / transcreation,explicitation,終結站 keeps the final-stop idea; 絕命 clarifies the stakes.
+tt0480249,I Am Legend,hk,魔間傳奇,explicitation / transcreation,transcreation,The speaker’s claim becomes a legend in a supernatural setting.
+tt0480249,I Am Legend,tw,我是傳奇,literal,literal,我是傳奇 directly carries over the speaker’s claim.
+tt0947798,Black Swan,hk,黑天鵝,literal,literal,The colour and bird both carry over directly.
+tt0947798,Black Swan,tw,黑天鵝,literal,literal,The colour and bird both carry over directly.
+tt1051906,The Invisible Man,hk,隱形客,literal,literal,隱形客 directly conveys an invisible person.
+tt1051906,The Invisible Man,tw,隱形人,literal,literal,隱形人 directly conveys an invisible person.
+tt10638522,Talk to Me,hk,手靈,explicitation / transcreation,transcreation,The spirit hand replaces the invitation to speak as the main hook.
+tt10638522,Talk to Me,tw,鬼手鬼手 請開口,explicitation / transcreation,explicitation,請開口 retains the invitation to speak; 鬼手 indicates whom or what the person is addressing.
+tt1148204,Orphan,hk,孤疑,explicitation / transcreation,transcreation,The pun emphasizes doubt and isolation in place of the label orphan.
+tt1148204,Orphan,tw,孤兒怨,explicitation,explicitation,孤兒 keeps the main character label; 怨 adds a threat cue.
+tt1314655,Devil,hk,升降凶間,explicitation / transcreation,transcreation,Elevator peril takes over as the hook.
+tt1314655,Devil,tw,惡靈電梯,explicitation / transcreation,explicitation,惡靈 retains the malevolent presence; 電梯 specifies where it appears.
+tt1396484,It,hk,小丑回魂,explicitation / transcreation,transcreation,The clown becomes the hook in place of the original pronoun.
+tt1396484,It,tw,牠,literal,literal,牠 directly carries over the pronoun.
+tt1582507,House at the End of the Street,hk,街角凶宅,explicitation / transcreation,explicitation,街角凶宅 keeps the idea of a house at a particular street location and adds the threat.
+tt1582507,House at the End of the Street,tw,地下弒,explicitation / transcreation,transcreation,The pun shifts the focus to a killing in a basement.
+tt17526714,The Substance,hk,完美物質,explicitation / transcreation,explicitation,物質 keeps substance; 完美 adds the advertised promise.
+tt17526714,The Substance,tw,懼裂,explicitation / transcreation,transcreation,The title shifts from a substance to fear and rupture.
+tt18412256,Alien: Romulus,hk,異形：羅穆盧斯,explicitation / transliteration,transliteration,異形 is the established series name; 羅穆盧斯 renders the subtitle by sound.
+tt18412256,Alien: Romulus,tw,異形：羅穆路斯,explicitation / transliteration,transliteration,異形 is the established series name; 羅穆路斯 renders the subtitle by sound.
+tt23468450,Longlegs,hk,長腿,literal,literal,長腿 directly carries over long legs.
+tt23468450,Longlegs,tw,長腿,literal,literal,長腿 directly carries over long legs.
+tt26581740,Weapons,hk,凶器,literal,literal,凶器 carries over the idea of weapons in context.
+tt26581740,Weapons,tw,凶器,literal,literal,凶器 carries over the idea of weapons in context.
+tt31184028,Together,hk,長相黐守,explicitation / transcreation,explicitation,長相黐守 keeps togetherness and uses 黐 to cue physical adhesion.
+tt31184028,Together,tw,永遠在一起,explicitation / literal,literal,永遠在一起 expresses togetherness without a concrete story or genre clue.
+tt4263482,The Witch,hk,不巫之地,explicitation / transcreation,transcreation,The focus shifts from a witch to a place through wordplay.
+tt4263482,The Witch,tw,女巫,literal,literal,女巫 directly names a witch.
+tt4972582,Split,hk,思．裂,explicitation / transcreation,transcreation,The pun adds a distinct hook about a fracturing mind.
+tt4972582,Split,tw,分裂,literal,literal,分裂 directly expresses the idea of splitting.
+tt5040012,Nosferatu,hk,諾斯費拉圖,transliteration,transliteration,諾斯費拉圖 reproduces the sound of the name.
+tt5040012,Nosferatu,tw,吸血鬼：諾斯費拉圖,explicitation / transliteration,explicitation,The name stays and 吸血鬼 specifies that the character is a vampire.
+tt5814060,The Nun,hk,詭修女,explicitation / literal,explicitation,修女 retains nun; 詭 adds a horror cue.
+tt5814060,The Nun,tw,鬼修女,explicitation / literal,explicitation,修女 retains nun; 鬼 adds a supernatural cue.
+tt9764362,The Menu,hk,五腥級盛宴,explicitation / transcreation,transcreation,The 五星級 pun shifts the focus from a menu to a bloody five-star feast.
+tt9764362,The Menu,tw,五星饗魘,explicitation / transcreation,transcreation,The title shifts the focus from a menu to a five-star feast turned nightmare.

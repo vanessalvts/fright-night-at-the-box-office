@@ -1,0 +1,2113 @@
+{
+  "seed": 20261205,
+  "films": [
+    {
+      "order": 1,
+      "imdb_id": "tt1778304",
+      "titles": {
+        "en": {
+          "corpus_title": "Paranormal Activity 3",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "Paranormal Activity 3",
+              "url": "https://www.imdb.com/title/tt1778304/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "午夜再來嚇",
+          "status": "unresolved",
+          "evidence": []
+        },
+        "tw": {
+          "corpus_title": "鬼入鏡3",
+          "status": "unresolved",
+          "evidence": []
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 2,
+      "imdb_id": "tt10665338",
+      "titles": {
+        "en": {
+          "corpus_title": "Halloween Kills",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "Halloween Kills",
+              "url": "https://www.imdb.com/title/tt10665338/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "月光光殺清光",
+          "status": "unresolved",
+          "evidence": []
+        },
+        "tw": {
+          "corpus_title": "月光光新慌慌：萬聖殺",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Official box-office record",
+              "title": "月光光新慌慌：萬聖殺",
+              "url": "https://data.gov.tw/dataset/94224",
+              "context": "",
+              "relation": "exact"
+            }
+          ]
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 3,
+      "imdb_id": "tt0039694",
+      "titles": {
+        "en": {
+          "corpus_title": "The Paradine Case",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "The Paradine Case",
+              "url": "https://www.imdb.com/title/tt0039694/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "淒艷斷腸花",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Wikidata · zh-hk",
+              "title": "淒艷斷腸花",
+              "url": "https://www.wikidata.org/wiki/Q506638",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        },
+        "tw": {
+          "corpus_title": "疑兇",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Wikidata · zh-tw",
+              "title": "疑兇",
+              "url": "https://www.wikidata.org/wiki/Q506638",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 4,
+      "imdb_id": "tt10065694",
+      "titles": {
+        "en": {
+          "corpus_title": "Antebellum",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "Antebellum",
+              "url": "https://www.imdb.com/title/tt10065694/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "顫・役．前",
+          "status": "unresolved",
+          "evidence": []
+        },
+        "tw": {
+          "corpus_title": "顫役輪迴",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Official box-office record",
+              "title": "顫役輪迴",
+              "url": "https://data.gov.tw/dataset/94224",
+              "context": "",
+              "relation": "exact"
+            }
+          ]
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 5,
+      "imdb_id": "tt1013752",
+      "titles": {
+        "en": {
+          "corpus_title": "Fast & Furious",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "Fast & Furious",
+              "url": "https://www.imdb.com/title/tt1013752/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            },
+            {
+              "source": "Universal Pictures",
+              "title": "Fast & Furious",
+              "url": "https://www.universalpicturesathome.com/movies/fast-furious-2009",
+              "context": "Studio title for the 2009 film",
+              "relation": "exact"
+            },
+            {
+              "source": "MPA Film Ratings · certificate 45181",
+              "title": "Fast & Furious 4",
+              "url": "https://www.filmratings.com/all-search-results/?search=furious",
+              "context": "Registered alternate title. The certificate lists Fast & Furious as the main title.",
+              "relation": "different"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "狂野時速4",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Apple TV Hong Kong · Universal Pictures",
+              "title": "狂野時速4",
+              "url": "https://tv.apple.com/hk/movie/%E7%8B%82%E9%87%8E%E6%99%82%E9%80%9F4/umc.cmc.74sgrpslq7g7w6pueabzh0o83",
+              "context": "Hong Kong listing for the 2009 film, with Universal Pictures credited.",
+              "relation": "exact"
+            },
+            {
+              "source": "Wikidata · zh-hk",
+              "title": "狂野時速4",
+              "url": "https://www.wikidata.org/wiki/Q380996",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        },
+        "tw": {
+          "corpus_title": "玩命關頭4",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "2010 Taiwan Cinema Yearbook · Taipei 2009 first-run listing",
+              "title": "玩命關頭4",
+              "url": "https://www.tfai.org.tw/Content/TFI/PublicInfo/%E5%8F%B0%E7%81%A3%E9%9B%BB%E5%BD%B1%E5%B9%B4%E9%91%912010%E5%B9%B4.pdf#page=104",
+              "context": "Universal’s Taipei release on 17 April 2009. The yearbook prints a space before 4.",
+              "relation": "variant"
+            },
+            {
+              "source": "Wikidata · zh-tw",
+              "title": "玩命關頭4",
+              "url": "https://www.wikidata.org/wiki/Q380996",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        }
+      },
+      "review_note": "Studio and first-run yearbook give Fast & Furious as the English title. The final 4 belongs to the regional titles and to a registered English alternate.",
+      "review_outcome": "flag_resolved"
+    },
+    {
+      "order": 6,
+      "imdb_id": "tt0890870",
+      "titles": {
+        "en": {
+          "corpus_title": "Saw IV",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "Saw IV",
+              "url": "https://www.imdb.com/title/tt0890870/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "恐懼鬥室4 回頭是岸",
+          "status": "unresolved",
+          "evidence": []
+        },
+        "tw": {
+          "corpus_title": "奪魂鋸4",
+          "status": "unresolved",
+          "evidence": []
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 7,
+      "imdb_id": "tt0209163",
+      "titles": {
+        "en": {
+          "corpus_title": "The Mummy Returns",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "The Mummy Returns",
+              "url": "https://www.imdb.com/title/tt0209163/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "盜墓迷城2",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Wikidata · zh-hk",
+              "title": "盜墓迷城2",
+              "url": "https://www.wikidata.org/wiki/Q320461",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        },
+        "tw": {
+          "corpus_title": "神鬼傳奇2",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "IMDb AKAs · TW #62",
+              "title": "神鬼傳奇2",
+              "url": "https://www.imdb.com/title/tt0209163/releaseinfo/",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 8,
+      "imdb_id": "tt0067217",
+      "titles": {
+        "en": {
+          "corpus_title": "The Hospital",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "The Hospital",
+              "url": "https://www.imdb.com/title/tt0067217/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "看錯病症死錯人",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Wikidata · zh-hk",
+              "title": "看錯病症死錯人",
+              "url": "https://www.wikidata.org/wiki/Q1630422",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        },
+        "tw": {
+          "corpus_title": "醫生故事",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Wikidata · zh-tw",
+              "title": "醫生故事",
+              "url": "https://www.wikidata.org/wiki/Q1630422",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 9,
+      "imdb_id": "tt32299316",
+      "titles": {
+        "en": {
+          "corpus_title": "Dangerous Animals",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "Dangerous Animals",
+              "url": "https://www.imdb.com/title/tt32299316/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "鯊膽殺人狂",
+          "status": "unresolved",
+          "evidence": []
+        },
+        "tw": {
+          "corpus_title": "鯊人魔",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Official box-office record",
+              "title": "鯊人魔",
+              "url": "https://data.gov.tw/dataset/94224",
+              "context": "",
+              "relation": "exact"
+            }
+          ]
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 10,
+      "imdb_id": "tt5774062",
+      "titles": {
+        "en": {
+          "corpus_title": "Spontaneous",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "Spontaneous",
+              "url": "https://www.imdb.com/title/tt5774062/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "青春愛爆炸",
+          "status": "unresolved",
+          "evidence": []
+        },
+        "tw": {
+          "corpus_title": "青春愛爆炸",
+          "status": "unresolved",
+          "evidence": []
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 11,
+      "imdb_id": "tt0066249",
+      "titles": {
+        "en": {
+          "corpus_title": "The Private Life of Sherlock Holmes",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "The Private Life of Sherlock Holmes",
+              "url": "https://www.imdb.com/title/tt0066249/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "福爾摩斯的私生活",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Wikidata · zh-hk",
+              "title": "福爾摩斯的私生活",
+              "url": "https://www.wikidata.org/wiki/Q604180",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        },
+        "tw": {
+          "corpus_title": "夏洛克福爾摩斯的私人生活",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Wikidata · zh-tw",
+              "title": "夏洛克福爾摩斯的私人生活",
+              "url": "https://www.wikidata.org/wiki/Q604180",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 12,
+      "imdb_id": "tt0017075",
+      "titles": {
+        "en": {
+          "corpus_title": "The Lodger: A Story of the London Fog",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "The Lodger: A Story of the London Fog",
+              "url": "https://www.imdb.com/title/tt0017075/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "房客",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Wikidata",
+              "title": "房客",
+              "url": "https://www.wikidata.org/w/index.php?oldid=2565569321",
+              "context": "Q504961 · zh-hk",
+              "relation": "exact"
+            }
+          ]
+        },
+        "tw": {
+          "corpus_title": "怪房客：倫敦霧夜奇案",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "IMDb AKAs",
+              "title": "房客",
+              "url": "https://www.imdb.com/title/tt0017075/releaseinfo/",
+              "context": "TW · AKA 24 · imdbDisplay",
+              "relation": "different"
+            },
+            {
+              "source": "IMDb AKAs",
+              "title": "怪房客：倫敦霧夜奇案",
+              "url": "https://www.imdb.com/title/tt0017075/releaseinfo/",
+              "context": "TW · AKA 52 · alternative",
+              "relation": "exact"
+            },
+            {
+              "source": "Wikidata",
+              "title": "怪房客：倫敦霧夜奇案",
+              "url": "https://www.wikidata.org/w/index.php?oldid=2565569321",
+              "context": "Q504961 · zh-tw",
+              "relation": "exact"
+            }
+          ]
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 13,
+      "imdb_id": "tt32141377",
+      "titles": {
+        "en": {
+          "corpus_title": "28 Years Later: The Bone Temple",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "28 Years Later: The Bone Temple",
+              "url": "https://www.imdb.com/title/tt32141377/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "28年後：人骨聖殿",
+          "status": "unresolved",
+          "evidence": []
+        },
+        "tw": {
+          "corpus_title": "28年毀滅倒數：人骨聖殿",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Official box-office record",
+              "title": "28年毀滅倒數：人骨聖殿",
+              "url": "https://data.gov.tw/dataset/94224",
+              "context": "",
+              "relation": "exact"
+            }
+          ]
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 14,
+      "imdb_id": "tt0078788",
+      "titles": {
+        "en": {
+          "corpus_title": "Apocalypse Now",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "Apocalypse Now",
+              "url": "https://www.imdb.com/title/tt0078788/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "現代啟示錄",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "IMDb AKAs · HK #49",
+              "title": "現代啟示錄",
+              "url": "https://www.imdb.com/title/tt0078788/releaseinfo/",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        },
+        "tw": {
+          "corpus_title": "現代啟示錄",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "IMDb AKAs · TW #50",
+              "title": "現代啟示錄",
+              "url": "https://www.imdb.com/title/tt0078788/releaseinfo/",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 15,
+      "imdb_id": "tt0067588",
+      "titles": {
+        "en": {
+          "corpus_title": "Play Misty for Me",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "Play Misty for Me",
+              "url": "https://www.imdb.com/title/tt0067588/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "飛來艷福閻王帖",
+          "status": "unresolved",
+          "evidence": []
+        },
+        "tw": {
+          "corpus_title": "迷霧追魂",
+          "status": "unresolved",
+          "evidence": []
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 16,
+      "imdb_id": "tt0089686",
+      "titles": {
+        "en": {
+          "corpus_title": "A Nightmare on Elm Street Part 2: Freddy's Revenge",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "A Nightmare on Elm Street Part 2: Freddy's Revenge",
+              "url": "https://www.imdb.com/title/tt0089686/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            },
+            {
+              "source": "AFI Catalog",
+              "title": "A Nightmare on Elm Street Part 2: Freddy's Revenge",
+              "url": "https://catalog.afi.com/Film/57422-A-NIGHTMARE-ON-ELM-STREET-PART-2--FREDDYS-REVENGE",
+              "context": "The History section confirms the full English title.",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "猛鬼街第二集猛鬼纒身",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Play It Again · Hong Kong release record",
+              "title": "猛鬼街第二集猛鬼纒身",
+              "url": "https://playitagain.info/site/2011/01/nightmare-on-elm-streeta-part-2-freddys-revenge/",
+              "context": "Catalogued as the Hong Kong title for 1986.",
+              "relation": "exact"
+            },
+            {
+              "source": "Cinespot · 2025 retrospective",
+              "title": "猛鬼街第二集：猛鬼纏身",
+              "url": "https://www.cinespot.com/wmreviews/Nightmare-on-Elm-Street-2/",
+              "context": "Hong Kong title variant in a later review. It does not establish the Taiwan title.",
+              "relation": "variant"
+            }
+          ]
+        },
+        "tw": {
+          "corpus_title": "夜半鬼抱我",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "1988 Cinema in the Republic of China Yearbook · p. 146",
+              "title": "夜半鬼抱我",
+              "url": "https://www.tfai.org.tw/Content/TFI/PublicInfo/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E9%9B%BB%E5%BD%B1%E5%B9%B4%E9%91%91%E6%B0%91%E5%9C%8B77%E5%B9%B4.pdf#page=154",
+              "context": "1987 Taipei first-run foreign-film record, 10–27 January. Verified against the scanned page.",
+              "relation": "exact"
+            },
+            {
+              "source": "Mr. Blu-ray · Taiwan retail listing",
+              "title": "半夜鬼上床 2",
+              "url": "https://www.mr-bd.com.tw/zh-TW/products/m09503317",
+              "context": "Taiwan home-video catalogue wording. The original theatrical title remains unverified.",
+              "relation": "different"
+            }
+          ]
+        }
+      },
+      "review_note": "The scanned Taipei first-run listing identifies Jack Sholder (傑克休德) and prints 夜半鬼抱我. The Hong Kong variant and later Taiwanese home-video wording are retained as evidence for their respective editions.",
+      "review_outcome": "corrected",
+      "previous_titles": {
+        "tw": "半夜鬼上床2：猛鬼纏身"
+      }
+    },
+    {
+      "order": 17,
+      "imdb_id": "tt0365748",
+      "titles": {
+        "en": {
+          "corpus_title": "Shaun of the Dead",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "Shaun of the Dead",
+              "url": "https://www.imdb.com/title/tt0365748/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "笑死人凶間",
+          "status": "unresolved",
+          "evidence": []
+        },
+        "tw": {
+          "corpus_title": "活人甡吃",
+          "status": "unresolved",
+          "evidence": []
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 18,
+      "imdb_id": "tt8179024",
+      "titles": {
+        "en": {
+          "corpus_title": "Body Cam",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "Body Cam",
+              "url": "https://www.imdb.com/title/tt8179024/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "靈異攝錄機",
+          "status": "unresolved",
+          "evidence": []
+        },
+        "tw": {
+          "corpus_title": "致命攝像頭",
+          "status": "unresolved",
+          "evidence": []
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 19,
+      "imdb_id": "tt1130884",
+      "titles": {
+        "en": {
+          "corpus_title": "Shutter Island",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "Shutter Island",
+              "url": "https://www.imdb.com/title/tt1130884/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "不赦島",
+          "status": "unresolved",
+          "evidence": []
+        },
+        "tw": {
+          "corpus_title": "隔離島",
+          "status": "unresolved",
+          "evidence": []
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 20,
+      "imdb_id": "tt0465234",
+      "titles": {
+        "en": {
+          "corpus_title": "National Treasure: Book of Secrets",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "National Treasure: Book of Secrets",
+              "url": "https://www.imdb.com/title/tt0465234/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "驚天奪寶：世紀秘冊",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "IMDb AKAs · HK #66",
+              "title": "驚天奪寶：世紀秘冊",
+              "url": "https://www.imdb.com/title/tt0465234/releaseinfo/",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        },
+        "tw": {
+          "corpus_title": "國家寶藏：古籍秘辛",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "IMDb AKAs · TW #65",
+              "title": "國家寶藏：古籍秘辛",
+              "url": "https://www.imdb.com/title/tt0465234/releaseinfo/",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 21,
+      "imdb_id": "tt0061811",
+      "titles": {
+        "en": {
+          "corpus_title": "In the Heat of the Night",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "In the Heat of the Night",
+              "url": "https://www.imdb.com/title/tt0061811/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "月黑風高殺人夜",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Wikidata · zh-hk",
+              "title": "月黑風高殺人夜",
+              "url": "https://www.wikidata.org/wiki/Q622240",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        },
+        "tw": {
+          "corpus_title": "惡夜追緝令",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "IMDb AKAs · TW #57",
+              "title": "惡夜追緝令",
+              "url": "https://www.imdb.com/title/tt0061811/releaseinfo/",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 22,
+      "imdb_id": "tt0117500",
+      "titles": {
+        "en": {
+          "corpus_title": "The Rock",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "The Rock",
+              "url": "https://www.imdb.com/title/tt0117500/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "石破天驚",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Wikidata · zh-hk",
+              "title": "石破天驚",
+              "url": "https://www.wikidata.org/wiki/Q216720",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        },
+        "tw": {
+          "corpus_title": "絕地任務",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "IMDb AKAs · TW #60",
+              "title": "絕地任務",
+              "url": "https://www.imdb.com/title/tt0117500/releaseinfo/",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 23,
+      "imdb_id": "tt0181852",
+      "titles": {
+        "en": {
+          "corpus_title": "Terminator 3: Rise of the Machines",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "Terminator 3: Rise of the Machines",
+              "url": "https://www.imdb.com/title/tt0181852/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "未來戰士3：殲滅者TX",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Wikidata · zh-hk",
+              "title": "未來戰士3：殲滅者TX",
+              "url": "https://www.wikidata.org/wiki/Q29054009",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        },
+        "tw": {
+          "corpus_title": "魔鬼終結者3",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "IMDb AKAs · TW #74",
+              "title": "魔鬼終結者3",
+              "url": "https://www.imdb.com/title/tt0181852/releaseinfo/",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 24,
+      "imdb_id": "tt21440188",
+      "titles": {
+        "en": {
+          "corpus_title": "Office Invasion",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "Office Invasion",
+              "url": "https://www.imdb.com/title/tt21440188/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "侵奪辦公室",
+          "status": "unresolved",
+          "evidence": []
+        },
+        "tw": {
+          "corpus_title": "辦公室大入侵",
+          "status": "unresolved",
+          "evidence": []
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 25,
+      "imdb_id": "tt35521922",
+      "titles": {
+        "en": {
+          "corpus_title": "Good Boy",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "Good Boy",
+              "url": "https://www.imdb.com/title/tt35521922/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "夜汪汪 心慌慌",
+          "status": "unresolved",
+          "evidence": []
+        },
+        "tw": {
+          "corpus_title": "乖狗狗",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Official box-office record",
+              "title": "乖狗狗",
+              "url": "https://data.gov.tw/dataset/94224",
+              "context": "",
+              "relation": "exact"
+            }
+          ]
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 26,
+      "imdb_id": "tt0029811",
+      "titles": {
+        "en": {
+          "corpus_title": "Young and Innocent",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "Young and Innocent",
+              "url": "https://www.imdb.com/title/tt0029811/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "年少無知",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Wikidata · zh-hk",
+              "title": "年少無知",
+              "url": "https://www.wikidata.org/wiki/Q498983",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        },
+        "tw": {
+          "corpus_title": "年輕與無辜",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "IMDb AKAs · TW #46",
+              "title": "年輕與無辜",
+              "url": "https://www.imdb.com/title/tt0029811/releaseinfo/",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 27,
+      "imdb_id": "tt29268110",
+      "titles": {
+        "en": {
+          "corpus_title": "Smile 2",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "Smile 2",
+              "url": "https://www.imdb.com/title/tt29268110/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "魅笑2",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Official box-office record",
+              "title": "魅笑2",
+              "url": "https://www.fdc.gov.hk/en/publication/Hong%20Kong%20Film%20Industry%20Data%202024_EN.pdf",
+              "context": "2024 first-run list",
+              "relation": "exact"
+            }
+          ]
+        },
+        "tw": {
+          "corpus_title": "微笑2",
+          "status": "variant",
+          "evidence": [
+            {
+              "source": "Official box-office record",
+              "title": "微笑 2",
+              "url": "https://data.gov.tw/dataset/94224",
+              "context": "",
+              "relation": "variant"
+            }
+          ]
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 28,
+      "imdb_id": "tt0438488",
+      "titles": {
+        "en": {
+          "corpus_title": "Terminator Salvation",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "Terminator Salvation",
+              "url": "https://www.imdb.com/title/tt0438488/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "未來戰士2018",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Wikidata · zh-hk",
+              "title": "未來戰士2018",
+              "url": "https://www.wikidata.org/wiki/Q191543",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        },
+        "tw": {
+          "corpus_title": "魔鬼終結者：未來救贖",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "IMDb AKAs · TW #67",
+              "title": "魔鬼終結者：未來救贖",
+              "url": "https://www.imdb.com/title/tt0438488/releaseinfo/",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 29,
+      "imdb_id": "tt1093357",
+      "titles": {
+        "en": {
+          "corpus_title": "The Darkest Hour",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "The Darkest Hour",
+              "url": "https://www.imdb.com/title/tt1093357/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "世紀末光煞",
+          "status": "unresolved",
+          "evidence": []
+        },
+        "tw": {
+          "corpus_title": "黑暗時刻",
+          "status": "unresolved",
+          "evidence": []
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 30,
+      "imdb_id": "tt0112641",
+      "titles": {
+        "en": {
+          "corpus_title": "Casino",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "Casino",
+              "url": "https://www.imdb.com/title/tt0112641/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "賭城風雲",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "IMDb AKAs · HK #58",
+              "title": "賭城風雲",
+              "url": "https://www.imdb.com/title/tt0112641/releaseinfo/",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        },
+        "tw": {
+          "corpus_title": "賭國風雲",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "IMDb AKAs · TW #57",
+              "title": "賭國風雲",
+              "url": "https://www.imdb.com/title/tt0112641/releaseinfo/",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 31,
+      "imdb_id": "tt0107290",
+      "titles": {
+        "en": {
+          "corpus_title": "Jurassic Park",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "Jurassic Park",
+              "url": "https://www.imdb.com/title/tt0107290/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "侏羅紀公園",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "IMDb AKAs · HK #47",
+              "title": "侏羅紀公園",
+              "url": "https://www.imdb.com/title/tt0107290/releaseinfo/",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        },
+        "tw": {
+          "corpus_title": "侏羅紀公園",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "IMDb AKAs · TW #48",
+              "title": "侏羅紀公園",
+              "url": "https://www.imdb.com/title/tt0107290/releaseinfo/",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 32,
+      "imdb_id": "tt0078935",
+      "titles": {
+        "en": {
+          "corpus_title": "Cannibal Holocaust",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "Cannibal Holocaust",
+              "url": "https://www.imdb.com/title/tt0078935/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "人食人實錄",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Play It Again · original Hong Kong cinema advertisement",
+              "title": "人食人實錄",
+              "url": "https://playitagain.info/site/wp-content/uploads/2011/01/Cannibal-Holocust.gif",
+              "context": "The advertisement prints the Chinese and English titles and names the cinemas.",
+              "relation": "exact"
+            },
+            {
+              "source": "Play It Again · Hong Kong release record",
+              "title": "人食人實錄",
+              "url": "https://playitagain.info/site/2011/01/cannibal-holocaust/",
+              "context": "Catalogued Hong Kong release title for 1981.",
+              "relation": "exact"
+            },
+            {
+              "source": "The Kung Sheung Evening News · 29 July 1981, p. 4",
+              "title": "人食人實錄",
+              "url": "https://sls.hkpl.gov.hk/digital-collection/tc/contentcoverpage.html?currentPosition=2&searchId=3563206076a34f7c8fb27bbbb45d62e1&catalogueId=2ff405fb9cb711ef9c2&mainKeyword=%E4%BA%BA%E9%A3%9F%E4%BA%BA%E5%AF%A6%E9%8C%84&isHKMP=",
+              "context": "Contemporary Hong Kong press usage.",
+              "relation": "exact"
+            }
+          ]
+        },
+        "tw": {
+          "corpus_title": "食人族大屠殺",
+          "status": "unresolved",
+          "evidence": []
+        }
+      },
+      "review_note": "The Hong Kong cinema advertisement confirms 人食人實錄.",
+      "review_outcome": "corrected",
+      "previous_titles": {
+        "hk": "食人族大屠殺"
+      }
+    },
+    {
+      "order": 33,
+      "imdb_id": "tt0432348",
+      "titles": {
+        "en": {
+          "corpus_title": "Saw II",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "Saw II",
+              "url": "https://www.imdb.com/title/tt0432348/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "恐懼鬥室2 死亡困局",
+          "status": "unresolved",
+          "evidence": []
+        },
+        "tw": {
+          "corpus_title": "奪魂鋸2",
+          "status": "unresolved",
+          "evidence": []
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 34,
+      "imdb_id": "tt0071360",
+      "titles": {
+        "en": {
+          "corpus_title": "The Conversation",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "The Conversation",
+              "url": "https://www.imdb.com/title/tt0071360/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "竊聽大陰謀",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Wikidata · zh-hk",
+              "title": "竊聽大陰謀",
+              "url": "https://www.wikidata.org/wiki/Q1009788",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        },
+        "tw": {
+          "corpus_title": "對話",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "IMDb AKAs · TW #56",
+              "title": "對話",
+              "url": "https://www.imdb.com/title/tt0071360/releaseinfo/",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 35,
+      "imdb_id": "tt23172090",
+      "titles": {
+        "en": {
+          "corpus_title": "Dust Bunny",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "Dust Bunny",
+              "url": "https://www.imdb.com/title/tt23172090/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "怪奇魔塵事件",
+          "status": "unresolved",
+          "evidence": []
+        },
+        "tw": {
+          "corpus_title": "邦尼殺死他",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Official box-office record",
+              "title": "邦尼殺死他",
+              "url": "https://data.gov.tw/dataset/94224",
+              "context": "",
+              "relation": "exact"
+            }
+          ]
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 36,
+      "imdb_id": "tt0086034",
+      "titles": {
+        "en": {
+          "corpus_title": "Octopussy",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "Octopussy",
+              "url": "https://www.imdb.com/title/tt0086034/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "鐵金剛勇破爆炸黨",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Wikidata · zh-hk",
+              "title": "鐵金剛勇破爆炸黨",
+              "url": "https://www.wikidata.org/wiki/Q204398",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        },
+        "tw": {
+          "corpus_title": "八爪女",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "IMDb AKAs · TW #59",
+              "title": "八爪女",
+              "url": "https://www.imdb.com/title/tt0086034/releaseinfo/",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 37,
+      "imdb_id": "tt0103855",
+      "titles": {
+        "en": {
+          "corpus_title": "The Bodyguard",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "The Bodyguard",
+              "url": "https://www.imdb.com/title/tt0103855/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "護花傾情",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Wikidata · zh-hk",
+              "title": "護花傾情",
+              "url": "https://www.wikidata.org/wiki/Q725946",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        },
+        "tw": {
+          "corpus_title": "終極保鑣",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "IMDb AKAs · TW #60",
+              "title": "終極保鑣",
+              "url": "https://www.imdb.com/title/tt0103855/releaseinfo/",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 38,
+      "imdb_id": "tt15683734",
+      "titles": {
+        "en": {
+          "corpus_title": "It Lives Inside",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "It Lives Inside",
+              "url": "https://www.imdb.com/title/tt15683734/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "鬼上身",
+          "status": "unresolved",
+          "evidence": []
+        },
+        "tw": {
+          "corpus_title": "印咒：畢舍遮",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Official box-office record",
+              "title": "印咒：畢舍遮",
+              "url": "https://data.gov.tw/dataset/94224",
+              "context": "",
+              "relation": "exact"
+            }
+          ]
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 39,
+      "imdb_id": "tt0074419",
+      "titles": {
+        "en": {
+          "corpus_title": "Dogs",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "Dogs",
+              "url": "https://www.imdb.com/title/tt0074419/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "癲狗",
+          "status": "unresolved",
+          "evidence": []
+        },
+        "tw": {
+          "corpus_title": "狗",
+          "status": "unresolved",
+          "evidence": []
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 40,
+      "imdb_id": "tt8760708",
+      "titles": {
+        "en": {
+          "corpus_title": "M3GAN",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "M3GAN",
+              "url": "https://www.imdb.com/title/tt8760708/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "人工殺姬",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Official box-office record",
+              "title": "人工殺姬",
+              "url": "https://www.fdc.gov.hk/tc/publication/Hong%20Kong%20Film%20Industry%20Data%202023.pdf",
+              "context": "2023 first-run list",
+              "relation": "exact"
+            }
+          ]
+        },
+        "tw": {
+          "corpus_title": "窒友梅根",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Official box-office record",
+              "title": "窒友梅根",
+              "url": "https://data.gov.tw/dataset/94224",
+              "context": "",
+              "relation": "exact"
+            }
+          ]
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 41,
+      "imdb_id": "tt0115956",
+      "titles": {
+        "en": {
+          "corpus_title": "Courage Under Fire",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "Courage Under Fire",
+              "url": "https://www.imdb.com/title/tt0115956/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "生死豪情",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "IMDb AKAs · HK #53",
+              "title": "生死豪情",
+              "url": "https://www.imdb.com/title/tt0115956/releaseinfo/",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        },
+        "tw": {
+          "corpus_title": "火線勇氣",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "IMDb AKAs · TW #52",
+              "title": "火線勇氣",
+              "url": "https://www.imdb.com/title/tt0115956/releaseinfo/",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 42,
+      "imdb_id": "tt0083296",
+      "titles": {
+        "en": {
+          "corpus_title": "Visiting Hours",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "Visiting Hours",
+              "url": "https://www.imdb.com/title/tt0083296/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "探病攞命",
+          "status": "unresolved",
+          "evidence": []
+        },
+        "tw": {
+          "corpus_title": "會客時間",
+          "status": "unresolved",
+          "evidence": []
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 43,
+      "imdb_id": "tt0040746",
+      "titles": {
+        "en": {
+          "corpus_title": "Rope",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "Rope",
+              "url": "https://www.imdb.com/title/tt0040746/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "奪魄索",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "IMDb AKAs · HK #68",
+              "title": "奪魄索",
+              "url": "https://www.imdb.com/title/tt0040746/releaseinfo/",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        },
+        "tw": {
+          "corpus_title": "奪魂索",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "IMDb AKAs · TW #67",
+              "title": "奪魂索",
+              "url": "https://www.imdb.com/title/tt0040746/releaseinfo/",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 44,
+      "imdb_id": "tt9844522",
+      "titles": {
+        "en": {
+          "corpus_title": "Escape Room: Tournament of Champions",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "Escape Room: Tournament of Champions",
+              "url": "https://www.imdb.com/title/tt9844522/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "密室逃殺: 倖存者遊戲",
+          "status": "unresolved",
+          "evidence": []
+        },
+        "tw": {
+          "corpus_title": "密弒遊戲2：勝者危亡",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Official box-office record",
+              "title": "密弒遊戲2：勝者危亡",
+              "url": "https://data.gov.tw/dataset/94224",
+              "context": "",
+              "relation": "exact"
+            }
+          ]
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 45,
+      "imdb_id": "tt0051744",
+      "titles": {
+        "en": {
+          "corpus_title": "House on Haunted Hill",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "House on Haunted Hill",
+              "url": "https://www.imdb.com/title/tt0051744/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "鬼屋驚魂",
+          "status": "unresolved",
+          "evidence": []
+        },
+        "tw": {
+          "corpus_title": "迷魂樓",
+          "status": "unresolved",
+          "evidence": []
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 46,
+      "imdb_id": "tt0091203",
+      "titles": {
+        "en": {
+          "corpus_title": "Highlander",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "Highlander",
+              "url": "https://www.imdb.com/title/tt0091203/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "挑戰者",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Wikidata · zh-hk",
+              "title": "挑戰者",
+              "url": "https://www.wikidata.org/wiki/Q156539",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        },
+        "tw": {
+          "corpus_title": "時空英豪",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "IMDb AKAs · TW #69",
+              "title": "時空英豪",
+              "url": "https://www.imdb.com/title/tt0091203/releaseinfo/",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 47,
+      "imdb_id": "tt0033467",
+      "titles": {
+        "en": {
+          "corpus_title": "Citizen Kane",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "Citizen Kane",
+              "url": "https://www.imdb.com/title/tt0033467/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "大國民",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "IMDb AKAs · HK #41",
+              "title": "大國民",
+              "url": "https://www.imdb.com/title/tt0033467/releaseinfo/",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        },
+        "tw": {
+          "corpus_title": "大國民",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "IMDb AKAs · TW #42",
+              "title": "大國民",
+              "url": "https://www.imdb.com/title/tt0033467/releaseinfo/",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 48,
+      "imdb_id": "tt10354106",
+      "titles": {
+        "en": {
+          "corpus_title": "Stars at Noon",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "Stars at Noon",
+              "url": "https://www.imdb.com/title/tt10354106/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "正午之星",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Wikidata · zh-hk",
+              "title": "正午之星",
+              "url": "https://www.wikidata.org/wiki/Q110982493",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        },
+        "tw": {
+          "corpus_title": "烈愛灼星",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Wikidata · zh-tw",
+              "title": "烈愛灼星",
+              "url": "https://www.wikidata.org/wiki/Q110982493",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 49,
+      "imdb_id": "tt0102138",
+      "titles": {
+        "en": {
+          "corpus_title": "JFK",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "JFK",
+              "url": "https://www.imdb.com/title/tt0102138/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "JFK驚天大刺殺",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Wikidata · zh-hk",
+              "title": "JFK驚天大刺殺",
+              "url": "https://www.wikidata.org/wiki/Q741823",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        },
+        "tw": {
+          "corpus_title": "誰殺了甘迺迪",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "IMDb AKAs · TW #57",
+              "title": "誰殺了甘迺迪",
+              "url": "https://www.imdb.com/title/tt0102138/releaseinfo/",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        }
+      },
+      "review_outcome": "confirmed"
+    },
+    {
+      "order": 50,
+      "imdb_id": "tt0039305",
+      "titles": {
+        "en": {
+          "corpus_title": "Dead Reckoning",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Original title evidence",
+              "title": "Dead Reckoning",
+              "url": "https://www.imdb.com/title/tt0039305/releaseinfo/",
+              "context": "English original eligibility screen",
+              "relation": "exact"
+            }
+          ]
+        },
+        "hk": {
+          "corpus_title": "鐵胆香魂",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Wikidata · zh-hk",
+              "title": "鐵胆香魂",
+              "url": "https://www.wikidata.org/wiki/Q1648543",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        },
+        "tw": {
+          "corpus_title": "血海仇",
+          "status": "exact",
+          "evidence": [
+            {
+              "source": "Wikidata · zh-tw",
+              "title": "血海仇",
+              "url": "https://www.wikidata.org/wiki/Q1648543",
+              "context": "Regional catalogue title",
+              "relation": "exact"
+            }
+          ]
+        }
+      },
+      "review_outcome": "confirmed"
+    }
+  ],
+  "saved_to_corpus_on": "2026-12-10",
+  "sample_size": 50
+}

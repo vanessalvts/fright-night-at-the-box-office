@@ -1,0 +1,5495 @@
+{
+  "tt0017075": {
+    "hk_strategy": "literal",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Mystery",
+      "Psychological"
+    ]
+  },
+  "tt0024216": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Monster / creature feature"
+    ]
+  },
+  "tt0051744": {
+    "hk_strategy": "domestication",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Supernatural / paranormal"
+    ]
+  },
+  "tt0054167": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Psychological",
+      "Slasher",
+      "Thriller"
+    ]
+  },
+  "tt0054215": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Psychological",
+      "Slasher"
+    ]
+  },
+  "tt0054938": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "borrowing",
+    "subgenres": [
+      "Monster / creature feature"
+    ]
+  },
+  "tt0055018": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Supernatural / paranormal"
+    ]
+  },
+  "tt0056687": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Psychological",
+      "Thriller"
+    ]
+  },
+  "tt0058213": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Psychological"
+    ]
+  },
+  "tt0061655": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Comedy horror",
+      "Monster / creature feature"
+    ]
+  },
+  "tt0062467": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "domestication",
+    "tw_strategy_human_checked": "yes",
+    "subgenres": [
+      "Psychological",
+      "Thriller"
+    ]
+  },
+  "tt0063522": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ]
+  },
+  "tt0066141": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Psychological"
+    ]
+  },
+  "tt0067119": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Slasher",
+      "Thriller"
+    ]
+  },
+  "tt0067588": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Psychological",
+      "Thriller"
+    ]
+  },
+  "tt0068611": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Slasher",
+      "Thriller"
+    ]
+  },
+  "tt0069895": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Monster / creature feature",
+      "Sci-fi horror"
+    ]
+  },
+  "tt0070622": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Monster / creature feature"
+    ]
+  },
+  "tt0072271": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Slasher",
+      "Splatter / gore"
+    ]
+  },
+  "tt0073629": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Comedy horror"
+    ]
+  },
+  "tt0074512": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation"
+  },
+  "tt0077651": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Slasher",
+      "Thriller"
+    ]
+  },
+  "tt0078748": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Monster / creature feature",
+      "Sci-fi horror"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt0078748/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 594950,
+    "tw_gross_usd": 200326
+  },
+  "tt0078908": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Body horror"
+    ]
+  },
+  "tt0078935": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Found footage",
+      "Splatter / gore"
+    ]
+  },
+  "tt0081455": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Body horror",
+      "Sci-fi horror",
+      "Thriller"
+    ]
+  },
+  "tt0081505": {
+    "hk_strategy": "literal",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ]
+  },
+  "tt0082449": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Supernatural / paranormal",
+      "Thriller"
+    ]
+  },
+  "tt0083296": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Slasher",
+      "Thriller"
+    ]
+  },
+  "tt0083907": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Dark fantasy",
+      "Supernatural / paranormal"
+    ]
+  },
+  "tt0084787": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Body horror",
+      "Monster / creature feature",
+      "Mystery",
+      "Sci-fi horror"
+    ]
+  },
+  "tt0085407": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Supernatural / paranormal",
+      "Thriller"
+    ]
+  },
+  "tt0087800": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Slasher"
+    ]
+  },
+  "tt0089686": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Slasher"
+    ]
+  },
+  "tt0090756": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Mystery",
+      "Psychological"
+    ]
+  },
+  "tt0090917": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Monster / creature feature"
+    ]
+  },
+  "tt0091064": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Body horror",
+      "Sci-fi horror"
+    ]
+  },
+  "tt0092563": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Mystery",
+      "Supernatural / paranormal",
+      "Thriller"
+    ]
+  },
+  "tt0093629": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Slasher"
+    ]
+  },
+  "tt0093870": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal"
+  },
+  "tt0097981": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Slasher"
+    ]
+  },
+  "tt0098084": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Supernatural / paranormal",
+      "Thriller"
+    ]
+  },
+  "tt0100157": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Psychological",
+      "Thriller"
+    ]
+  },
+  "tt0103873": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Comedy horror",
+      "Monster / creature feature",
+      "Splatter / gore"
+    ]
+  },
+  "tt0103919": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Dark fantasy",
+      "Slasher",
+      "Thriller"
+    ]
+  },
+  "tt0103956": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Monster / creature feature",
+      "Slasher",
+      "Thriller"
+    ]
+  },
+  "tt0104409": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ]
+  },
+  "tt0105121": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Psychological",
+      "Splatter / gore"
+    ]
+  },
+  "tt0105665": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Mystery",
+      "Psychological"
+    ]
+  },
+  "tt0106308": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Comedy horror",
+      "Dark fantasy",
+      "Supernatural / paranormal"
+    ]
+  },
+  "tt0108517": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ]
+  },
+  "tt0110148": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Monster / creature feature"
+    ]
+  },
+  "tt0111742": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Monster / creature feature"
+    ]
+  },
+  "tt0116365": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Comedy horror",
+      "Supernatural / paranormal"
+    ]
+  },
+  "tt0116367": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Comedy horror",
+      "Monster / creature feature"
+    ]
+  },
+  "tt0116922": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Psychological",
+      "Thriller"
+    ]
+  },
+  "tt0117571": {
+    "hk_strategy": "domestication",
+    "tw_strategy": "explicitation",
+    "hk_strategy_human_checked": "yes",
+    "subgenres": [
+      "Mystery",
+      "Slasher"
+    ]
+  },
+  "tt0118615": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Monster / creature feature"
+    ]
+  },
+  "tt0119081": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Sci-fi horror",
+      "Thriller"
+    ]
+  },
+  "tt0120082": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Mystery",
+      "Slasher"
+    ]
+  },
+  "tt0120694": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Slasher",
+      "Thriller"
+    ]
+  },
+  "tt0130018": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Slasher",
+      "Thriller"
+    ]
+  },
+  "tt0133751": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Monster / creature feature",
+      "Mystery",
+      "Sci-fi horror"
+    ]
+  },
+  "tt0161081": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt0161081/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 1246945,
+    "tw_gross_usd": 3980000
+  },
+  "tt0163983": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ]
+  },
+  "tt0167190": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Dark fantasy",
+      "Monster / creature feature"
+    ]
+  },
+  "tt0195714": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Supernatural / paranormal",
+      "Thriller"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt0195714/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 730456,
+    "tw_gross_usd": 536918
+  },
+  "tt0203940": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Monster / creature feature",
+      "Sci-fi horror",
+      "Thriller"
+    ]
+  },
+  "tt0204700": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Body horror",
+      "Monster / creature feature",
+      "Thriller"
+    ]
+  },
+  "tt0230600": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Supernatural / paranormal",
+      "Thriller"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt0230600/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 1565767,
+    "tw_gross_usd": 770974
+  },
+  "tt0265349": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Monster / creature feature",
+      "Mystery",
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt0265349/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 147740,
+    "tw_gross_usd": 143883
+  },
+  "tt0282209": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Mystery",
+      "Supernatural / paranormal"
+    ]
+  },
+  "tt0298130": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt0298130/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 181936,
+    "tw_gross_usd": 270959
+  },
+  "tt0309593": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Supernatural / paranormal",
+      "Thriller"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt0309593/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 451609,
+    "tw_gross_usd": 927271
+  },
+  "tt0309698": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Mystery",
+      "Psychological",
+      "Thriller"
+    ]
+  },
+  "tt0318081": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Sci-fi horror"
+    ]
+  },
+  "tt0318627": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Monster / creature feature"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt0318627/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 943641,
+    "tw_gross_usd": 1470243
+  },
+  "tt0329101": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Slasher"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt0329101/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 302383,
+    "tw_gross_usd": 297934
+  },
+  "tt0335121": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Body horror"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt0335121/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 135965,
+    "tw_gross_usd": 53129
+  },
+  "tt0338526": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "borrowing",
+    "subgenres": [
+      "Comedy horror",
+      "Monster / creature feature"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt0338526/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 1964051,
+    "tw_gross_usd": 4062590
+  },
+  "tt0360486": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt0360486/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 2675138,
+    "tw_gross_usd": 5650122
+  },
+  "tt0363547": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Monster / creature feature"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt0363547/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 298789,
+    "tw_gross_usd": 1088051
+  },
+  "tt0365748": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "tw_strategy_human_checked": "yes",
+    "subgenres": [
+      "Comedy horror",
+      "Monster / creature feature"
+    ]
+  },
+  "tt0370263": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Monster / creature feature",
+      "Sci-fi horror"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt0370263/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 1477594,
+    "tw_gross_usd": 1726012
+  },
+  "tt0396171": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Psychological"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt0396171/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 447714,
+    "tw_gross_usd": 987670
+  },
+  "tt0397065": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Slasher",
+      "Thriller"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt0397065/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 864800,
+    "tw_gross_usd": 2550000
+  },
+  "tt0408236": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation"
+  },
+  "tt0414982": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Supernatural / paranormal",
+      "Thriller"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt0414982/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 721408,
+    "tw_gross_usd": 3193063
+  },
+  "tt0428251": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ]
+  },
+  "tt0431021": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Supernatural / paranormal",
+      "Thriller"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt0431021/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 425296
+  },
+  "tt0432021": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Monster / creature feature"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt0432021/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 1389420,
+    "tw_gross_usd": 1451060
+  },
+  "tt0432348": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Mystery",
+      "Splatter / gore"
+    ]
+  },
+  "tt0455407": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Monster / creature feature",
+      "Sci-fi horror"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt0455407/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 180721,
+    "tw_gross_usd": 128102
+  },
+  "tt0455760": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Supernatural / paranormal",
+      "Thriller"
+    ]
+  },
+  "tt0455857": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Slasher",
+      "Thriller"
+    ]
+  },
+  "tt0462499": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt0462499/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 465001,
+    "tw_gross_usd": 674239
+  },
+  "tt0479968": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt0479968/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 129209
+  },
+  "tt0480249": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Monster / creature feature",
+      "Sci-fi horror"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt0480249/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 2791588,
+    "tw_gross_usd": 4421255
+  },
+  "tt0482606": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Mystery",
+      "Slasher",
+      "Thriller"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt0482606/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 77790,
+    "tw_gross_usd": 148850
+  },
+  "tt0489270": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Mystery",
+      "Splatter / gore",
+      "Thriller"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt0489270/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 275962,
+    "tw_gross_usd": 445715
+  },
+  "tt0498381": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt0498381/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 194796,
+    "tw_gross_usd": 319314,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 9942146.0,
+      "source_title": "七夜怪譚",
+      "release_date": "2017-02-17",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt0758730": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Monster / creature feature",
+      "Sci-fi horror"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt0758730/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 1916003,
+    "tw_gross_usd": 716470
+  },
+  "tt0804516": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "domestication",
+    "tw_strategy_human_checked": "yes",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0815245": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Psychological"
+    ]
+  },
+  "tt0872230": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Slasher",
+      "Thriller"
+    ]
+  },
+  "tt0884328": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Monster / creature feature",
+      "Thriller"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt0884328/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 521094,
+    "tw_gross_usd": 525544
+  },
+  "tt0890870": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Mystery",
+      "Splatter / gore",
+      "Thriller"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt0890870/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 455172,
+    "tw_gross_usd": 376806
+  },
+  "tt0947798": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Psychological",
+      "Thriller"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt0947798/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 2435723,
+    "tw_gross_usd": 2789220
+  },
+  "tt0985694": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt1001520": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Dark fantasy",
+      "Monster / creature feature",
+      "Supernatural / paranormal",
+      "Thriller"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt1001520/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 70505,
+    "hk_official": {
+      "currency": "HKD",
+      "gross": 501484.0,
+      "source_title": "吸血鬼船",
+      "release_date": "2023-10-26",
+      "data_as_of": "2024-03-31",
+      "source_url": "https://www.fdc.gov.hk/tc/publication/Hong%20Kong%20Film%20Industry%20Data%202023.pdf",
+      "source_reference": "2023 first-run list"
+    }
+  },
+  "tt10065694": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "tw_strategy_human_checked": "yes",
+    "subgenres": [
+      "Mystery",
+      "Psychological"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt10065694/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 107049,
+    "tw_gross_usd": 170359,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 5002674.0,
+      "source_title": "顫役輪迴",
+      "release_date": "2020-09-11",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt10160976": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Mystery",
+      "Supernatural / paranormal",
+      "Thriller"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt10160976/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 915624,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 55019426.0,
+      "source_title": "鬼修女II",
+      "release_date": "2023-09-07",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    },
+    "hk_official": {
+      "currency": "HKD",
+      "gross": 7725332.0,
+      "source_title": "詭修女II",
+      "release_date": "2023-09-07",
+      "data_as_of": "2024-03-31",
+      "source_url": "https://www.fdc.gov.hk/tc/publication/Hong%20Kong%20Film%20Industry%20Data%202023.pdf",
+      "source_reference": "2023 first-run list"
+    }
+  },
+  "tt10168670": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Body horror",
+      "Splatter / gore"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt10168670/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 34057,
+    "tw_gross_usd": 125000,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 4118542.0,
+      "source_title": "骨肉的總和",
+      "release_date": "2022-11-24",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    },
+    "hk_official": {
+      "currency": "HKD",
+      "gross": 498760.0,
+      "source_title": "骨肉的總和",
+      "release_date": "2022-11-24",
+      "data_as_of": "",
+      "source_url": "https://www.fdc.gov.hk/tc/publication/HKFI%20Info2022_%20Full%20View_9.pdf",
+      "source_reference": "2022 first-run list"
+    }
+  },
+  "tt1051906": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Mystery",
+      "Psychological",
+      "Sci-fi horror"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt1051906/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 728985,
+    "tw_gross_usd": 1673994,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 52563222.0,
+      "source_title": "隱形人",
+      "release_date": "2020-02-27",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt10548174": {
+    "hk_strategy": "literal",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Sci-fi horror",
+      "Thriller"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt10548174/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 334927,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 20830146.0,
+      "source_title": "28年毀滅倒數",
+      "release_date": "2025-06-17",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt1060277": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Found footage",
+      "Monster / creature feature",
+      "Sci-fi horror"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt1060277/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 977501,
+    "tw_gross_usd": 567013
+  },
+  "tt10638522": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Supernatural / paranormal",
+      "Thriller"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt10638522/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 84134,
+    "tw_gross_usd": 220863,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 7201659.0,
+      "source_title": "鬼手鬼手 請開口",
+      "release_date": "2023-08-11",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    },
+    "hk_official": {
+      "currency": "HKD",
+      "gross": 1122814.0,
+      "source_title": "手靈",
+      "release_date": "2023-09-14",
+      "data_as_of": "2024-03-31",
+      "source_url": "https://www.fdc.gov.hk/tc/publication/Hong%20Kong%20Film%20Industry%20Data%202023.pdf",
+      "source_reference": "2023 first-run list"
+    }
+  },
+  "tt10665338": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Slasher"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt10665338/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 161499,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 5188535.0,
+      "source_title": "月光光新慌慌：萬聖殺",
+      "release_date": "2021-10-22",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt10665342": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Slasher",
+      "Thriller"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt10665342/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 159587,
+    "tw_gross_usd": 131544,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 4227271.0,
+      "source_title": "月光光新慌慌：萬聖結",
+      "release_date": "2022-10-14",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    },
+    "hk_official": {
+      "currency": "HKD",
+      "gross": 1168378.0,
+      "source_title": "了結月光光",
+      "release_date": "2022-10-13",
+      "data_as_of": "",
+      "source_url": "https://www.fdc.gov.hk/tc/publication/HKFI%20Info2022_%20Full%20View_9.pdf",
+      "source_reference": "2022 first-run list"
+    }
+  },
+  "tt1077368": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Comedy horror",
+      "Monster / creature feature"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt1077368/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 2104083
+  },
+  "tt10803634": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Body horror"
+    ],
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 92932.0,
+      "source_title": "虎紋少女",
+      "release_date": "2023-10-27",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt10919380": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Comedy horror",
+      "Slasher"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt10919380/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 159086,
+    "tw_gross_usd": 251000,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 9033997.0,
+      "source_title": "換人殺砍砍",
+      "release_date": "2020-11-13",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt10962368": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Supernatural / paranormal"
+    ]
+  },
+  "tt11024272": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Comedy horror",
+      "Slasher"
+    ]
+  },
+  "tt11188624": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Mystery",
+      "Supernatural / paranormal",
+      "Thriller"
+    ],
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 177375.0,
+      "source_title": "通靈女校",
+      "release_date": "2022-03-04",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt11245972": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Mystery",
+      "Slasher",
+      "Thriller"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt11245972/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 134101,
+    "tw_gross_usd": 228771,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 6357698.0,
+      "source_title": "驚聲尖叫",
+      "release_date": "2022-01-14",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt1130884": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Mystery",
+      "Psychological",
+      "Thriller"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt1130884/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 919463,
+    "tw_gross_usd": 827726
+  },
+  "tt1132626": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Splatter / gore",
+      "Thriller"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt1132626/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 426329,
+    "tw_gross_usd": 509540
+  },
+  "tt11358390": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Comedy horror",
+      "Monster / creature feature"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt11358390/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 136235,
+    "tw_gross_usd": 242145,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 7452689.0,
+      "source_title": "吸血鬼特助：雷菲爾",
+      "release_date": "2023-04-14",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    },
+    "hk_official": {
+      "currency": "HKD",
+      "gross": 1020838.0,
+      "source_title": "吸血鬼奴才：雷菲爾",
+      "release_date": "2023-04-20",
+      "data_as_of": "2024-03-31",
+      "source_url": "https://www.fdc.gov.hk/tc/publication/Hong%20Kong%20Film%20Industry%20Data%202023.pdf",
+      "source_reference": "2023 first-run list"
+    }
+  },
+  "tt1136608": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Sci-fi horror",
+      "Thriller"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt1136608/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 975509,
+    "tw_gross_usd": 358198
+  },
+  "tt1139668": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Supernatural / paranormal",
+      "Thriller"
+    ]
+  },
+  "tt1142977": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Comedy horror"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt1142977/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 565806
+  },
+  "tt1144884": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Supernatural / paranormal",
+      "Thriller"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt1144884/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 1443579,
+    "tw_gross_usd": 1898219
+  },
+  "tt1148204": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Mystery",
+      "Psychological",
+      "Thriller"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt1148204/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 1069646,
+    "tw_gross_usd": 652099
+  },
+  "tt1150934": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Monster / creature feature"
+    ]
+  },
+  "tt1179904": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Found footage",
+      "Mystery",
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt1179904/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 323836,
+    "tw_gross_usd": 167157
+  },
+  "tt1179933": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Sci-fi horror"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt1179933/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 422332,
+    "tw_gross_usd": 857509
+  },
+  "tt11866324": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Monster / creature feature",
+      "Sci-fi horror"
+    ]
+  },
+  "tt1187064": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Psychological"
+    ]
+  },
+  "tt1204977": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Supernatural / paranormal",
+      "Thriller"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt1204977/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 125615,
+    "tw_gross_usd": 2504201
+  },
+  "tt1220634": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Monster / creature feature"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt1220634/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 2369036,
+    "tw_gross_usd": 6048031
+  },
+  "tt1232783": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Slasher"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt1232783/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 140660,
+    "tw_gross_usd": 54324
+  },
+  "tt1233227": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Splatter / gore"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt1233227/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 423077,
+    "tw_gross_usd": 289145
+  },
+  "tt12519802": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Monster / creature feature",
+      "Sci-fi horror"
+    ]
+  },
+  "tt1262416": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Slasher"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt1262416/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 569971,
+    "tw_gross_usd": 328067
+  },
+  "tt1275786": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Monster / creature feature"
+    ]
+  },
+  "tt12885770": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Sci-fi horror"
+    ]
+  },
+  "tt12908110": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ]
+  },
+  "tt13056008": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ]
+  },
+  "tt1312221": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Body horror",
+      "Monster / creature feature"
+    ]
+  },
+  "tt1314655": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt1314655/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 665203,
+    "tw_gross_usd": 172794
+  },
+  "tt13235822": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ]
+  },
+  "tt13345606": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt13345606/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 203699,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 17050768.0,
+      "source_title": "鬼玩人：復活",
+      "release_date": "2023-04-20",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    },
+    "hk_official": {
+      "currency": "HKD",
+      "gross": 2015576.0,
+      "source_title": "鬼玩人：復活",
+      "release_date": "2023-05-11",
+      "data_as_of": "2024-03-31",
+      "source_url": "https://www.fdc.gov.hk/tc/publication/Hong%20Kong%20Film%20Industry%20Data%202023.pdf",
+      "source_reference": "2023 first-run list"
+    }
+  },
+  "tt13405778": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt13405778/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 495040,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 25069520.0,
+      "source_title": "陰兒房：鬼門陰深處",
+      "release_date": "2023-07-13",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    },
+    "hk_official": {
+      "currency": "HKD",
+      "gross": 4227958.0,
+      "source_title": "兒凶：血色大門",
+      "release_date": "2023-07-13",
+      "data_as_of": "2024-03-31",
+      "source_url": "https://www.fdc.gov.hk/tc/publication/Hong%20Kong%20Film%20Industry%20Data%202023.pdf",
+      "source_reference": "2023 first-run list"
+    }
+  },
+  "tt13433802": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Monster / creature feature",
+      "Sci-fi horror"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt13433802/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 936188,
+    "tw_gross_usd": 1664440,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 54282044.0,
+      "source_title": "噤界：入侵日",
+      "release_date": "2024-06-26",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    },
+    "hk_official": {
+      "currency": "HKD",
+      "gross": 6802111.0,
+      "source_title": "無聲絕境外傳：首襲日",
+      "release_date": "2024-06-27",
+      "data_as_of": "",
+      "source_url": "https://www.fdc.gov.hk/en/publication/Hong%20Kong%20Film%20Industry%20Data%202024_EN.pdf",
+      "source_reference": "2024 first-run list"
+    }
+  },
+  "tt13521006": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Psychological"
+    ],
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 1695400.0,
+      "source_title": "寶可噩夢",
+      "release_date": "2023-04-21",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    },
+    "hk_official": {
+      "currency": "HKD",
+      "gross": 418219.0,
+      "source_title": "寶驚魂",
+      "release_date": "2023-04-20",
+      "data_as_of": "2024-03-31",
+      "source_url": "https://www.fdc.gov.hk/tc/publication/Hong%20Kong%20Film%20Industry%20Data%202023.pdf",
+      "source_reference": "2023 first-run list"
+    }
+  },
+  "tt1396484": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Monster / creature feature",
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt1396484/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 1700000,
+    "tw_gross_usd": 3900000
+  },
+  "tt14088510": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ]
+  },
+  "tt1424381": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Monster / creature feature",
+      "Sci-fi horror"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt1424381/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 1487313,
+    "tw_gross_usd": 213235
+  },
+  "tt1428538": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Monster / creature feature",
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt1428538/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 1002844
+  },
+  "tt1448754": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Slasher"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt1448754/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 69055,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 4478217.0,
+      "source_title": "恐怖感恩劫",
+      "release_date": "2023-11-17",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    },
+    "hk_official": {
+      "currency": "HKD",
+      "gross": 592558.0,
+      "source_title": "血腥假期",
+      "release_date": "2023-11-16",
+      "data_as_of": "2024-03-31",
+      "source_url": "https://www.fdc.gov.hk/tc/publication/Hong%20Kong%20Film%20Industry%20Data%202023.pdf",
+      "source_reference": "2023 first-run list"
+    }
+  },
+  "tt14549466": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Body horror"
+    ],
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 948838.0,
+      "source_title": "未來犯罪",
+      "release_date": "2022-08-05",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt14966898": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Found footage",
+      "Supernatural / paranormal"
+    ]
+  },
+  "tt1502407": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Slasher"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt1502407/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 641316,
+    "tw_gross_usd": 843500,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 26193958.0,
+      "source_title": "月光光新慌慌",
+      "release_date": "2018-10-19",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt15318872": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Monster / creature feature"
+    ]
+  },
+  "tt15683734": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Folk horror",
+      "Supernatural / paranormal"
+    ],
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 895691.0,
+      "source_title": "印咒：畢舍遮",
+      "release_date": "2023-09-22",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt1582507": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Psychological"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt1582507/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 65751
+  },
+  "tt1591095": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt1591095/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 477103,
+    "tw_gross_usd": 526335
+  },
+  "tt1622979": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt1622979/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 1182882,
+    "tw_gross_usd": 5657722
+  },
+  "tt1727776": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Comedy horror",
+      "Monster / creature feature"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt1727776/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 1288139,
+    "tw_gross_usd": 940808
+  },
+  "tt17526714": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "transcreation",
+    "tw_strategy_human_checked": "yes",
+    "subgenres": [
+      "Body horror",
+      "Dark fantasy"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt17526714/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 910315,
+    "tw_gross_usd": 686322,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 23857464.0,
+      "source_title": "懼裂",
+      "release_date": "2024-10-18",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    },
+    "hk_official": {
+      "currency": "HKD",
+      "gross": 6871611.0,
+      "source_title": "完美物質",
+      "release_date": "2024-10-10",
+      "data_as_of": "",
+      "source_url": "https://www.fdc.gov.hk/en/publication/Hong%20Kong%20Film%20Industry%20Data%202024_EN.pdf",
+      "source_reference": "2024 first-run list"
+    }
+  },
+  "tt17663992": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Slasher"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt17663992/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 187797,
+    "tw_gross_usd": 194723,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 6000513.0,
+      "source_title": "驚聲尖叫 6",
+      "release_date": "2023-03-10",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt1778304": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Found footage",
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt1778304/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 78101
+  },
+  "tt18412256": {
+    "hk_strategy": "borrowing",
+    "tw_strategy": "borrowing",
+    "subgenres": [
+      "Monster / creature feature",
+      "Sci-fi horror"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt18412256/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 3489097,
+    "tw_gross_usd": 3298972,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 105968092.0,
+      "source_title": "異形：羅穆路斯",
+      "release_date": "2024-08-14",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    },
+    "hk_official": {
+      "currency": "HKD",
+      "gross": 25400363.0,
+      "source_title": "異形：羅穆盧斯",
+      "release_date": "2024-08-15",
+      "data_as_of": "",
+      "source_url": "https://www.fdc.gov.hk/en/publication/Hong%20Kong%20Film%20Industry%20Data%202024_EN.pdf",
+      "source_reference": "2024 first-run list"
+    }
+  },
+  "tt1855325": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Monster / creature feature"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt1855325/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 2674854
+  },
+  "tt19623240": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Slasher"
+    ],
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 1454186.0,
+      "source_title": "小熊維尼：血與蜜",
+      "release_date": "2023-03-03",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt2002718": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Splatter / gore"
+    ]
+  },
+  "tt2023587": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt2023587/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 329334
+  },
+  "tt20413870": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ]
+  },
+  "tt2049403": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Comedy horror",
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt2049403/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 405967,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 12572466.0,
+      "source_title": "陰間大法師 BEETLEJUICE",
+      "release_date": "2024-09-05",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    },
+    "hk_official": {
+      "currency": "HKD",
+      "gross": 3460586.0,
+      "source_title": "嘩鬼家族 BEETLEJUICE",
+      "release_date": "2024-09-05",
+      "data_as_of": "",
+      "source_url": "https://www.fdc.gov.hk/en/publication/Hong%20Kong%20Film%20Industry%20Data%202024_EN.pdf",
+      "source_reference": "2024 first-run list"
+    }
+  },
+  "tt21440188": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Comedy horror"
+    ]
+  },
+  "tt21807222": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Splatter / gore"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt21807222/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 556196,
+    "tw_gross_usd": 817854,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 25662269.0,
+      "source_title": "奪魂鋸X",
+      "release_date": "2023-09-28",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    },
+    "hk_official": {
+      "currency": "HKD",
+      "gross": 4034782.0,
+      "source_title": "恐懼鬥室X",
+      "release_date": "2023-09-28",
+      "data_as_of": "2024-03-31",
+      "source_url": "https://www.fdc.gov.hk/tc/publication/Hong%20Kong%20Film%20Industry%20Data%202023.pdf",
+      "source_reference": "2023 first-run list"
+    }
+  },
+  "tt21942866": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Psychological"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt21942866/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 224488,
+    "tw_gross_usd": 87240,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 2785130.0,
+      "source_title": "夢行者保羅",
+      "release_date": "2023-12-04",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    },
+    "hk_official": {
+      "currency": "HKD",
+      "gross": 1772664.0,
+      "source_title": "大叔夢中人",
+      "release_date": "2024-01-04",
+      "data_as_of": "",
+      "source_url": "https://www.fdc.gov.hk/en/publication/Hong%20Kong%20Film%20Industry%20Data%202024_EN.pdf",
+      "source_reference": "2024 first-run list"
+    }
+  },
+  "tt22687790": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt22687790/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 1320217,
+    "tw_gross_usd": 867604,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 27331225.0,
+      "source_title": "威尼斯魅影謀殺案",
+      "release_date": "2023-09-15",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    },
+    "hk_official": {
+      "currency": "HKD",
+      "gross": 9515210.0,
+      "source_title": "威尼斯謀殺案",
+      "release_date": "2023-09-14",
+      "data_as_of": "2024-03-31",
+      "source_url": "https://www.fdc.gov.hk/tc/publication/Hong%20Kong%20Film%20Industry%20Data%202023.pdf",
+      "source_reference": "2023 first-run list"
+    }
+  },
+  "tt22898462": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt22898462/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 870809,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 61551498.0,
+      "source_title": "厲陰宅：最終聖事",
+      "release_date": "2025-09-03",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt23137390": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Body horror",
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt23137390/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 135854,
+    "tw_gross_usd": 160003,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 5117637.0,
+      "source_title": "鬼聖胎",
+      "release_date": "2024-03-22",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    },
+    "hk_official": {
+      "currency": "HKD",
+      "gross": 1012877.0,
+      "source_title": "魔胎",
+      "release_date": "2024-05-30",
+      "data_as_of": "",
+      "source_url": "https://www.fdc.gov.hk/en/publication/Hong%20Kong%20Film%20Industry%20Data%202024_EN.pdf",
+      "source_reference": "2024 first-run list"
+    }
+  },
+  "tt23172090": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Monster / creature feature",
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt23172090/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 10927,
+    "tw_gross_usd": 38755,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 1258907.0,
+      "source_title": "邦尼殺死他",
+      "release_date": "2026-01-16",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt23468450": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt23468450/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 359386,
+    "tw_gross_usd": 363793,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 11805298.0,
+      "source_title": "長腿",
+      "release_date": "2024-07-12",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    },
+    "hk_official": {
+      "currency": "HKD",
+      "gross": 2695178.0,
+      "source_title": "長腿",
+      "release_date": "2024-08-29",
+      "data_as_of": "",
+      "source_url": "https://www.fdc.gov.hk/en/publication/Hong%20Kong%20Film%20Industry%20Data%202024_EN.pdf",
+      "source_reference": "2024 first-run list"
+    }
+  },
+  "tt2388715": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ]
+  },
+  "tt2548396": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Monster / creature feature",
+      "Sci-fi horror"
+    ]
+  },
+  "tt2554274": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Dark fantasy",
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt2554274/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 336551,
+    "tw_gross_usd": 935400
+  },
+  "tt26581740": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt26581740/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 381042,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 25237407.0,
+      "source_title": "凶器",
+      "release_date": "2025-08-08",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt26657236": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt26657236/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 1258118,
+    "tw_gross_usd": 2745725,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 84422079.0,
+      "source_title": "後室",
+      "release_date": "2026-05-25",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt26658104": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Monster / creature feature"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt26658104/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 9994,
+    "tw_gross_usd": 159194,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 5037326.0,
+      "source_title": "伏慄熊",
+      "release_date": "2024-03-15",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    },
+    "hk_official": {
+      "currency": "HKD",
+      "gross": 59230.0,
+      "source_title": "熊出歿",
+      "release_date": "2024-04-18",
+      "data_as_of": "",
+      "source_url": "https://www.fdc.gov.hk/en/publication/Hong%20Kong%20Film%20Industry%20Data%202024_EN.pdf",
+      "source_reference": "2024 first-run list"
+    }
+  },
+  "tt26736843": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Monster / creature feature",
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt26736843/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 98470,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 4503067.0,
+      "source_title": "窺探者",
+      "release_date": "2024-06-06",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    },
+    "hk_official": {
+      "currency": "HKD",
+      "gross": 903558.0,
+      "source_title": "窺探者",
+      "release_date": "2024-06-06",
+      "data_as_of": "",
+      "source_url": "https://www.fdc.gov.hk/en/publication/Hong%20Kong%20Film%20Industry%20Data%202024_EN.pdf",
+      "source_reference": "2024 first-run list"
+    }
+  },
+  "tt26753003": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Psychological"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt26753003/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 98247,
+    "tw_gross_usd": 169000,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 12573735.0,
+      "source_title": "圈套",
+      "release_date": "2024-08-01",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    },
+    "hk_official": {
+      "currency": "HKD",
+      "gross": 1388381.0,
+      "source_title": "圈套",
+      "release_date": "2024-08-08",
+      "data_as_of": "",
+      "source_url": "https://www.fdc.gov.hk/en/publication/Hong%20Kong%20Film%20Industry%20Data%202024_EN.pdf",
+      "source_reference": "2024 first-run list"
+    }
+  },
+  "tt27047903": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Slasher"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt27047903/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 126411,
+    "tw_gross_usd": 204867,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 6561267.0,
+      "source_title": "驚聲尖叫 7",
+      "release_date": "2026-02-26",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt27489557": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Monster / creature feature"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt27489557/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 158964,
+    "tw_gross_usd": 142968,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 4679497.0,
+      "source_title": "噬血芭蕾",
+      "release_date": "2024-04-19",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    },
+    "hk_official": {
+      "currency": "HKD",
+      "gross": 1172622.0,
+      "source_title": "血滴姬",
+      "release_date": "2024-04-18",
+      "data_as_of": "",
+      "source_url": "https://www.fdc.gov.hk/en/publication/Hong%20Kong%20Film%20Industry%20Data%202024_EN.pdf",
+      "source_reference": "2024 first-run list"
+    }
+  },
+  "tt27534307": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Psychological"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt27534307/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 214473,
+    "tw_gross_usd": 189165,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 6165449.0,
+      "source_title": "邪惡勿語",
+      "release_date": "2024-09-13",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    },
+    "hk_official": {
+      "currency": "HKD",
+      "gross": 1576586.0,
+      "source_title": "有詭難言",
+      "release_date": "2024-09-12",
+      "data_as_of": "",
+      "source_url": "https://www.fdc.gov.hk/en/publication/Hong%20Kong%20Film%20Industry%20Data%202024_EN.pdf",
+      "source_reference": "2024 first-run list"
+    }
+  },
+  "tt27714946": {
+    "hk_strategy": "literal",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt27714946/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 48089,
+    "tw_gross_usd": 233848,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 7967193.0,
+      "source_title": "史蒂芬金之猴子",
+      "release_date": "2025-02-27",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt2798920": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Body horror",
+      "Sci-fi horror"
+    ]
+  },
+  "tt29268110": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Psychological",
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt29268110/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 173738,
+    "tw_gross_usd": 353057,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 11422491.0,
+      "source_title": "微笑 2",
+      "release_date": "2024-10-18",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    },
+    "hk_official": {
+      "currency": "HKD",
+      "gross": 1234364.0,
+      "source_title": "魅笑2",
+      "release_date": "2024-10-17",
+      "data_as_of": "",
+      "source_url": "https://www.fdc.gov.hk/en/publication/Hong%20Kong%20Film%20Industry%20Data%202024_EN.pdf",
+      "source_reference": "2024 first-run list"
+    }
+  },
+  "tt29644189": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt29644189/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 103105,
+    "tw_gross_usd": 70297,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 2256896.0,
+      "source_title": "闇黑電話 2",
+      "release_date": "2025-10-17",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt2975578": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Slasher"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt2975578/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 326603
+  },
+  "tt29780608": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal"
+  },
+  "tt30274401": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Monster / creature feature",
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt30274401/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 339686,
+    "tw_gross_usd": 226721,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 7106466.0,
+      "source_title": "佛萊迪餐館之五夜驚魂 2",
+      "release_date": "2025-12-05",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt30851137": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Body horror",
+      "Monster / creature feature",
+      "Supernatural / paranormal"
+    ],
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 2951293.0,
+      "source_title": "科學新娘！",
+      "release_date": "2026-03-04",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt31170389": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Splatter / gore",
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt31170389/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 80248,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 8686908.0,
+      "source_title": "屍變焚場",
+      "release_date": "2026-07-08",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt31176520": {
+    "hk_strategy": "borrowing",
+    "tw_strategy": "explicitation"
+  },
+  "tt31184028": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Body horror"
+    ],
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 2399723.0,
+      "source_title": "永遠在一起",
+      "release_date": "2025-09-26",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt31193180": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Monster / creature feature",
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt31193180/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 198073,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 31212227.0,
+      "source_title": "罪人",
+      "release_date": "2025-04-16",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt32093575": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Comedy horror",
+      "Slasher"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt32093575/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 252421,
+    "tw_gross_usd": 514459,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 16353430.0,
+      "source_title": "驚聲尖笑",
+      "release_date": "2026-06-05",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt32141377": {
+    "hk_strategy": "literal",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Sci-fi horror"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt32141377/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 148912,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 5946649.0,
+      "source_title": "28年毀滅倒數：人骨聖殿",
+      "release_date": "2026-01-16",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt32246771": {
+    "hk_strategy": "literal",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt32246771/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 96807,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 5706545.0,
+      "source_title": "滿血復活",
+      "release_date": "2025-05-27",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt32299316": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Monster / creature feature"
+    ],
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 2680104.0,
+      "source_title": "鯊人魔",
+      "release_date": "2025-06-09",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt32612507": {
+    "hk_strategy": "literal",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Monster / creature feature",
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt32612507/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 339441,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 34263695.0,
+      "source_title": "李克寧 墓乃伊",
+      "release_date": "2026-04-15",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt3348730": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Splatter / gore"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt3348730/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 801617,
+    "tw_gross_usd": 1163643,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 39400552.0,
+      "source_title": "奪魂鋸：遊戲重啟",
+      "release_date": "2017-11-10",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt33763941": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt33763941/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 135209,
+    "tw_gross_usd": 152569,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 5590488.0,
+      "source_title": "鬼上車",
+      "release_date": "2026-06-18",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt3387520": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt3387520/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 391543,
+    "tw_gross_usd": 1673267,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 52659209.0,
+      "source_title": "在黑暗中說的鬼故事",
+      "release_date": "2019-08-07",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt3416742": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Comedy horror",
+      "Monster / creature feature"
+    ]
+  },
+  "tt3427252": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Monster / creature feature",
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt3427252/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 98147,
+    "tw_gross_usd": 284787,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 8808222.0,
+      "source_title": "鬼出櫃",
+      "release_date": "2023-06-02",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    },
+    "hk_official": {
+      "currency": "HKD",
+      "gross": 682350.0,
+      "source_title": "凶門惡煞",
+      "release_date": "2023-06-01",
+      "data_as_of": "2024-03-31",
+      "source_url": "https://www.fdc.gov.hk/tc/publication/Hong%20Kong%20Film%20Industry%20Data%202023.pdf",
+      "source_reference": "2023 first-run list"
+    }
+  },
+  "tt34890576": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Body horror",
+      "Monster / creature feature"
+    ],
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 49188788.0,
+      "source_title": "泥面人",
+      "release_date": "2026-10-21",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt35521922": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "hk_strategy_human_checked": "yes",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ],
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 2576475.0,
+      "source_title": "乖狗狗",
+      "release_date": "2025-10-17",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt3567288": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Psychological"
+    ]
+  },
+  "tt3605418": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Psychological"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt3605418/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 107545
+  },
+  "tt36586020": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ],
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 31233826.0,
+      "source_title": "另一個媽咪",
+      "release_date": "2026-10-08",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt36893729": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Body horror",
+      "Slasher"
+    ],
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 469476.0,
+      "source_title": "恐怖冰友",
+      "release_date": "2026-08-14",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt37287335": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Psychological",
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt37287335/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 1372427,
+    "tw_gross_usd": 4575912,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 145353846.0,
+      "source_title": "愛你致死不渝",
+      "release_date": "2026-08-07",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt3811906": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Body horror"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt3811906/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 248876,
+    "tw_gross_usd": 241000,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 8304707.0,
+      "source_title": "疾厄",
+      "release_date": "2021-09-02",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt3917506": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Monster / creature feature"
+    ]
+  },
+  "tt4045450": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Slasher"
+    ],
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 2933862.0,
+      "source_title": "是誰搞的鬼",
+      "release_date": "2025-07-18",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt4263482": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Dark fantasy",
+      "Folk horror",
+      "Supernatural / paranormal"
+    ]
+  },
+  "tt4589218": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Monster / creature feature",
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt4589218/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 556579,
+    "tw_gross_usd": 369864,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 12118443.0,
+      "source_title": "佛萊迪餐館之五夜驚魂",
+      "release_date": "2023-10-27",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    },
+    "hk_official": {
+      "currency": "HKD",
+      "gross": 4112384.0,
+      "source_title": "玩具熊的五夜驚魂",
+      "release_date": "2023-10-26",
+      "data_as_of": "2024-03-31",
+      "source_url": "https://www.fdc.gov.hk/tc/publication/Hong%20Kong%20Film%20Industry%20Data%202023.pdf",
+      "source_reference": "2023 first-run list"
+    }
+  },
+  "tt4682266": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Sci-fi horror"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt4682266/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 398696,
+    "tw_gross_usd": 625284,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 18631510.0,
+      "source_title": "變種人",
+      "release_date": "2020-08-27",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt4972582": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "hk_strategy_human_checked": "yes",
+    "subgenres": [
+      "Psychological"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt4972582/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 2518122,
+    "tw_gross_usd": 5283129,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 163669266.0,
+      "source_title": "分裂",
+      "release_date": "2017-02-03",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt5040012": {
+    "hk_strategy": "borrowing",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Monster / creature feature"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt5040012/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 48995,
+    "tw_gross_usd": 120109,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 3924665.0,
+      "source_title": "吸血鬼：諾斯費拉圖",
+      "release_date": "2025-02-21",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt5052448": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Psychological"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt5052448/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 922138,
+    "tw_gross_usd": 1780502,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 54322661.0,
+      "source_title": "逃出絕命鎮",
+      "release_date": "2017-04-21",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt5108870": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "borrowing",
+    "subgenres": [
+      "Monster / creature feature"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt5108870/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 344098,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 48157458.0,
+      "source_title": "魔比斯",
+      "release_date": "2022-04-01",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    },
+    "hk_official": {
+      "currency": "HKD",
+      "gross": 2969539.0,
+      "source_title": "魔比煞",
+      "release_date": "2022-05-19",
+      "data_as_of": "",
+      "source_url": "https://www.fdc.gov.hk/tc/publication/HKFI%20Info2022_%20Full%20View_9.pdf",
+      "source_reference": "2022 first-run list"
+    }
+  },
+  "tt5606664": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Psychological",
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt5606664/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 563000,
+    "tw_gross_usd": 966000,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 29674559.0,
+      "source_title": "安眠醫生",
+      "release_date": "2019-11-08",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt5672290": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt5672290/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 277731,
+    "tw_gross_usd": 159347,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 5232071.0,
+      "source_title": "天魔：惡之初",
+      "release_date": "2024-04-03",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    },
+    "hk_official": {
+      "currency": "HKD",
+      "gross": 2091227.0,
+      "source_title": "第一凶兆",
+      "release_date": "2024-04-04",
+      "data_as_of": "",
+      "source_url": "https://www.fdc.gov.hk/en/publication/Hong%20Kong%20Film%20Industry%20Data%202024_EN.pdf",
+      "source_reference": "2024 first-run list"
+    }
+  },
+  "tt5774062": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Body horror"
+    ]
+  },
+  "tt5814060": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "hk_strategy_human_checked": "yes",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt5814060/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 2100000,
+    "tw_gross_usd": 3700000,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 112679962.0,
+      "source_title": "鬼修女",
+      "release_date": "2018-09-06",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt6246322": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "box_office_source": "https://www.boxofficemojo.com/title/tt6246322/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 220130,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 7509672.0,
+      "source_title": "暫時停止呼吸2",
+      "release_date": "2021-08-20",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt6263850": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "box_office_source": "https://www.boxofficemojo.com/title/tt6263850/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 6577007,
+    "tw_gross_usd": 9236960,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 301320924.0,
+      "source_title": "死侍與金鋼狼",
+      "release_date": "2024-07-24",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    },
+    "hk_official": {
+      "currency": "HKD",
+      "gross": 48053147.0,
+      "source_title": "死侍與狼人",
+      "release_date": "2024-07-24",
+      "data_as_of": "",
+      "source_url": "https://www.fdc.gov.hk/en/publication/Hong%20Kong%20Film%20Industry%20Data%202024_EN.pdf",
+      "source_reference": "2024 first-run list"
+    }
+  },
+  "tt6566576": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Slasher"
+    ]
+  },
+  "tt6644200": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Monster / creature feature",
+      "Sci-fi horror"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt6644200/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 2402668,
+    "tw_gross_usd": 2424602,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 72427234.0,
+      "source_title": "噤界",
+      "release_date": "2018-04-04",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt6857112": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Psychological"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt6857112/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 798293,
+    "tw_gross_usd": 1809442,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 63212121.0,
+      "source_title": "我們",
+      "release_date": "2019-03-22",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt6998518": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "borrowing",
+    "subgenres": [
+      "Psychological",
+      "Splatter / gore",
+      "Supernatural / paranormal"
+    ],
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 43025.0,
+      "source_title": "曼蒂",
+      "release_date": "2018-10-31",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt7069210": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt7069210/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 988122,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 13728131.0,
+      "source_title": "厲陰宅3：是惡魔逼我的",
+      "release_date": "2021-07-22",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt7144666": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt7144666/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 242998,
+    "tw_gross_usd": 265315,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 7987082.0,
+      "source_title": "闇黑電話",
+      "release_date": "2022-07-01",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    },
+    "hk_official": {
+      "currency": "HKD",
+      "gross": 1907096.0,
+      "source_title": "接駁靈聲",
+      "release_date": "2022-06-22",
+      "data_as_of": "",
+      "source_url": "https://www.fdc.gov.hk/tc/publication/HKFI%20Info2022_%20Full%20View_9.pdf",
+      "source_reference": "2022 first-run list"
+    }
+  },
+  "tt7315484": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Monster / creature feature",
+      "Sci-fi horror"
+    ]
+  },
+  "tt7349950": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Monster / creature feature",
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt7349950/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 2200000,
+    "tw_gross_usd": 3700000,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 116684306.0,
+      "source_title": "牠 第二章",
+      "release_date": "2019-09-05",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt7390588": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Comedy horror",
+      "Monster / creature feature"
+    ],
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 4586685.0,
+      "source_title": "校外打怪教學",
+      "release_date": "2019-09-27",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt7510346": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt7510346/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 99349
+  },
+  "tt7740496": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Psychological"
+    ],
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 10420223.0,
+      "source_title": "夜路",
+      "release_date": "2022-01-28",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt7740510": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Folk horror",
+      "Monster / creature feature"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt7740510/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 81182,
+    "tw_gross_usd": 133039,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 3744168.0,
+      "source_title": "鹿魔",
+      "release_date": "2021-11-12",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt7784604": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ],
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 27290555.0,
+      "source_title": "宿怨",
+      "release_date": "2018-06-13",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt7830806": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ]
+  },
+  "tt8036976": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 7108208.0,
+      "source_title": "荒島囚救",
+      "release_date": "2026-01-29",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt8114980": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Comedy horror"
+    ],
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 1022900.0,
+      "source_title": "弒樂園",
+      "release_date": "2021-03-05",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt8179024": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Found footage",
+      "Supernatural / paranormal"
+    ]
+  },
+  "tt8244784": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "box_office_source": "https://www.boxofficemojo.com/title/tt8244784/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 84241
+  },
+  "tt8272064": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt8272064/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 56161,
+    "tw_gross_usd": 112818,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 3435888.0,
+      "source_title": "敲敲門",
+      "release_date": "2023-02-03",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    },
+    "hk_official": {
+      "currency": "HKD",
+      "gross": 413657.0,
+      "source_title": "敲敲門",
+      "release_date": "2023-02-02",
+      "data_as_of": "2024-03-31",
+      "source_url": "https://www.fdc.gov.hk/tc/publication/Hong%20Kong%20Film%20Industry%20Data%202023.pdf",
+      "source_reference": "2023 first-run list"
+    }
+  },
+  "tt8332922": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Monster / creature feature",
+      "Sci-fi horror"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt8332922/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 2305228,
+    "tw_gross_usd": 859961,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 24321874.0,
+      "source_title": "噤界II",
+      "release_date": "2021-08-25",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt8574124": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Psychological",
+      "Supernatural / paranormal"
+    ]
+  },
+  "tt8656686": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Monster / creature feature"
+    ]
+  },
+  "tt8760708": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Monster / creature feature",
+      "Sci-fi horror"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt8760708/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 558050,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 44012812.0,
+      "source_title": "窒友梅根",
+      "release_date": "2023-01-13",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    },
+    "hk_official": {
+      "currency": "HKD",
+      "gross": 4196694.0,
+      "source_title": "人工殺姬",
+      "release_date": "2023-01-12",
+      "data_as_of": "2024-03-31",
+      "source_url": "https://www.fdc.gov.hk/tc/publication/Hong%20Kong%20Film%20Industry%20Data%202023.pdf",
+      "source_reference": "2023 first-run list"
+    }
+  },
+  "tt9224104": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Monster / creature feature"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt9224104/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 1119939,
+    "tw_gross_usd": 3600000,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 120816915.0,
+      "source_title": "巨齒鯊2: 海溝深淵",
+      "release_date": "2023-08-02",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    },
+    "hk_official": {
+      "currency": "HKD",
+      "gross": 9782291.0,
+      "source_title": "極悍巨鯊2：深溝",
+      "release_date": "2023-08-03",
+      "data_as_of": "2024-03-31",
+      "source_url": "https://www.fdc.gov.hk/tc/publication/Hong%20Kong%20Film%20Industry%20Data%202023.pdf",
+      "source_reference": "2023 first-run list"
+    }
+  },
+  "tt9271672": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt9271672/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 253392,
+    "tw_gross_usd": 258534,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 8210829.0,
+      "source_title": "鬼禱",
+      "release_date": "2022-10-28",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt9347730": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Dark fantasy",
+      "Slasher",
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt9347730/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 71008,
+    "tw_gross_usd": 48000,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 3652953.0,
+      "source_title": "糖果人",
+      "release_date": "2021-09-10",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt9619824": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Splatter / gore",
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt9619824/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 1301787,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 87717993.0,
+      "source_title": "絕命終結站 血脈",
+      "release_date": "2025-05-14",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt9639470": {
+    "hk_strategy": "literal",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Psychological",
+      "Supernatural / paranormal"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt9639470/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 226767,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 6340556.0,
+      "source_title": "迷離夜蘇活",
+      "release_date": "2021-11-12",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt9701940": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Slasher"
+    ]
+  },
+  "tt9701942": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Slasher"
+    ]
+  },
+  "tt9764362": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Comedy horror"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt9764362/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 681500,
+    "tw_gross_usd": 521792,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 15962155.0,
+      "source_title": "五星饗魘",
+      "release_date": "2022-12-02",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    },
+    "hk_official": {
+      "currency": "HKD",
+      "gross": 5084875.0,
+      "source_title": "五腥級盛宴",
+      "release_date": "2022-12-01",
+      "data_as_of": "",
+      "source_url": "https://www.fdc.gov.hk/tc/publication/HKFI%20Info2022_%20Full%20View_9.pdf",
+      "source_reference": "2022 first-run list"
+    }
+  },
+  "tt9844522": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Splatter / gore"
+    ],
+    "box_office_source": "https://www.boxofficemojo.com/title/tt9844522/",
+    "box_office_retrieved": "2026-11-26",
+    "hk_gross_usd": 963900,
+    "tw_gross_usd": 293359,
+    "tw_official": {
+      "currency": "TWD",
+      "gross": 8321112.0,
+      "source_title": "密弒遊戲2：勝者危亡",
+      "release_date": "2021-09-17",
+      "data_as_of": "2026-11-22",
+      "source_url": "https://data.gov.tw/dataset/94224",
+      "source_reference": ""
+    }
+  },
+  "tt0021814": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ]
+  },
+  "tt0051554": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ]
+  },
+  "tt0057129": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ]
+  },
+  "tt0070222": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Sci-fi horror"
+    ]
+  },
+  "tt0073195": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Monster / creature feature"
+    ]
+  },
+  "tt0074419": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Monster / creature feature",
+      "Thriller"
+    ]
+  },
+  "tt0075005": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Supernatural / paranormal"
+    ]
+  },
+  "tt0094332": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Comedy horror",
+      "Dark fantasy"
+    ]
+  },
+  "tt0095742": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Slasher",
+      "Supernatural / paranormal"
+    ]
+  },
+  "tt0102926": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Psychological"
+    ]
+  },
+  "tt0103874": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Dark fantasy",
+      "Supernatural / paranormal"
+    ]
+  },
+  "tt0104139": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Slasher"
+    ]
+  },
+  "tt0107009": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Sci-fi horror",
+      "Thriller"
+    ]
+  },
+  "tt0113409": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Dark fantasy",
+      "Psychological"
+    ]
+  },
+  "tt0119345": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Slasher"
+    ]
+  },
+  "tt0120804": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Sci-fi horror"
+    ]
+  },
+  "tt0155975": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Slasher",
+      "Thriller"
+    ]
+  },
+  "tt0167404": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Mystery",
+      "Supernatural / paranormal",
+      "Thriller"
+    ]
+  },
+  "tt0242998": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Mystery",
+      "Slasher",
+      "Thriller"
+    ]
+  },
+  "tt0387564": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Mystery",
+      "Slasher",
+      "Splatter / gore",
+      "Thriller"
+    ]
+  },
+  "tt0463854": {
+    "hk_strategy": "literal",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Sci-fi horror",
+      "Splatter / gore"
+    ]
+  },
+  "tt0859163": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Dark fantasy"
+    ]
+  },
+  "tt1028528": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt1093357": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Sci-fi horror"
+    ]
+  },
+  "tt11851548": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Psychological"
+    ]
+  },
+  "tt0025878": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Mystery"
+    ]
+  },
+  "tt0026029": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0029811": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0030341": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0031505": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0032484": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0033467": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery"
+    ]
+  },
+  "tt0033870": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery"
+    ]
+  },
+  "tt0036613": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0038109": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0038787": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0039305": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery"
+    ]
+  },
+  "tt0039694": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery"
+    ]
+  },
+  "tt0040746": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0041959": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0043251": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery"
+    ]
+  },
+  "tt0044079": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0045897": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0046912": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0047296": {
+    "hk_strategy": "domestication",
+    "tw_strategy": "explicitation",
+    "hk_strategy_human_checked": "yes",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0049407": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Mystery"
+    ]
+  },
+  "tt0051525": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0052357": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0053125": {
+    "hk_strategy": "domestication",
+    "tw_strategy": "literal",
+    "hk_strategy_human_checked": "yes",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0053341": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0055928": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0056869": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0056923": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery"
+    ]
+  },
+  "tt0058329": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0059800": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0061107": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0061811": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0062512": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0064448": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0064757": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0065112": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0066249": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0066995": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0067116": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0067217": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery"
+    ]
+  },
+  "tt0069113": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0070034": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0070047": {
+    "hk_strategy": "literal",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0071360": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0071807": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0072890": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0073240": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0073705": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Body horror"
+    ]
+  },
+  "tt0074156": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0074292": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0074559": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0075314": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0076752": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0077413": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0077474": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0078788": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0082340": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0082398": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0084649": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Dark fantasy"
+    ]
+  },
+  "tt0086034": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0086541": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Body horror"
+    ]
+  },
+  "tt0086979": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0087247": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0088247": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0088814": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Dark fantasy"
+    ]
+  },
+  "tt0089469": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Dark fantasy"
+    ]
+  },
+  "tt0089847": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0090180": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0090264": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0090605": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0090927": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0091149": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery"
+    ]
+  },
+  "tt0091203": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0093409": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0093428": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0093773": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "domestication",
+    "tw_strategy_human_checked": "yes",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0094226": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0094721": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Dark fantasy"
+    ]
+  },
+  "tt0096256": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0099423": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0099810": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0101272": {
+    "hk_strategy": "borrowing",
+    "tw_strategy": "borrowing",
+    "subgenres": [
+      "Comedy horror"
+    ]
+  },
+  "tt0101410": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "borrowing",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0101540": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0102138": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0102729": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Mystery"
+    ]
+  },
+  "tt0103644": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0103772": {
+    "hk_strategy": "literal",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0103776": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0103855": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "domestication",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0104006": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0104257": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0105104": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0105236": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0106453": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0106977": {
+    "hk_strategy": "literal",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0107290": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0107497": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0107688": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Dark fantasy"
+    ]
+  },
+  "tt0109579": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0110005": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0110912": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0111503": {
+    "hk_strategy": "literal",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0112641": {
+    "hk_strategy": "domestication",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0112740": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0113010": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0115759": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0115956": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0116282": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0116908": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0117500": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0118583": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0119094": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0119488": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0120201": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0120890": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Mystery"
+    ]
+  },
+  "tt0122690": {
+    "hk_strategy": "literal",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0133952": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0154506": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0120616": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ]
+  },
+  "tt0120663": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0120907": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0133093": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0134119": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0137523": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0162661": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery"
+    ]
+  },
+  "tt0175142": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "tw_strategy_human_checked": "yes",
+    "subgenres": [
+      "Comedy horror"
+    ]
+  },
+  "tt0183523": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0190865": {
+    "hk_strategy": "domestication",
+    "tw_strategy": "transcreation",
+    "hk_strategy_human_checked": "yes",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0209144": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0139654": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0159273": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0209163": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Supernatural / paranormal"
+    ]
+  },
+  "tt0218922": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery"
+    ]
+  },
+  "tt0227445": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0232500": {
+    "hk_strategy": "literal",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0240772": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0246578": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0280707": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery"
+    ]
+  },
+  "tt0181689": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0258463": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0278731": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0289043": {
+    "hk_strategy": "literal",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Sci-fi horror"
+    ]
+  },
+  "tt0181852": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0199626": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0234215": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0276919": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0300556": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0306685": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0327056": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Mystery"
+    ]
+  },
+  "tt0363589": {
+    "hk_strategy": "literal",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0337921": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0368891": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0369339": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0372183": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0329774": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0366780": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Dark fantasy"
+    ]
+  },
+  "tt0373926": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0401792": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0407304": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0434409": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0206634": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0381061": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0382625": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0407887": {
+    "hk_strategy": "domestication",
+    "tw_strategy": "transcreation",
+    "hk_strategy_human_checked": "yes",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0417148": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0482571": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0440963": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0448134": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0465234": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0477348": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0765429": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0822854": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0842929": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0468569": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0824747": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery"
+    ]
+  },
+  "tt0887883": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt1059786": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0361748": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0438488": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0448011": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0808151": {
+    "hk_strategy": "literal",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0986263": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt0988045": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "borrowing",
+    "subgenres": [
+      "Mystery"
+    ]
+  },
+  "tt1013752": {
+    "hk_strategy": "literal",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt1075417": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt1135092": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "literal",
+    "subgenres": [
+      "Mystery"
+    ]
+  },
+  "tt1037705": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt1103153": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0409847": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0780504": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0945513": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt1024648": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt11209212": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt10354106": {
+    "hk_strategy": "literal",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt10855768": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Mystery",
+      "Thriller"
+    ]
+  },
+  "tt11539996": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt0899043": {
+    "hk_strategy": "transcreation",
+    "tw_strategy": "transcreation",
+    "subgenres": [
+      "Thriller"
+    ]
+  },
+  "tt10078772": {
+    "hk_strategy": "explicitation",
+    "tw_strategy": "explicitation",
+    "subgenres": [
+      "Thriller"
+    ]
+  }
+}
