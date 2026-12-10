@@ -929,46 +929,71 @@ body::after { inset-inline-end: 0; }
 }
 
 .hero .popcorn-carton {
+  --carton-ink: #441e2a;
   min-width: 0;
   padding: 0;
   border: 0;
-  filter: drop-shadow(0 1.2rem 1.1rem #14080bb3);
+  filter: drop-shadow(.4rem .65rem 0 #11090ebe);
 }
 .popcorn-kernels {
+  position: relative;
+  width: 94%;
+  aspect-ratio: 3.5;
+  margin: 0 auto -.9rem;
+}
+.popcorn-kernels span {
+  position: absolute;
+  top: var(--y);
+  left: var(--x);
+  width: var(--size);
+  aspect-ratio: 1.28;
+  transform: translate(-50%, -25%) rotate(var(--tilt));
+  filter: drop-shadow(0 -2px var(--carton-ink)) drop-shadow(0 2px var(--carton-ink))
+    drop-shadow(-2px 0 var(--carton-ink)) drop-shadow(2px 0 var(--carton-ink));
+}
+.popcorn-kernels span::before {
   display: block;
-  width: 96%;
-  height: auto;
-  margin: 0 auto -.25rem;
-  filter: saturate(1.2) contrast(1.08)
-    drop-shadow(0 -1px .5px #ffe4a8)
-    drop-shadow(0 2px 1px #844226);
+  height: 100%;
+  background:
+    radial-gradient(ellipse at 25% 30%, #fff7d7 0 52%, transparent 56%) 10% 19% / 29% 23% no-repeat,
+    radial-gradient(ellipse at 53% 55%, #e9a554 0 58%, transparent 64%) 63% 66% / 27% 23% no-repeat,
+    linear-gradient(160deg, #ffe7a7 48%, #f2bb67 52%);
+  mask-image:
+    radial-gradient(ellipse 28% 32% at 26% 47%, #000 96%, transparent),
+    radial-gradient(ellipse 28% 32% at 51% 28%, #000 96%, transparent),
+    radial-gradient(ellipse 26% 24% at 76% 44%, #000 96%, transparent),
+    radial-gradient(ellipse 36% 30% at 57% 69%, #000 96%, transparent);
+  content: "";
+}
+.popcorn-kernels span:nth-child(3n)::before {
+  filter: brightness(1.1) saturate(.8);
 }
 .popcorn-box {
   position: relative;
   isolation: isolate;
-  padding: 1.15rem 0 1.55rem;
-  filter: drop-shadow(0 2px #602331) drop-shadow(1px 0 #602331) drop-shadow(-1px 0 #602331);
+  padding: 1.45rem 0 1.65rem;
+  filter: drop-shadow(0 3px var(--carton-ink)) drop-shadow(3px 0 var(--carton-ink))
+    drop-shadow(-3px 0 var(--carton-ink));
 }
 .popcorn-box::before {
   position: absolute;
   z-index: -1;
   inset: 0;
   background:
-    linear-gradient(90deg, #5821388c, transparent 16%, #fff4d33d 37%, transparent 64%, #58213899),
-    linear-gradient(0deg, #681f3759, transparent 28%),
-    repeating-linear-gradient(90deg, #c7404d 0 7.5%, #ffe4b3 7.5% 16%);
-  border-radius: 1.1rem 1.1rem 2rem 2rem;
-  clip-path: polygon(0 0, 100% 0, 94% 100%, 6% 100%);
+    linear-gradient(0deg, #7627354d, #7627354d .52rem, transparent .52rem),
+    repeating-linear-gradient(90deg, #ce4a50 0 8%, #ffdb94 8% 16%);
+  border-radius: 1.1rem 1.1rem 2.4rem 2.4rem;
+  clip-path: polygon(0 0, 100% 0, 93% 100%, 7% 100%);
   content: "";
 }
 .popcorn-box::after {
   position: absolute;
-  inset: -.15rem -.2rem auto;
-  height: .76rem;
-  border: 2px solid #782c39;
+  inset: -.12rem -.15rem auto;
+  height: .9rem;
+  border: 2px solid var(--carton-ink);
   border-radius: 999px;
-  background: linear-gradient(#ffbf92, #ee7570 28%, #ce414d 64%, #a83445);
-  box-shadow: 0 .2rem .3rem #70243165, inset 0 1px #ffd4b0;
+  background: #f5796e;
+  box-shadow: inset 0 2px #ffad8c, inset 0 -2px #b53849;
   content: "";
 }
 .popcorn-label {
@@ -976,12 +1001,11 @@ body::after { inset-inline-end: 0; }
   position: relative;
   margin-inline: clamp(1.15rem, 2.75vw, 2.2rem);
   padding: clamp(.9rem, 1.6vw, 1.25rem);
-  border: 1px solid #bc794f;
-  border-radius: 1rem;
-  outline: 2px solid #ffe7ba;
-  background: linear-gradient(145deg, #fff6e2 28%, #ffe7bf);
+  border: 2px solid var(--carton-ink);
+  border-radius: 1.25rem;
+  background: #fff1d0;
   color: #422229;
-  box-shadow: 0 .22rem .7rem #672b3454;
+  box-shadow: .2rem .26rem #7c3541, inset 0 0 0 3px #f7d09b;
 }
 .popcorn-label #research-answer-headline { font-size: clamp(1.55rem, 2.6vw, 2.1rem); text-wrap: balance; }
 .popcorn-label :is(#research-answer-evidence, #research-answer-scope) {
