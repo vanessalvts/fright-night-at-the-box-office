@@ -936,34 +936,39 @@ body::after { inset-inline-end: 0; }
 }
 .popcorn-kernels {
   display: block;
-  width: 98%;
+  width: 96%;
   height: auto;
-  margin: 0 auto -.32rem;
+  margin: 0 auto -.25rem;
+  filter: saturate(1.2) contrast(1.08)
+    drop-shadow(0 -1px .5px #ffe4a8)
+    drop-shadow(0 2px 1px #844226);
 }
 .popcorn-box {
   position: relative;
   isolation: isolate;
   padding: 1.15rem 0 1.55rem;
+  filter: drop-shadow(0 2px #602331) drop-shadow(1px 0 #602331) drop-shadow(-1px 0 #602331);
 }
 .popcorn-box::before {
   position: absolute;
   z-index: -1;
   inset: 0;
   background:
-    linear-gradient(90deg, #4d1a246b, transparent 17%, #fff2d027 42%, transparent 69%, #4d1a2480),
-    linear-gradient(0deg, #5d263063, transparent 32%),
-    repeating-linear-gradient(90deg, #ae3b43 0 7.5%, #f2dbb1 7.5% 16%);
-  clip-path: polygon(0 0, 100% 0, 94% 98.5%, 81% 100%, 19% 100%, 6% 98.5%);
+    linear-gradient(90deg, #5821388c, transparent 16%, #fff4d33d 37%, transparent 64%, #58213899),
+    linear-gradient(0deg, #681f3759, transparent 28%),
+    repeating-linear-gradient(90deg, #c7404d 0 7.5%, #ffe4b3 7.5% 16%);
+  border-radius: 1.1rem 1.1rem 2rem 2rem;
+  clip-path: polygon(0 0, 100% 0, 94% 100%, 6% 100%);
   content: "";
 }
 .popcorn-box::after {
   position: absolute;
-  inset: 0 0 auto;
-  height: .63rem;
-  border: 1px solid #a5323c;
-  border-radius: .2rem;
-  background: linear-gradient(#efac83, #ce5150 26% 66%, #a9313d);
-  box-shadow: 0 .2rem .3rem #71242b50;
+  inset: -.15rem -.2rem auto;
+  height: .76rem;
+  border: 2px solid #782c39;
+  border-radius: 999px;
+  background: linear-gradient(#ffbf92, #ee7570 28%, #ce414d 64%, #a83445);
+  box-shadow: 0 .2rem .3rem #70243165, inset 0 1px #ffd4b0;
   content: "";
 }
 .popcorn-label {
@@ -971,10 +976,10 @@ body::after { inset-inline-end: 0; }
   position: relative;
   margin-inline: clamp(1.15rem, 2.75vw, 2.2rem);
   padding: clamp(.9rem, 1.6vw, 1.25rem);
-  border: 1px solid #c58f71;
-  border-radius: .55rem;
-  outline: 2px solid #f8e7c6;
-  background: #fff3da;
+  border: 1px solid #bc794f;
+  border-radius: 1rem;
+  outline: 2px solid #ffe7ba;
+  background: linear-gradient(145deg, #fff6e2 28%, #ffe7bf);
   color: #422229;
   box-shadow: 0 .22rem .7rem #672b3454;
 }
