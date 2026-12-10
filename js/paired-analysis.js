@@ -105,7 +105,7 @@ function renderResearchAnswer() {
   if (!headline || !evidence || !scope || !primary.estimates.length) return;
   const uncertain = primary.estimates.every(intervalIncludesZero);
   headline.textContent = uncertain
-    ? local("No clear winner at the box office", "片名各出奇招，票房未分勝負")
+    ? local("Plot Twist… No Clear Box-Office Winner", "片名各出奇招，票房未分勝負")
     : local("Some strategies rank differently in the paired sample", "在兩地都有票房數據的電影中，部分譯法的票房排名有差異");
   evidence.textContent = uncertain ? local(
     `I compared the same ${primary.ranked} films across Hong Kong and Taiwan. Literal translation, explicitation and transcreation showed no consistent advantage in box-office rank.`,
